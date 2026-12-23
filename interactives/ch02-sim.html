@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 2 Interactive Explorer</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --warn: #b45309;
+      --warn-soft: #fef3c7;
+      --danger: #b91c1c;
+      --danger-soft: #fee2e2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+    .tab-btn {
+      padding: 8px 14px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      align-items: center;
+    }
+    .pill-btn {
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 999px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .pill-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .toggles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    label.toggle-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+    .cascade-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+    }
+    .box.halted {
+      background: var(--danger-soft);
+      border-color: var(--danger);
+    }
+    .box.partial {
+      background: var(--warn-soft);
+      border-color: var(--warn);
+    }
+    .label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .box.halted .label { color: var(--danger); }
+    .box.partial .label { color: var(--warn); }
+    .val { font-weight: 700; font-size: 0.95rem; margin-bottom: 4px; }
+    .desc { font-size: 0.83rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('complement', this)">1. Complement Cascade Simulator</button>
+    <button class="tab-btn" onclick="switchTab('antimicrobials', this)">2. Antimicrobial Barrier Lab</button>
+  </div>
+
+  <div id="complement" class="panel active">
+    <div class="controls">
+      <button class="pill-btn active" onclick="setPathway('lectin', this)">Lectin Pathway</button>
+      <button class="pill-btn" onclick="setPathway('classical', this)">Classical Pathway</button>
+      <button class="pill-btn" onclick="setPathway('alternative', this)">Alternative Pathway</button>
+    </div>
+    <div class="toggles">
+      <label class="toggle-box">
+        <input type="checkbox" id="chkHeat" onchange="renderComplement()">
+        Heat-Inactivate Serum (55 °C, 1 hr — Nuttall/Bordet)
+      </label>
+      <label class="toggle-box">
+        <input type="checkbox" id="chkProperdin" onchange="renderComplement()">
+        Properdin (Factor P) Deficiency
+      </label>
+    </div>
+    <div class="cascade-row" id="compTop"></div>
+    <div class="cascade-row" id="compOutcomes"></div>
+  </div>
+
+  <div id="antimicrobials" class="panel">
+    <div class="controls">
+      <button class="pill-btn active" onclick="setBacterium('gramPos', this)">Gram-Positive Bacterium</button>
+      <button class="pill-btn" onclick="setBacterium('gramNeg', this)">Gram-Negative Bacterium</button>
+    </div>
+    <div class="toggles">
+      <label class="toggle-box">
+        <input type="checkbox" id="chkLysozyme" checked onchange="renderAntimicrobials()">
+        Add Lysozyme (Tears / Saliva / Phagocytes)
+      </label>
+      <label class="toggle-box">
+        <input type="checkbox" id="chkProDef" checked onchange="renderAntimicrobials()">
+        Secrete Pro-Defensins (Inactive Precursor)
+      </label>
+      <label class="toggle-box">
+        <input type="checkbox" id="chkProtease" onchange="renderAntimicrobials()">
+        Proteolytic Cleavage (Activate Defensins)
+      </label>
+    </div>
+    <div class="cascade-row" id="antiGrid"></div>
+  </div>
+
+  <script>
+    let currentPathway = "lectin";
+    let currentBacterium = "gramPos";
+
+    const pathways = {
+      lectin: {
+        name: "Lectin Pathway",
+        initiator: "MBL & Ficolins",
+        initiatorDesc: "Bind conserved bacterial/fungal glycosylation patterns absent from human cells.",
+        protease: "MASPs (MASP-1 / MASP-2)",
+        proteaseDesc: "Recruited upon MBL/ficolin binding; cleave C4 and C2.",
+        convertase: "C4b2a",
+        convertaseDesc: "Assembled on microbial surface; cleaves C3 into C3a and C3b."
+      },
+      classical: {
+        name: "Classical Pathway",
+        initiator: "C1q (+ IgG / IgM or Microbial Surface)",
+        initiatorDesc: "Binds pathogen-bound IgG/IgM antibodies (or directly to microbial surfaces).",
+        protease: "C1r → C1s Serine Proteases",
+        proteaseDesc: "C1q activates C1r, which cleaves and activates C1s to cleave C4 and C2.",
+        convertase: "C4b2a",
+        convertaseDesc: "Identical C3 convertase to the lectin pathway; cleaves C3 into C3a and C3b."
+      },
+      alternative: {
+        name: "Alternative Pathway",
+        initiator: "Spontaneous C3 Hydrolysis → C3(H2O)",
+        initiatorDesc: "No pattern-recognition initiator required; C3 ticks over spontaneously in plasma.",
+        protease: "Factor B + Factor D",
+        proteaseDesc: "Factor D cleaves C3-bound Factor B to generate Bb.",
+        convertase: "C3bBb (+ Properdin)",
+        convertaseDesc: "Amplifies on microbial surfaces when stabilized by properdin."
+      }
+    };
+
+    function setPathway(p, el) {
+      currentPathway = p;
+      document.querySelectorAll("#complement .pill-btn").forEach(b => b.classList.remove("active"));
+      el.classList.add("active");
+      renderComplement();
+    }
+
+    function renderComplement() {
+      const heat = document.getElementById("chkHeat").checked;
+      const noProp = document.getElementById("chkProperdin").checked;
+      const p = pathways[currentPathway];
+
+      const altUnstable = (currentPathway === "alternative" && noProp && !heat);
+      const blocked = heat || altUnstable;
+
+      document.getElementById("compTop").innerHTML = `
+        <div class="box">
+          <div class="label">1. Initiation</div>
+          <div class="val">${p.initiator}</div>
+          <div class="desc">${heat && currentPathway === "classical"
+            ? "Antibodies (IgG/IgM) remain heat-stable and still agglutinate bacteria, but heat-labile C1q is inactivated."
+            : p.initiatorDesc}</div>
+        </div>
+        <div class="box ${heat ? "halted" : ""}">
+          <div class="label">2. Proteolytic Activation</div>
+          <div class="val">${heat ? "INACTIVATED BY 55 °C HEAT" : p.protease}</div>
+          <div class="desc">${heat
+            ? "Complement proteases are heat-labile; heating serum for 1 hr at 55 °C destroys enzymatic cascade activity."
+            : p.proteaseDesc}</div>
+        </div>
+        <div class="box ${heat ? "halted" : (altUnstable ? "partial" : "")}">
+          <div class="label">3. C3 Convertase</div>
+          <div class="val">${heat ? "None Formed" : (altUnstable ? "C3bBb Unstable (Rapid Decay)" : p.convertase)}</div>
+          <div class="desc">${heat
+            ? "Cascade halts upstream of C3 cleavage."
+            : altUnstable
+              ? "Without properdin stabilization, C3bBb rapidly dissociates on the microbial surface, severely blunting C3 cleavage."
+              : p.convertaseDesc}</div>
+        </div>
+      `;
+
+      document.getElementById("compOutcomes").innerHTML = `
+        <div class="box ${blocked ? "halted" : ""}">
+          <div class="label">Outcome A: Recruitment</div>
+          <div class="val">${blocked ? "Absent / Markedly Reduced" : "C3a & C5a Chemotaxis"}</div>
+          <div class="desc">${blocked
+            ? "No anaphylatoxin gradient generated to recruit neutrophils and monocytes."
+            : "Soluble C3a and C5a recruit neutrophils and monocytes up the concentration gradient to the microbe."}</div>
+        </div>
+        <div class="box ${blocked ? "halted" : ""}">
+          <div class="label">Outcome B: Opsonization</div>
+          <div class="val">${blocked ? "No C3b Deposition" : "C3b Surface Coating"}</div>
+          <div class="desc">${blocked
+            ? "Complement-mediated opsonization fails (only heat-stable IgG/CRP remain if present)."
+            : "C3b covalently coats the microbe, engaging phagocyte complement receptors to trigger phagocytosis."}</div>
+        </div>
+        <div class="box ${blocked ? "halted" : ""}">
+          <div class="label">Outcome C: Target Lysis</div>
+          <div class="val">${blocked ? "No Bactericidal Lysis" : "MAC (C5b–C6–C7–C8–C9)"}</div>
+          <div class="desc">${blocked
+            ? "Matches Bordet's finding: heated immune serum agglutinates bacteria but cannot lyse them."
+            : "C5b recruits C6, C7, C8, and C9 to form a transmembrane pore that lyses the target microbe."}</div>
+        </div>
+      `;
+    }
+    renderComplement();
+
+    function setBacterium(b, el) {
+      currentBacterium = b;
+      document.querySelectorAll("#antimicrobials .pill-btn").forEach(btn => btn.classList.remove("active"));
+      el.classList.add("active");
+      renderAntimicrobials();
+    }
+
+    function renderAntimicrobials() {
+      const lyso = document.getElementById("chkLysozyme").checked;
+      const proDef = document.getElementById("chkProDef").checked;
+      const cleaved = document.getElementById("chkProtease").checked;
+      const isGramPos = currentBacterium === "gramPos";
+
+      const defActive = proDef && cleaved;
+
+      let wallStatus = "";
+      let poreStatus = "";
+      let netOutcome = "";
+      let outcomeClass = "";
+
+      if (isGramPos) {
+        wallStatus = lyso
+          ? "Lysozyme directly cleaves the thick, exposed peptidoglycan cell wall, weakening osmotic stability."
+          : "Thick outer peptidoglycan layer remains intact without lysozyme.";
+      } else {
+        wallStatus = lyso
+          ? "Outer lipid membrane partially shields the thin periplasmic peptidoglycan layer from direct lysozyme access."
+          : "Outer membrane + thin inner peptidoglycan layer intact.";
+      }
+
+      if (!proDef) {
+        poreStatus = "No defensin peptides secreted into the mucus/lumen.";
+      } else if (!cleaved) {
+        poreStatus = "Pro-defensins remain in their inactive steady-state precursor conformation (proteolytic cut required).";
+      } else {
+        poreStatus = "Amphipathic α/β-defensins insert into the microbial plasma membrane and assemble lytic pores.";
+      }
+
+      if (lyso && defActive && isGramPos) {
+        netOutcome = "Maximal Synergistic Lysis";
+        outcomeClass = "";
+      } else if (defActive || (lyso && isGramPos)) {
+        netOutcome = "Moderate Antimicrobial Killing";
+        outcomeClass = "partial";
+      } else {
+        netOutcome = "Bacterium Survives Chemical Barrier";
+        outcomeClass = "halted";
+      }
+
+      document.getElementById("antiGrid").innerHTML = `
+        <div class="box">
+          <div class="label">1. Cell Envelope &amp; Lysozyme</div>
+          <div class="val">${isGramPos ? "Gram-Positive (Thick Peptidoglycan)" : "Gram-Negative (Outer Membrane + Thin PG)"}</div>
+          <div class="desc">${wallStatus}</div>
+        </div>
+        <div class="box ${!defActive ? "partial" : ""}">
+          <div class="label">2. Defensin Activation State</div>
+          <div class="val">${!proDef ? "No Defensins" : (defActive ? "Active Cleaved Defensins" : "Inactive Pro-Defensins")}</div>
+          <div class="desc">${poreStatus}</div>
+        </div>
+        <div class="box ${outcomeClass}">
+          <div class="label">3. Net Microbial Fate</div>
+          <div class="val">${netOutcome}</div>
+          <div class="desc">${(lyso && defActive && isGramPos)
+            ? "Peptidoglycan cleavage by lysozyme exposes the plasma membrane and sensitizes the bacterium to defensin pore formation and osmotic lysis."
+            : (!cleaved && proDef)
+              ? "Enable proteolytic cleavage to convert steady-state pro-defensins into active pore-forming peptides."
+              : "Combine lysozyme peptidoglycan digestion with proteolytically activated defensins for maximal bactericidal synergy."}</div>
+        </div>
+      `;
+    }
+    renderAntimicrobials();
+
+    function switchTab(id, el) {
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+      el.classList.add("active");
+    }
+  </script>
+</body>
+</html>
