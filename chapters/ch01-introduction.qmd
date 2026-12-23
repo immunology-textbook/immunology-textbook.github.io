@@ -13,59 +13,51 @@ After completing this chapter and its interactive exercises, you should be able 
 
 ## What Is Immunology? A Brief History from Ancient Greece to Modern Days {#sec-ch01-history}
 
-Immunology is often referred to as a young science, and its formal beginning is frequently attributed to the famous experiment performed by Edward Jenner in 1796, in which he demonstrated what we now call vaccination [@pollard2021vaccinology]. Despite its reputation as a modern discipline, humans have observed, documented, and attempted to harness immune processes since antiquity.
+Immunology is often referred to as a young science, and its beginning is frequently attributed to the famous experiment by Edward Jenner in 1796, in which he developed what we now know as vaccination [@jenner1798inquiry]. Despite its reputation as a modern discipline, humans have noticed, described, and attempted to harness the function and processes of the immune system since ancient times.
 
-Around 430 BCE, the Greek historian Thucydides documented that during the plague of Athens, individuals who survived an initial bout of illness were protected against subsequent waves of the disease—effectively providing the earliest written description of **immunological memory** [@littman2009thucydides]. Over a millennium later, in the early 10th century CE, the Persian physician and philosopher Abu Bakr al-Razi (Rhazes), working in Baghdad, authored the first comprehensive medical treatise distinguishing smallpox from measles (*Kitab fi al-Jadari wa al-Hasba*, translated into Latin as *De variolis et morbillis*). Al-Razi observed that smallpox predominantly afflicted children rather than adults because survivors did not contract the disease a second time [@silverstein1980cellular]. He also recorded the first clinical description of seasonal allergic rhinitis, another condition now known to be driven by inappropriate immune activation [@waite1996hayfever].
+Around 430 BCE, Thucydides described how in Athens, survivors of recent plagues proved resistant to subsequent surges of plague—effectively providing the earliest written description of **immunological memory** [@littman2009thucydides]. In the early 10th century CE, Abu Bakr al-Razi, a physician and philosopher in Baghdad, wrote the first comprehensive work describing smallpox and measles (*Kitab fi al-Jadari wa al-Hasba*, translated into Latin as *De variolis et morbillis*), noting that although smallpox was common in young individuals, it was far less prominent in adults because survivors did not fall ill with the same disease a second time [@silverstein1980cellular]. Al-Razi was also the first to describe seasonal allergic rhinitis, another condition now known to result from activation of the immune system [@waite1996hayfever].
 
-In subsequent centuries, physicians proposed competing explanations for fever, inflammation, and contagion. Notably, in 1546 CE, the Italian physician Girolamo Fracastoro hypothesized that epidemic diseases were transmitted by invisible, seed-like entities (*seminaria*).
+In later centuries, different ideas were proposed to explain fever, inflammation, and contagion. Notably, in 1546 CE, the Italian physician Girolamo Fracastoro proposed that epidemic diseases were caused by seed-like entities.
 
-Long before germ theory was established, practitioners across China, India, and Japan developed a preventive technique known as **variolation**. Variolation involved collecting dried scab material from patients recovering from mild smallpox and administering it—often via nasal insufflation or superficial skin inoculation—to healthy individuals to induce protective immunity. Although variolation was the direct conceptual ancestor of modern vaccination, it carried an inherent mortality rate of roughly 2% [@pollard2021vaccinology]. At the time, however, that risk represented a favorable trade-off compared with natural smallpox infection, which carried a mortality rate near 30%.
+Throughout the centuries, across regions that are now China, India, and Japan, a medical practice known as **variolation** took place. Variolation consisted of collecting scab material from patients with smallpox and administering this material—often via inhalation—to healthy individuals to provide immunity against smallpox. Today it is clear that variolation was the direct predecessor of modern vaccination; however, the procedure carried a mortality rate of around 2% [CITATION NEEDED: variolation mortality rate]. For the time, that risk represented a favorable trade-off given that natural smallpox carried a mortality rate near 30%.
 
-In 1796, the British physician Edward Jenner tested an alternative approach by inoculating a young boy, James Phipps, with fluid from a cowpox lesion before challenging him with smallpox. Jenner performed this experiment without knowing that viruses existed—viral particles would not be discovered for more than a century. Because the protective agent derived from cowpox, Louis Pasteur later coined the term **vaccination** (from *vacca*, the Latin word for cow) in Jenner's honor [@pollard2021vaccinology].
+In the late 18th century, the British physician Edward Jenner performed an experiment in which he immunized an individual with a more attenuated virus—still without knowing that viruses existed, as they would not be discovered for over 100 years [@jenner1798inquiry]. Because the virus Jenner used was the causative agent of cowpox, Louis Pasteur decades later named the process **vaccination** (from *vacca*, the Latin word for cow).
 
-Jenner is widely regarded as the father of immunology. Rapid advances in microscopy, staining, and culture techniques soon ushered in the **Golden Age of Microbiology** in the late 19th century. During these decades, Pasteur disproved spontaneous generation, Robert Koch formulated his postulates defining how to prove that a specific microorganism causes a given disease, and John Snow demonstrated through epidemiological mapping that cholera spread via contaminated water [@kaufmann2008foundation].
+Jenner is widely considered the father of immunology. Soon after his experiment, advances in technology and science led to the **Golden Age of Microbiology** in the late 19th century. During these decades, Pasteur proved that living matter does not arise spontaneously, Robert Koch published his postulates defining the steps required to establish that a microorganism is the causative agent of a disease [CITATION NEEDED: Pasteur and Koch], and John Snow demonstrated that diseases such as cholera spread through contaminated water [@snow1855cholera].
 
-At the close of the 19th century, two towering figures—Élie Metchnikoff and Paul Ehrlich—debated the central mechanism of host defense [@kaufmann2008foundation]. Metchnikoff discovered **phagocytosis** after observing mobile cells engulf foreign splinters in starfish larvae, arguing that cellular ingestion and destruction of microbes formed the core of immunity [@tauber2003metchnikoff]. Conversely, Paul Ehrlich championed the **humoral theory**, demonstrating that soluble proteins circulating in blood serum neutralized toxins and lysed bacteria; those serum factors would later be identified as **antibodies** and the **complement system** [@kaufmann2008foundation].
+At the end of the 19th century, two prominent scientists—Élie Metchnikoff and Paul Ehrlich—debated what stood at the center of the immune response. Metchnikoff was the first to describe **phagocytosis** by immune cells and placed cellular engulfment at the center of host defense. Conversely, Paul Ehrlich argued that soluble proteins circulating in the blood were responsible for immunity—proteins later identified as the **complement system** and **antibodies**.
 
-::: {.callout-important icon="false"}
-## From the Literature: Cellular vs. Humoral Immunity (Kaufmann, *Nature Immunology*, 2008)
-
-* **Historical Question:** Is host protection against infectious pathogens mediated primarily by motile phagocytic cells or by soluble factors circulating in blood serum?
-* **Key Observations:** Metchnikoff demonstrated intracellular engulfment of pathogens by macrophages and microphages (neutrophils), whereas Ehrlich and Emil von Behring showed that cell-free serum transferred specific antitoxin protection against diphtheria and tetanus.
-* **Synthesis:** Rather than being mutually exclusive, cellular and humoral mechanisms operate cooperatively—serum antibodies and complement proteins opsonize microbes to accelerate ingestion by phagocytes. Both Metchnikoff and Ehrlich shared the 1908 Nobel Prize in Physiology or Medicine [@kaufmann2008foundation].
-:::
-
-Throughout the 20th and 21st centuries, immunology expanded at an extraordinary pace—uncovering the division between innate and adaptive immunity, somatic gene rearrangement of antigen receptors, self-tolerance, and immune checkpoints—foundational discoveries that structure the chapters ahead.
+Finally, the 20th century brought rapid expansion across immunology, establishing the division between innate and adaptive immunity, immunological memory, self-tolerance, and many additional mechanisms covered in the chapters ahead.
 
 ## Overview of the Immune Response {#sec-ch01-overview}
 
-The **immune response** refers to an organism's integrated capacity to recognize, neutralize, and remember external threats as well as damaged self-tissues. Although public discussions of immunity often focus narrowly on antibodies, antibodies represent only one specialized tool within a multi-layered defense network of epithelial barriers, soluble proteins, lipid mediators, leukocytes, and lymphoid organs.
+The **immune response** refers to an organism's ability to recognize and fight external threats. Although public discussions of the immune system often focus on antibodies, antibodies are only a small part of a larger network of cells, proteins, lipid mediators, and organs that defend against pathogens.
 
 ### Avoidance, Resistance, and Memory
 
-Host defense strategies can be organized into three functional tiers: **avoidance**, **resistance**, and **memory** [@schneider2008resistance].
+The functions of the immune system can be divided into three categories: **avoidance**, **resistance**, and **memory**.
 
-1. **Avoidance (Physical and Chemical Barriers):** The most metabolically economical way to prevent infection is to exclude pathogens before they enter host tissues. Continuous epithelial surfaces—such as the skin and the mucosal linings of the respiratory, gastrointestinal, and urogenital tracts—form tight physical barriers that block the vast majority of microbes. These surfaces are reinforced by chemical defenses: sebaceous secretions acidify the skin surface to inhibit bacterial growth, while intestinal goblet cells secrete a dense mucus layer studded with antimicrobial peptides and secretory antibodies that trap and neutralize microbes before they reach the epithelium [@belkaid2014microbiota].
-2. **Resistance (Innate and Adaptive Elimination):** Once a pathogen breaches an epithelial barrier, active immune **resistance** is mobilized to reduce microbial burden [@schneider2008resistance]. Immediately upon tissue entry, soluble antimicrobial cascades—most notably the **complement system**—and tissue-resident **innate immune cells** respond within minutes to hours [@janeway2002innate]. Innate cells recognize conserved microbial structures rather than single unique antigens, allowing them to mount a rapid, broad defense against diverse classes of pathogens. Crucially, innate immune activation also provides the costimulatory signals required to mobilize the **adaptive immune system** [@janeway2002innate]. Unlike the diverse cellular repertoire of innate immunity, adaptive immunity relies on two lymphocyte lineages: **T cells** and **B cells**. Each T cell or B cell expresses a clonally unique, somatically rearranged antigen receptor—the **T-cell receptor (TCR)** or **B-cell receptor (BCR)**—capable of fine molecular discrimination. Upon activation, B cells differentiate into plasma cells that secrete **antibodies**.
-3. **Immunological Memory:** Beyond acting with higher specificity over days rather than hours, adaptive lymphocytes generate long-lived **memory T and B cells** that persist after pathogen clearance. Upon re-exposure to the same pathogen, memory lymphocytes mount a faster, higher-magnitude response that typically prevents clinical disease—the biological principle underlying all effective vaccines [@pollard2021vaccinology].
+1. **Avoidance (Physical and Chemical Barriers):** The simplest way not to become infected is to exclude the infectious agent from entering the body in the first place. Avoidance is achieved through physical barriers such as the skin and mucosal epithelial layers. Although not always classified strictly as immune cells, these epithelial barriers prevent the vast majority of pathogens from breaching tissues and causing infection. Physical barriers are reinforced by chemical defenses: oily sebaceous secretions on the skin lower surface pH to restrict bacterial proliferation, while the intestinal mucus layer adds physical protection studded with antimicrobial compounds that target microorganisms penetrating the mucus.
+2. **Resistance (Innate and Adaptive Elimination):** Only when initial physical and chemical barriers are breached does active immune **resistance** take place. This second phase is carried out by soluble antimicrobial proteins—such as members of the **complement system** cascade—together with immune cells. Immune cells are divided into two main branches: **innate immune cells** and **adaptive immune cells**. The innate immune system comprises several cell types that respond first to infection and mount a generalized defense capable of reacting to diverse pathogens without hyper-specificity for a single microbe. Innate immune activation is also required to activate the **adaptive immune system**. Unlike the diverse cellular makeup of innate immunity, the adaptive immune system consists of two primary cell types: **T cells** and **B cells**. These lymphocytes distinguish pathogens with high precision through specialized antigen receptors—the **T-cell receptor (TCR)** and **B-cell receptor (BCR)**. Once activated, B cells produce **antibodies**.
+3. **Immunological Memory:** In addition to acting later and with greater specificity, the adaptive immune system forms **immunological memory**, enabling it to "remember" previous encounters with pathogens. The efficacy of vaccines in preventing infection relies on activating these lymphocytes and establishing long-lived memory.
 
 ### Hematopoietic Lineages: Lymphoid vs. Myeloid
 
-Almost all immune cells originate in the bone marrow from a self-renewing multipotent progenitor known as the **hematopoietic stem cell (HSC)** [@orkin2008hematopoiesis]. Early during differentiation, HSC progeny diverge into two major developmental branches:
+Most immune cells—both innate and adaptive—originate in the bone marrow and differentiate from a common progenitor known as the **hematopoietic stem cell (HSC)**. The HSC gives rise to two distinct developmental branches:
 
-* **The Lymphoid Lineage:** Common lymphoid progenitors give rise to the adaptive lymphocytes (**B cells** and **T cells**) as well as specialized innate effector cells, including **Natural Killer (NK) cells** and **Innate Lymphoid Cells (ILCs)** [@orkin2008hematopoiesis].
-* **The Myeloid Lineage:** Common myeloid progenitors give rise to the remaining innate leukocytes—including **neutrophils**, **monocytes/macrophages**, **dendritic cells**, **eosinophils**, **basophils**, and **mast cells**—alongside non-immune blood elements such as **erythrocytes (red blood cells)** and **megakaryocytes (platelets)** [@orkin2008hematopoiesis].
+* **The Lymphoid Lineage:** Gives rise to adaptive lymphocytes (**B cells** and **T cells**) as well as innate effector populations, including **Natural Killer (NK) cells** and **Innate Lymphoid Cells (ILCs)**.
+* **The Myeloid Lineage:** Gives rise to all remaining innate immune cells (covered in detail in later chapters), as well as non-immune blood elements such as **red blood cells** and **platelets**.
 
 ### Primary and Secondary Lymphoid Organs
 
-Immune cells develop, mature, and encounter antigens within anatomically specialized **lymphoid organs** [@drayton2006lymphoid]:
+Other key components of immunity are the organs where immune cells develop, mature, and deploy responses. These organs fall into two categories:
 
-* **Primary (Generative) Lymphoid Organs:** Tissues required for the initial generation and maturation of lymphocytes. Only two organs belong to this category: the **bone marrow** (where HSCs reside and where B cells complete early maturation) and the **thymus** (where T-cell progenitors migrate to undergo TCR selection and maturation) [@drayton2006lymphoid].
-* **Secondary (Peripheral) Lymphoid Organs:** Tissues engineered to trap antigens and bring rare antigen-specific lymphocytes together with antigen-presenting cells to initiate adaptive responses. Key secondary lymphoid organs include **lymph nodes** (which filter interstitial lymph fluid draining peripheral tissues), the **spleen** (which filters blood-borne antigens), **Peyer's patches** (which sample gut mucosal antigens), and the **tonsils** [@drayton2006lymphoid]. Within these structures, activated B cells undergo germinal center reactions—including **somatic hypermutation (affinity maturation)** and **class-switch (isotype) recombination**.
+* **Primary Lymphoid Organs:** Organs required for the initial generation of immune cells. Only two organs belong to this category: the **bone marrow** (where HSCs reside and generate nearly all immune precursors) and the **thymus** (which is required for T-cell development).
+* **Secondary Lymphoid Organs:** Organs that support immune activation and downstream adaptive processes such as **affinity maturation** and **isotype switching**. Key secondary lymphoid organs include **lymph nodes** (which act as sieves along the lymphatic system to initiate adaptive responses), the **spleen**, **Peyer's patches**, and **tonsils**.
 
 ### Roadmap for Upcoming Chapters
 
-In the chapters that follow, we will trace the chronological sequence of an immune response from initial barrier breach to pathogen clearance and immunological memory. Once these core cellular and molecular mechanisms are established, we will examine how the immune system tailors distinct effector programs to intracellular viruses, extracellular bacteria, fungi, and parasites. Finally, we will explore what happens when immune recognition turns against harmless environmental antigens (allergy) or self-tissues (autoimmunity), how pathogens evolve evasion strategies, and how modern medicine harnesses immunological principles to design vaccines, prevent transplant rejection, and unleash antitumor immunity.
+In the chapters ahead, we will trace the sequence of events from initial barrier breach and pathogen detection to innate and adaptive activation, pathogen elimination, and memory formation. Once these core principles are established, we will examine how immune responses differ across viruses, bacteria, and fungi; what occurs when the immune system reacts against harmless antigens (allergy) or self-tissues (autoimmunity); how pathogens evade host defense; and how immunology informs vaccines, transplantation, and cancer immunotherapy.
 
 ## Interactive Exploration {#sec-ch01-interactive}
 
@@ -74,9 +66,9 @@ In the chapters that follow, we will trace the chronological sequence of an immu
 
 Use the interactive explorer in @fig-ch01-sim to connect historical milestones with host-defense architecture:
 
-1. **Historical Paradigm Shift:** In **Tab 1 (Historical Timeline)**, scrub from **430 BCE** to **1908 CE** and compare how Metchnikoff's and Ehrlich's experimental models led to competing cellular vs. humoral hypotheses.
-2. **Barrier Breach Perturbation:** Switch to **Tab 2 (Host Defense & Lineages)** and toggle **Breach Epithelial Barrier** on. Observe how innate complement and phagocytes activate immediately while adaptive T/B-cell expansion lags behind.
-3. **Thymus vs. Bone Marrow Defect:** Toggle **Absent Thymus (DiGeorge-like state)** and note which specific lymphocyte population disappears while B cells, NK cells, and myeloid phagocytes remain intact.
+1. **Historical Paradigm Shift:** In **Tab 1 (Historical Paradigm Explorer)**, select each milestone from **430 BCE** to **1908 CE** and compare Metchnikoff's cellular phagocytosis model against Ehrlich's soluble serum protein hypothesis.
+2. **Barrier Breach Perturbation:** Switch to **Tab 2 (Host Defense & Organ Perturbations)** and check **Breach Epithelial Barrier**. Observe how innate complement and phagocytes engage immediately while adaptive T/B-cell expansion follows later.
+3. **Thymus vs. Bone Marrow Defect:** Check **Absent Thymus (Athymia)** and observe that T cells disappear while B cells, NK cells, and myeloid phagocytes remain intact.
 :::
 
 ::: {#fig-ch01-sim}
@@ -96,7 +88,7 @@ Use the interactive explorer in @fig-ch01-sim to connect historical milestones w
 :::
 
 ::: {.content-visible when-format="pdf"}
-> **Interactive Simulation Available Online:** Open `https://williamsantus.github.io/immunology-textbook/interactives/ch01-sim.html` to explore the interactive historical paradigm timeline and test barrier-breach and lymphoid-organ perturbations.
+> **Interactive Simulation Available Online:** Open `https://immunology-textbook.github.io/interactives/ch01-sim.html` to explore the interactive historical paradigm timeline and test barrier-breach and lymphoid-organ perturbations.
 :::
 
 **Interactive Explorer 1.1: Historical Milestones & Host-Defense Architecture.** Compare historical discoveries across eras (Tab 1) and simulate barrier breaches, thymic absence, and HSC lineage commitment (Tab 2).
@@ -112,7 +104,7 @@ Use the interactive explorer in @fig-ch01-sim to connect historical milestones w
 
 ::: {.callout-note collapse="true"}
 ## Show Answer & Rationale (Question 1)
-**Correct Answer: A.** Variolation used infectious scab material containing wild-type human smallpox virus (*Variola major*), risking full-blown systemic smallpox in roughly 2% of recipients. Cowpox virus causes mild, localized lesions in humans while eliciting cross-protective adaptive T- and B-cell memory against smallpox [@pollard2021vaccinology].
+**Correct Answer: A.** Variolation used scab material containing live human smallpox virus, carrying a ~2% mortality risk. Cowpox virus causes mild, localized infection in humans while eliciting cross-protective adaptive memory against smallpox [@jenner1798inquiry].
 :::
 
 2. **A patient is born with congenital athymia (complete absence of a functional thymus) but has normal bone marrow hematopoiesis. Which set of circulating immune cells will still develop normally?**
@@ -123,7 +115,7 @@ Use the interactive explorer in @fig-ch01-sim to connect historical milestones w
 
 ::: {.callout-note collapse="true"}
 ## Show Answer & Rationale (Question 2)
-**Correct Answer: B.** The thymus is a primary lymphoid organ strictly required for T-cell maturation. Because bone marrow hematopoiesis remains intact, common myeloid progenitors still produce monocytes/neutrophils/platelets, and common lymphoid progenitors still generate B cells and innate lymphoid populations (NK cells and ILCs) [@orkin2008hematopoiesis; @drayton2006lymphoid].
+**Correct Answer: B.** The thymus is a primary lymphoid organ required for T-cell development. Because bone marrow hematopoiesis remains intact, the myeloid lineage still produces monocytes/neutrophils/platelets, and the lymphoid lineage still generates B cells, NK cells, and ILCs.
 :::
 
 3. **How do innate immune cells differ functionally from adaptive B and T lymphocytes during a primary bacterial skin infection?**
@@ -134,15 +126,15 @@ Use the interactive explorer in @fig-ch01-sim to connect historical milestones w
 
 ::: {.callout-note collapse="true"}
 ## Show Answer & Rationale (Question 3)
-**Correct Answer: A.** Innate leukocytes (such as neutrophils and macrophages) use germline-encoded receptors to respond within minutes to hours, whereas adaptive T and B cells express unique TCRs/BCRs and require antigen presentation in secondary lymphoid organs to clonally expand over several days [@janeway2002innate].
+**Correct Answer: A.** Innate leukocytes respond first with a generalized defense upon barrier breach and help activate adaptive T and B cells, which express specific TCRs/BCRs and form immunological memory.
 :::
 
 ## Chapter Summary & High-Yield Reference {#sec-ch01-summary}
 
 | Category | Key Examples | Primary Location / Source | Core Function |
 | :--- | :--- | :--- | :--- |
-| **Avoidance Barriers** | Epidermis, acidic sebum, intestinal mucus + antimicrobial peptides | Skin and mucosal surfaces | Exclude pathogens prior to tissue entry |
-| **Innate Effectors** | Complement proteins, neutrophils, macrophages, dendritic cells, NK cells, ILCs | Blood, peripheral tissues (bone marrow-derived) | Rapid, broad pathogen recognition and elimination; bridge to adaptive immunity |
+| **Avoidance Barriers** | Skin epidermis, acidic oily secretions, intestinal mucus + antimicrobial compounds | Skin and mucosal surfaces | Exclude pathogens prior to tissue entry |
+| **Innate Effectors** | Complement proteins, neutrophils, macrophages, dendritic cells, NK cells, ILCs | Blood, peripheral tissues (bone marrow-derived) | Rapid, generalized pathogen recognition and elimination; activate adaptive immunity |
 | **Adaptive Lymphocytes** | B cells (BCR → antibodies), T cells (TCR) | Mature in bone marrow (B) or thymus (T); circulate via blood/lymph | High-specificity pathogen clearance and long-lived immunological memory |
-| **Primary Lymphoid Organs** | Bone marrow, thymus | Axial skeleton (marrow); anterior mediastinum (thymus) | Sites of hematopoiesis (marrow) and antigen-independent lymphocyte maturation |
-| **Secondary Lymphoid Organs** | Lymph nodes, spleen, Peyer's patches, tonsils | Lymphatic vessels, bloodstream, mucosal subepithelium | Sites of antigen capture, adaptive lymphocyte activation, affinity maturation, and class switching |
+| **Primary Lymphoid Organs** | Bone marrow, thymus | Axial skeleton (marrow); anterior mediastinum (thymus) | Sites of HSC hematopoiesis (marrow) and T-cell maturation (thymus) |
+| **Secondary Lymphoid Organs** | Lymph nodes, spleen, Peyer's patches, tonsils | Lymphatic vessels, bloodstream, mucosal subepithelium | Sites of antigen capture, adaptive activation, affinity maturation, and isotype switching |
