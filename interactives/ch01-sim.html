@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 1 Interactive Explorer</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --warn: #b45309;
+      --warn-soft: #fef3c7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+    .tab-btn {
+      padding: 8px 14px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .timeline-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .era-btn {
+      padding: 6px 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 999px;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .era-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .toggles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    label.toggle-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .status-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+    }
+    .status-item {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px;
+      background: #fff;
+    }
+    .status-item.impaired {
+      background: var(--warn-soft);
+      border-color: var(--warn);
+    }
+    .status-title { font-weight: 700; font-size: 0.9rem; }
+    .status-desc { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('history', this)">1. Historical Paradigm Explorer</button>
+    <button class="tab-btn" onclick="switchTab('defense', this)">2. Host Defense &amp; Organ Perturbations</button>
+  </div>
+
+  <div id="history" class="panel active">
+    <div class="timeline-controls" id="eraButtons"></div>
+    <div class="card" id="eraDetail"></div>
+  </div>
+
+  <div id="defense" class="panel">
+    <div class="toggles">
+      <label class="toggle-box"><input type="checkbox" id="chkBreach" onchange="updateDefense()"> Breach Epithelial Barrier</label>
+      <label class="toggle-box"><input type="checkbox" id="chkThymus" onchange="updateDefense()"> Absent Thymus (Athymia)</label>
+      <label class="toggle-box"><input type="checkbox" id="chkMarrow" onchange="updateDefense()"> Bone Marrow Failure</label>
+    </div>
+    <div class="status-grid" id="defenseGrid"></div>
+  </div>
+
+  <script>
+    const milestones = [
+      {
+        year: "430 BCE",
+        figure: "Thucydides (Athens)",
+        paradigm: "Immunological Memory",
+        observation: "Plague survivors nursed the sick without contracting a lethal second infection.",
+        modern: "Long-lived memory B and T lymphocytes rapidly clear secondary pathogen exposure."
+      },
+      {
+        year: "10th C. CE",
+        figure: "Abu Bakr al-Razi (Baghdad)",
+        paradigm: "Specificity & Allergy",
+        observation: "Distinguished smallpox from measles; noted survivors rarely re-infected and described seasonal hay fever.",
+        modern: "Antigen-specific adaptive memory vs. IgE-mediated mast cell hypersensitivity."
+      },
+      {
+        year: "1546 CE",
+        figure: "Girolamo Fracastoro",
+        paradigm: "Contagion Seeds",
+        observation: "Proposed that epidemic fevers spread via invisible, self-propagating 'seminaria' (seeds).",
+        modern: "Anticipated microbial pathogens and pattern recognition prior to microscopy."
+      },
+      {
+        year: "1796 CE",
+        figure: "Edward Jenner",
+        paradigm: "Attenuated Vaccination",
+        observation: "Cowpox inoculation protected against lethal smallpox without the ~2% mortality of variolation.",
+        modern: "Cross-reactive viral antigens elicit protective neutralizing antibodies and T-cell memory."
+      },
+      {
+        year: "1880s–1908",
+        figure: "Metchnikoff vs. Ehrlich",
+        paradigm: "Cellular vs. Humoral",
+        observation: "Metchnikoff observed phagocytes engulfing foreign bodies; Ehrlich characterized serum antitoxins.",
+        modern: "Cooperative immunity: serum antibodies and complement opsonize microbes for phagocytes."
+      }
+    ];
+
+    const btnContainer = document.getElementById("eraButtons");
+    const detailContainer = document.getElementById("eraDetail");
+
+    function selectEra(idx) {
+      document.querySelectorAll(".era-btn").forEach((b, i) => b.classList.toggle("active", i === idx));
+      const m = milestones[idx];
+      detailContainer.innerHTML = `
+        <span class="badge">${m.year} • ${m.paradigm}</span>
+        <h3 style="margin: 4px 0 8px 0;">${m.figure}</h3>
+        <p style="margin: 0 0 8px 0;"><strong>Historical Observation:</strong> ${m.observation}</p>
+        <p style="margin: 0; color: var(--muted);"><strong>Modern Mechanistic Interpretation:</strong> ${m.modern}</p>
+      `;
+    }
+
+    milestones.forEach((m, i) => {
+      const btn = document.createElement("button");
+      btn.className = "era-btn" + (i === 0 ? " active" : "");
+      btn.textContent = `${m.year} — ${m.figure.split(" ")[0]}`;
+      btn.onclick = () => selectEra(i);
+      btnContainer.appendChild(btn);
+    });
+    selectEra(0);
+
+    function updateDefense() {
+      const breach = document.getElementById("chkBreach").checked;
+      const noThymus = document.getElementById("chkThymus").checked;
+      const noMarrow = document.getElementById("chkMarrow").checked;
+
+      const states = [
+        {
+          title: "1. Avoidance (Skin & Mucus)",
+          impaired: breach,
+          desc: breach
+            ? "BREACHED: Physical & chemical barrier compromised; microbes enter underlying tissue."
+            : "INTACT: Acidic skin sebum and antimicrobial mucus block >99% of environmental microbes."
+        },
+        {
+          title: "2. Innate Resistance (Myeloid & NK)",
+          impaired: noMarrow,
+          desc: noMarrow
+            ? "SEVERELY IMPAIRED: Loss of bone marrow HSCs depletes neutrophils, macrophages, and NK cells."
+            : breach
+              ? "ACTIVE (0–24 hrs): Complement cascade and phagocytes rapidly engage invading microbes."
+              : "SURVEILLANCE: Tissue-resident macrophages and complement patrol steady-state tissues."
+        },
+        {
+          title: "3. T-Cell Adaptive Arm",
+          impaired: noThymus || noMarrow,
+          desc: (noThymus || noMarrow)
+            ? "ABSENT: Without bone marrow precursors or thymic selection, CD4+ and CD8+ T cells cannot mature."
+            : breach
+              ? "PRIMING (Days 3–7): Dendritic cells migrate to lymph nodes to activate antigen-specific TCRs."
+              : "NAÏVE REPERTOIRE: Mature T cells recirculate through lymph nodes and spleen."
+        },
+        {
+          title: "4. B-Cell & Antibody Arm",
+          impaired: noMarrow,
+          desc: noMarrow
+            ? "ABSENT: B cells require bone marrow HSCs and stromal niches for development."
+            : noThymus
+              ? "PARTIAL: B cells develop normally in marrow, but T-dependent class switching is impaired."
+              : breach
+                ? "ACTIVATING: B cells differentiate into antibody-secreting plasma cells and memory B cells."
+                : "READY: Mature naïve B cells survey antigens in secondary lymphoid follicles."
+        }
+      ];
+
+      document.getElementById("defenseGrid").innerHTML = states.map(s => `
+        <div class="status-item ${s.impaired ? "impaired" : ""}">
+          <div class="status-title">${s.title}</div>
+          <div class="status-desc">${s.desc}</div>
+        </div>
+      `).join("");
+    }
+    updateDefense();
+
+    function switchTab(id, el) {
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+      el.classList.add("active");
+    }
+  </script>
+</body>
+</html>
