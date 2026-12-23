@@ -1,0 +1,171 @@
+# Antimicrobials and the Complement System {#sec-ch02}
+
+::: {.callout-note icon="false"}
+## Learning Objectives
+
+After completing this chapter and its interactive exercises, you should be able to:
+
+1. **Explain** how epithelial barriers, tight junctions, goblet-cell mucus, and secreted antimicrobials (**defensins** and **lysozyme**) provide constitutive and inducible chemical defense.
+2. **Compare** the structural classes, proteolytic activation mechanisms, and antimicrobial actions of **α-, β-, and θ-defensins** versus **lysozyme** on Gram-positive and Gram-negative bacteria.
+3. **Trace** the three complement initiation pathways (**lectin**, **classical**, and **alternative**) and identify how each assembles a **C3 convertase** ($\text{C4b2a}$ vs. $\text{C3bBb}$ stabilized by properdin).
+4. **Distinguish** the three effector outcomes downstream of C3 cleavage: **immune cell recruitment** ($\text{C3a}$, $\text{C5a}$), **opsonization** ($\text{C3b}$, $\text{IgG}$, C-reactive protein), and **target cell lysis** via the **membrane attack complex (MAC, $\text{C5b–9}$)**.
+:::
+
+## Antimicrobials {#sec-ch02-antimicrobials}
+
+Our body is protected from the outside world by continuous sheets of epithelial cells and tissues that line external and internal surfaces—from the stratified epithelium of the skin, to the single-layer epithelium of the gut, to the pseudostratified epithelium of the respiratory tract. These epithelial layers exclude external pathogens while still permitting essential physiological exchange, such as nutrient absorption across the intestinal epithelium. To maintain barrier integrity, neighboring epithelial cells are sealed together by **tight junctions** that prevent most microorganisms from passing between cells, reinforced by both mechanical and chemical defenses.
+
+In the gastrointestinal tract, specialized epithelial cells called **goblet cells** secrete a thick layer of mucus that adds physical protection. Moreover, both immune and non-immune cells release antimicrobial enzymes and peptides directly into the gut lumen, making the mucus layer as much a chemical defense as a physical one. These secreted antimicrobials constitute the first chemical barrier supporting epithelial surfaces.
+
+**Antimicrobials** are compounds—typically small proteins or peptides—that target microorganisms in a non-specific manner. Produced constitutively by both immune and non-immune cells, they represent one of the most evolutionarily ancient forms of immunity and recognize conserved molecular structures shared across bacteria or fungi.
+
+### Defensins
+
+**Defensins**, first identified in 1980 [@xu2020defensins], form the largest family of antimicrobial peptides and are produced across nearly all eukaryotic kingdoms, including plants, insects, and mammals. Vertebrate defensins are classified into three structural subclasses based on their amino acid sequence and disulfide-bond arrangement:
+
+* **$\alpha$-Defensins and $\beta$-Defensins:** Produced by humans and other mammals.
+* **$\theta$-Defensins:** A third cyclic subclass produced by certain non-human primates, such as baboons and rhesus macaques, but absent in humans [@pmc3960590].
+
+Like many secreted antimicrobials, defensins are synthesized during steady state (in the absence of infection) as inactive precursors and are activated by **proteolytic cleavage** when needed [@ghosh2002paneth].
+
+Depending on their biochemical properties, defensins exert several antimicrobial actions—including inhibiting bacterial cell wall synthesis, disrupting microbial membranes, and exhibiting antiviral and antifungal activity [@xu2020defensins]. A central mechanism of defensin killing is **pore formation**: because defensins are **amphipathic molecules** (possessing both hydrophobic and hydrophilic regions), they insert into microbial plasma membranes, assemble into pores, and induce osmotic lysis of the target microbe.
+
+### Lysozyme
+
+**Lysozyme** is one of the most abundant antimicrobial enzymes in host secretions, found at high concentrations in tears and saliva and released by innate immune cells during inflammation. Like defensins, lysozyme targets conserved bacterial structures—specifically by cleaving glycosidic bonds within the bacterial **peptidoglycan** cell wall.
+
+Because **Gram-positive bacteria** possess a thick, exposed outer layer of peptidoglycan, they are particularly susceptible to lysozyme digestion (whereas **Gram-negative bacteria** possess a thin peptidoglycan layer shielded beneath an outer membrane). By cleaving peptidoglycan, lysozyme weakens cell wall integrity, making bacteria markedly more vulnerable to osmotic lysis and to subsequent pore formation by antimicrobial peptides such as defensins.
+
+## The Complement System {#sec-ch02-complement}
+
+::: {.callout-note icon="false"}
+## Historical Note: Discovery of the Complement System
+
+In 1884, Grohmann observed that cell-free blood plasma could kill bacteria and other microorganisms, demonstrating the presence of soluble bactericidal factors unrelated to cells. A few years later, in 1888, George Nuttall showed that this serum bactericidal activity was destroyed after heating serum for 1 hour at $55\,^\circ\text{C}$.
+
+Jules Bordet soon expanded on this finding: serum from an immunized individual could immobilize and agglutinate bacteria and, when fresh, lyse them. However, heating the immune serum abolished its killing capacity while leaving bacterial agglutination intact. These experiments proved that two distinct serum components mediated those effects—heat-stable **antibodies** and a heat-labile bactericidal system. In 1899, Paul Ehrlich named this heat-sensitive factor **"complement"** because it complemented the antibacterial activity of antibodies [@alper1979snakes; @hoc2015complement].
+:::
+
+The **complement system** comprises more than 50 plasma proteins with antimicrobial functions, synthesized primarily by the liver. Like defensins, complement proteins circulate in an inactive precursor (zymogen) state and are activated sequentially by **proteolytic cleavage**—frequently carried out by upstream complement proteases themselves. This sequential chain reaction is known as the **complement cascade**, and its overarching goal is the rapid elimination of invading microorganisms.
+
+The complement cascade can be initiated through three distinct pathways:
+
+1. **The Lectin Pathway**
+2. **The Classical Pathway**
+3. **The Alternative Pathway**
+
+All three initiation pathways converge on the cleavage and activation of one central complement protein: **C3**. Downstream of C3 activation, the complement system executes three core effector outcomes: **immune cell recruitment**, **opsonization**, and **target cell lysis**.
+
+### Lectin Pathway {#sec-ch02-lectin}
+
+The **lectin pathway** begins when soluble pattern-recognition proteins bind conserved carbohydrate motifs on microbial surfaces. The two primary initiators of this pathway are **mannose-binding lectin (MBL)** and **ficolins**:
+
+* **Mannose-binding lectin (MBL):** Synthesized by the liver and secreted into the bloodstream. Like other hepatic acute-phase proteins, plasma MBL levels rise during inflammation and can serve as a clinical marker of ongoing infection.
+* **Ficolins:** Produced by innate immune cells (**neutrophils**) as well as the liver and lungs.
+
+::: {.callout-important icon="false"}
+## Self vs. Non-Self Discrimination via Surface Glycosylation
+
+The plasma membranes of all cells are coated with carbohydrates, and different biological kingdoms and species display distinct **glycosylation patterns**. Soluble pattern-recognition proteins such as MBL and ficolins recognize specific carbohydrate arrangements present on bacteria and fungi that are absent from human host cells—ensuring that the complement cascade activates selectively on invading microorganisms rather than healthy self-tissues.
+:::
+
+Upon binding microbial surface carbohydrates, both MBL and ficolins recruit and activate **MBL-associated serine proteases (MASPs)**. Activated MASPs cleave two downstream complement proteins, **C4** and **C2**, which assemble on the microbial surface into the multiprotein complex **$\text{C4b2a}$**. Because its enzymatic substrate is C3, the $\text{C4b2a}$ complex is termed a **C3 convertase**.
+
+### Classical Pathway {#sec-ch02-classical}
+
+The **classical pathway** parallels the enzymatic logic of the lectin pathway but relies on a distinct recognition complex. Instead of MBL or ficolins, the classical pathway is initiated by **C1q**.
+
+Like MBL, C1q can bind directly to certain microbial surfaces; however, it is most potently triggered when C1q binds to **antibodies**—specifically **IgG** and **IgM**—that have already bound antigens on a pathogen surface. Target binding induces a conformational change in C1q that activates its associated serine protease **C1r**, which in turn cleaves and activates **C1s**. Acting analogously to MASPs in the lectin pathway, activated C1s cleaves **C4** and **C2** to generate the identical **C3 convertase ($\text{C4b2a}$)**.
+
+### Alternative Pathway {#sec-ch02-alternative}
+
+The **alternative pathway** was named "alternative" because Louis Pillemer and colleagues discovered it more than 50 years after Bordet's characterization of the classical pathway [@nesargikar2012complement]. Unlike the classical and lectin pathways, the alternative pathway does not require a dedicated pattern-recognition protein to bind a microbe first.
+
+Instead, plasma **C3** undergoes continuous, spontaneous low-level hydrolysis ("tick-over") to form **$\text{C3(H}_2\text{O)}$**. $\text{C3(H}_2\text{O)}$ binds **Factor B**, allowing the plasma protease **Factor D** to cleave Factor B and generate a short-lived, fluid-phase initiation C3 convertase: **$\text{C3(H}_2\text{O)Bb}$**.
+
+$\text{C3(H}_2\text{O)Bb}$ cleaves native C3 into **C3b** and **C3a**. When C3b attaches covalently to a surface, it binds Factor B (which is again cleaved by Factor D) to form the surface-bound **alternative C3 convertase ($\text{C3bBb}$)**. Because spontaneous C3 hydrolysis occurs constantly even in the absence of infection, strict regulation is essential to prevent unchecked complement activation on host cells: $\text{C3bBb}$ remains active only when bound to a microbial (or apoptotic) surface and stabilized by **properdin (Factor P)**. Properdin binding extends the half-life of $\text{C3bBb}$, allowing the alternative cascade to amplify.
+
+### Complement Cascade Outcomes {#sec-ch02-outcomes}
+
+All three pathways converge at the assembly of a **C3 convertase** ($\text{C4b2a}$ from the lectin and classical pathways, or $\text{C3bBb}$ from the alternative pathway), which cleaves **C3** into the small soluble fragment **C3a** and the larger fragment **C3b**. Together, C3 cleavage and downstream C5 cleavage drive three protective outcomes:
+
+1. **Immune Cell Recruitment (Chemotaxis):** The smaller cleavage fragment, **C3a**, acts as a potent chemoattractant. Innate leukocytes such as **neutrophils** and **monocytes** express C3a receptors and migrate up the C3a concentration gradient directly toward the site of microbial complement activation. Downstream cleavage of C5 generates **C5a** (also termed an **anaphylatoxin**), which is among the most potent chemoattractants in the immune system and further amplifies leukocyte recruitment.
+2. **Opsonization:** The larger fragment, **C3b**, covalently attaches to the microbial surface, coating the pathogen. Phagocytes express complement receptors that recognize surface-bound C3b, triggering engulfment and intracellular destruction—a process known as **opsonization**. Alongside C3b, other soluble host proteins that opsonize microbes to accelerate phagocytosis include **IgG antibodies** and **C-reactive protein (CRP)**, an acute-phase protein produced by the liver.
+3. **Target Cell Lysis (Membrane Attack Complex):** Surface-bound C3b also associates with existing C3 convertases to shift their substrate specificity toward **C5**, cleaving C5 into **C5a** and **C5b**. **C5b** initiates assembly of the **membrane attack complex (MAC)** by sequentially recruiting **C6**, **C7**, **C8**, and multiple molecules of **C9** ($\text{C5b–9}$). The assembled MAC inserts directly into the microbial lipid bilayer, forming a transmembrane pore that causes osmotic lysis of the target cell [@nesargikar2012complement; @sarma2011complement].
+
+## Interactive Exploration {#sec-ch02-interactive}
+
+::: {.callout-tip icon="false"}
+## Guided Simulation Tasks
+
+Use **Interactive Explorer 2.1** below to perturb the complement cascade and epithelial antimicrobial defenses:
+
+1. **Compare Initiation Pathways:** In **Tab 1 (Complement Cascade Simulator)**, switch among the **Lectin**, **Classical**, and **Alternative** pathways and compare which initiator, protease, and C3 convertase ($\text{C4b2a}$ vs. $\text{C3bBb}$) form upstream of C3 cleavage.
+2. **Replicate Nuttall & Bordet's Experiment:** Select the **Classical Pathway (Immune Serum)** and toggle **Heat-Inactivate Serum ($55\,^\circ\text{C}$, 1 hr)** on. Observe that IgG/IgM agglutination persists while heat-labile complement activation and MAC lysis are abolished.
+3. **Lysozyme–Defensin Synergy:** Switch to **Tab 2 (Antimicrobial Barrier Lab)** and compare a **Gram-Positive** vs. **Gram-Negative** bacterium treated with **Inactive Pro-Defensin**, **Active Cleaved Defensin**, and **Lysozyme + Active Defensin**.
+:::
+
+::: {.content-visible when-format="html"}
+```{=html}
+<iframe
+  src="../interactives/ch02-sim.html"
+  title="Interactive Explorer 2.1: Complement Cascade and Epithelial Antimicrobials"
+  width="100%"
+  height="520"
+  style="width: 100%; height: 520px; border: 1px solid #d0d7de; border-radius: 8px; display: block;"
+  loading="lazy">
+</iframe>
+```
+<p style="font-size: 0.9em; margin-top: 0.4rem;">
+  <a href="../interactives/ch02-sim.html" target="_blank" rel="noopener">Open Interactive Explorer 2.1 in a full-screen tab ↗</a>
+</p>
+:::
+
+::: {.content-visible when-format="pdf"}
+> **Interactive Simulation Available Online:** Open `https://immunology-textbook.github.io/interactives/ch02-sim.html` to test the three complement pathways, simulate $55\,^\circ\text{C}$ serum heat inactivation, and compare lysozyme and defensin activity on Gram-positive versus Gram-negative bacteria.
+:::
+
+## Check Your Understanding {#sec-ch02-self-check}
+
+1. **In Jules Bordet's classic serum experiments, heating immune serum at $55\,^\circ\text{C}$ for 1 hour abolished bacterial killing while leaving bacterial agglutination intact. What is the mechanistic explanation for this observation?**
+   - A) Heating denatured heat-labile complement proteins required for MAC formation, whereas heat-stable antibodies remained able to cross-link bacteria.
+   - B) Heating destroyed IgG and IgM antibodies while leaving the membrane attack complex ($\text{C5b–9}$) active.
+   - C) Heating inactivated lysozyme in the serum, preventing C1q from binding to peptidoglycan.
+   - D) Heating blocked spontaneous hydrolysis of $\text{C3(H}_2\text{O)}$ while accelerating MASP cleavage of C4 and C2.
+
+::: {.callout-note collapse="true"}
+## Show Answer & Rationale (Question 1)
+**Correct Answer: A.** Antibodies (IgG and IgM) tolerate heating at $55\,^\circ\text{C}$ for 1 hour and continue to agglutinate bacteria, whereas complement proteins are heat-labile and lose enzymatic/lytic activity upon heating [@alper1979snakes; @hoc2015complement].
+:::
+
+2. **A patient has a genetic deficiency in properdin (Factor P). Which step of the complement system is directly impaired?**
+   - A) Stabilization of the alternative pathway C3 convertase ($\text{C3bBb}$) on microbial surfaces
+   - B) Cleavage of C4 and C2 by MASPs in the lectin pathway
+   - C) Binding of C1q to IgM immune complexes in the classical pathway
+   - D) Proteolytic activation of pro-defensins in intestinal goblet-cell mucus
+
+::: {.callout-note collapse="true"}
+## Show Answer & Rationale (Question 2)
+**Correct Answer: A.** In the alternative pathway, $\text{C3bBb}$ forms after spontaneous C3 hydrolysis and Factor B/D cleavage, but it requires properdin binding on a microbial surface to extend its half-life and sustain C3 cleavage [@nesargikar2012complement].
+:::
+
+3. **Why is lysozyme substantially more effective at directly damaging Gram-positive bacteria than Gram-negative bacteria?**
+   - A) Gram-positive bacteria have a thick, exposed peptidoglycan cell wall accessible to lysozyme cleavage, whereas Gram-negative bacteria shield a thin peptidoglycan layer beneath an outer membrane.
+   - B) Gram-positive bacteria lack plasma membranes, allowing lysozyme to cleave their DNA directly.
+   - C) Gram-negative bacteria secrete MASPs that digest lysozyme before it reaches the cell wall.
+   - D) Gram-positive bacteria produce $\theta$-defensins that attract lysozyme to their surface.
+
+::: {.callout-note collapse="true"}
+## Show Answer & Rationale (Question 3)
+**Correct Answer: A.** Lysozyme cleaves peptidoglycan. Gram-positive bacteria display a thick outer peptidoglycan layer directly exposed to tears, saliva, and phagocyte secretions, whereas Gram-negative bacteria protect their thin peptidoglycan layer beneath an outer lipid membrane.
+:::
+
+## Chapter Summary & High-Yield Reference {#sec-ch02-summary}
+
+| Pathway / Defense | Initiator / Trigger | Key Enzymes & Convertases | Primary Effector Outcome |
+| :--- | :--- | :--- | :--- |
+| **Defensins ($\alpha$, $\beta$, $\theta$)** | Steady-state inactive precursor activated by proteolytic cleavage | Host proteases (e.g., trypsin) | Amphipathic pore formation in microbial membranes; cell wall inhibition |
+| **Lysozyme** | Constitutive in tears/saliva; induced during inflammation | Peptidoglycan hydrolase | Cleaves peptidoglycan (especially Gram-positive); sensitizes bacteria to lysis and defensins |
+| **Lectin Pathway** | MBL and ficolins bind microbial glycosylation patterns | MASPs cleave C4 & C2 → **$\text{C4b2a}$** (C3 convertase) | Cleaves C3 → C3a recruitment, C3b opsonization, C5b–9 MAC lysis |
+| **Classical Pathway** | C1q binds IgG/IgM immune complexes or microbial surfaces | C1r activates C1s; C1s cleaves C4 & C2 → **$\text{C4b2a}$** (C3 convertase) | Cleaves C3 → C3a recruitment, C3b opsonization, C5b–9 MAC lysis |
+| **Alternative Pathway** | Spontaneous C3 hydrolysis ($\text{C3(H}_2\text{O)}$) on microbial surfaces | Factor D cleaves Factor B → **$\text{C3bBb}$** (stabilized by **properdin**) | Amplifies C3b opsonization, C3a/C5a chemotaxis, and C5b–9 MAC lysis |
