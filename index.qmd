@@ -1,0 +1,16 @@
+# Preface {.unnumbered}
+
+Welcome to **Foundations of Immunology**, an open-access, interactive textbook designed for undergraduate immunology courses. Rather than treating immunology as a static catalog of surface markers and cytokines, each chapter pairs mechanistic frameworks with interactive simulations and primary experimental literature.
+
+## How to Use This Book
+
+* **Interactive Explorers:** Embedded simulations allow you to perturb signaling pathways, receptor affinities, and immune cell lineages directly in your browser.
+* **Primary Literature Vignettes:** Each chapter highlights landmark discoveries from journals such as *Nature*, *Science*, *Cell*, *Nature Reviews Immunology*, and *Annual Review of Immunology* so you can see how experimental evidence shapes textbook models.
+* **Self-Check Questions:** Collapsible questions at the end of every chapter test pathway logic and experimental prediction rather than memorization alone.
+* **Offline PDF Edition:** Use the **PDF** icon in the top navigation bar to download a print-ready copy of the current chapters.
+
+## Open License & Editorial Transparency
+
+This textbook is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Instructors and students are free to share and adapt the text for non-commercial educational use with appropriate attribution.
+
+*Editorial Note:* Initial structural drafts and interactive code components were developed with AI assistance from author-written lecture outlines and reading lists, then rigorously verified, edited, and expanded by the author for scientific accuracy and pedagogical clarity.
