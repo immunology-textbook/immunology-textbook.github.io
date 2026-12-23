@@ -29,7 +29,7 @@ format:
     number-sections: true
     code-link: true
   pdf:
-    pdf-engine: typst
+    pdf-engine: xelatex
     papersize: us-letter
     margin:
       x: 0.85in
