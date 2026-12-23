@@ -1,0 +1,37 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Foundations of Immunology"
+  subtitle: "An Interactive Undergraduate Textbook"
+  author: "William Santus"
+  date: today
+  repo-url: https://github.com/williamsantus/immunology-textbook
+  repo-branch: main
+  repo-actions: [edit, issue]
+  downloads: [pdf]
+  search: true
+  chapters:
+    - index.qmd
+    - chapters/ch01-introduction.qmd
+    # Uncomment the line below once Chapter 2 is added:
+    # - chapters/ch02-antimicrobials-complement.qmd
+
+bibliography: references.bib
+csl: https://www.zotero.org/styles/nature
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-link: true
+  pdf:
+    pdf-engine: typst
+    papersize: us-letter
+    margin:
+      x: 0.85in
+      y: 0.85in
+    number-sections: true
