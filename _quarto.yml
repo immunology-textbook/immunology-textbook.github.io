@@ -7,9 +7,6 @@ book:
   subtitle: "An Interactive Undergraduate Textbook"
   author: "William Santus"
   date: today
-  repo-url: https://immunology-textbook.github.io/
-  repo-branch: main
-  repo-actions: [edit, issue]
   downloads: [pdf]
   search: true
   chapters:
