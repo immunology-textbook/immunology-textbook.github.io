@@ -64,14 +64,12 @@ In the chapters ahead, we will trace the sequence of events from initial barrier
 ::: {.callout-tip icon="false"}
 ## Guided Simulation Tasks
 
-Use the interactive explorer in @fig-ch01-sim to connect historical milestones with host-defense architecture:
+Use **Interactive Explorer 1.1** below to connect historical milestones with host-defense architecture:
 
 1. **Historical Paradigm Shift:** In **Tab 1 (Historical Paradigm Explorer)**, select each milestone from **430 BCE** to **1908 CE** and compare Metchnikoff's cellular phagocytosis model against Ehrlich's soluble serum protein hypothesis.
 2. **Barrier Breach Perturbation:** Switch to **Tab 2 (Host Defense & Organ Perturbations)** and check **Breach Epithelial Barrier**. Observe how innate complement and phagocytes engage immediately while adaptive T/B-cell expansion follows later.
 3. **Thymus vs. Bone Marrow Defect:** Check **Absent Thymus (Athymia)** and observe that T cells disappear while B cells, NK cells, and myeloid phagocytes remain intact.
 :::
-
-::: {#fig-ch01-sim}
 
 ::: {.content-visible when-format="html"}
 <div style="position: relative; width: 100%; height: 640px; border: 1px solid #d0d7de; border-radius: 8px; overflow: hidden;">
@@ -83,7 +81,7 @@ Use the interactive explorer in @fig-ch01-sim to connect historical milestones w
   </iframe>
 </div>
 <p style="font-size: 0.9em; margin-top: 0.4rem;">
-  <a href="../interactives/ch01-sim.html" target="_blank" rel="noopener">Open interactive explorer in a full-screen tab ↗</a>
+  <a href="../interactives/ch01-sim.html" target="_blank" rel="noopener">Open Interactive Explorer 1.1 in a full-screen tab ↗</a>
 </p>
 :::
 
