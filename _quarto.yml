@@ -15,8 +15,7 @@ book:
   chapters:
     - index.qmd
     - chapters/ch01-introduction.qmd
-    # Uncomment the line below once Chapter 2 is added:
-    # - chapters/ch02-antimicrobials-complement.qmd
+    - chapters/ch02-antimicrobials-complement.qmd
 
 bibliography: references.bib
 csl: https://www.zotero.org/styles/nature
