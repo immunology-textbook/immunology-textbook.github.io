@@ -13,6 +13,7 @@ book:
     - index.qmd
     - chapters/ch01-introduction.qmd
     - chapters/ch02-antimicrobials-complement.qmd
+    - chapters/ch03-innate-immune-system.qmd
 
 bibliography: references.bib
 csl: https://www.zotero.org/styles/nature
