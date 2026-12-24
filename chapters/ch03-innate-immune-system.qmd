@@ -134,7 +134,7 @@ Use **Interactive Explorer 3.1** below to compare the developmental origins, cir
 ::: {.content-visible when-format="html"}
 ```{=html}
 <iframe
-  src="../interactives/ch03-sim.html"
+  src="https://bios355.github.io/innateimmunecells/"
   title="Interactive Explorer 3.1: Innate Immune Cells Explorer"
   width="100%"
   height="600"
