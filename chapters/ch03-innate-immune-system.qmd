@@ -1,0 +1,199 @@
+# The Innate Immune System {#sec-ch03}
+
+::: {.callout-note icon="false"}
+## Learning Objectives
+
+After completing this chapter and its interactive exercises, you should be able to:
+
+1. **Contrast** the core properties of the **innate** and **adaptive** immune systems across recognition specificity, response kinetics, immunological memory, and developmental timing.
+2. **Trace** the differentiation of **hematopoietic stem cells (HSCs)** into **common lymphoid progenitors (CLPs)** and **common myeloid progenitors (CMPs)** and assign all major innate leukocytes to their respective lineages.
+3. **Compare** the abundance, granule contents, and effector mechanisms of **neutrophils** (primary, secondary, and tertiary granules; phagocytosis; respiratory burst; and **NETosis**), **eosinophils**, **basophils**, and **mast cells**.
+4. **Distinguish** the roles of **monocytes/macrophages**, **conventional dendritic cells (cDCs)**, **plasmacytoid dendritic cells (pDCs)**, **natural killer (NK) cells**, **lymphoid tissue-inducer (LTi) cells**, and **innate lymphoid cells (ILCs)** in host defense and adaptive activation.
+:::
+
+## Innate vs. Adaptive Immunity and Hematopoietic Origins {#sec-ch03-overview}
+
+::: {.callout-note icon="false"}
+## Historical Note: The Rediscovery of Innate Immunity
+
+The first scientist to describe cellular phagocytosis by an immune cell was Élie Metchnikoff. Although innate phagocytosis was among the earliest immune mechanisms observed, for most of the 20th century the field of immunology focused predominantly on the adaptive immune system. It was not until the end of the 20th century that innate immunity returned to center stage, propelled by foundational conceptual and experimental discoveries by Charles Janeway, Polly Matzinger, and many others [@cell2024innate].
+:::
+
+Beyond physical and chemical barriers, the immune system comprises specialized leukocytes divided into **innate** and **adaptive** branches. In this and upcoming chapters, we examine the cells of the innate immune system, their pattern-recognition receptors, and how they respond to invading pathogens. First, we contrast the defining functional properties of the two branches (@tbl-ch03-innate-adaptive).
+
+**Characteristics of the Innate Immune System:**
+
+1. **Recognizes General Microbial Structures:** Like antimicrobial peptides and the complement system, innate immune cells detect conserved molecular patterns shared across broad classes of microorganisms (for example, Gram-negative versus Gram-positive bacteria) without distinguishing between two closely related strains of *Escherichia coli*.
+2. **First to Respond:** Innate immune cells are typically the first leukocytes to encounter microorganisms and detect an infection. They initiate the earliest cellular defense and are essential for subsequently activating the adaptive immune system.
+3. **No Immunological Memory:** Innate immune cells are generally short-lived and do not generate antigen-specific immunological memory.
+4. **Present from Birth:** The innate immune system does not require time to assemble a receptor repertoire and is fully functional from birth.
+
+**Characteristics of the Adaptive Immune System:**
+
+1. **High Specificity:** Adaptive lymphocytes express somatically rearranged antigen receptors—the **B-cell receptor (BCR)** and **T-cell receptor (TCR)**—capable of recognizing fine structural differences rather than broad microbial classes. Using the same example, a BCR can readily distinguish between two different strains of *E. coli*.
+2. **Immunological Memory:** Following activation, a subset of adaptive lymphocytes differentiates into long-lived memory cells that provide heightened resistance upon reinfection.
+3. **Acquired Over Time:** The diverse receptor repertoire of the adaptive immune system is not pre-formed at birth but develops and expands over time through antigen exposure.
+
+| Feature | Innate Immune System | Adaptive Immune System |
+| :--- | :--- | :--- |
+| **Target Recognition** | Broad, conserved microbial structures (e.g., Gram-positive vs. Gram-negative) | Highly specific antigens via **BCR** and **TCR** (distinguishes individual *E. coli* strains) |
+| **Response Kinetics** | Immediate; first leukocytes to respond and required to activate adaptive immunity | Delayed during primary exposure; rapid upon secondary re-exposure |
+| **Immunological Memory** | Absent (generally short-lived effectors) | Present (generates long-lived memory B and T cells) |
+| **Developmental Timing** | Present and functional from birth | Acquired and shaped over time |
+
+: Core functional differences between the innate and adaptive immune systems. {#tbl-ch03-innate-adaptive}
+
+### Bone Marrow Hematopoiesis: Lymphoid and Myeloid Lineages
+
+As introduced in Chapter 1, most innate immune cells originate in the **bone marrow** from **hematopoietic stem cells (HSCs)**. Within the bone marrow, HSCs differentiate into two multipotent progenitors—the **common lymphoid progenitor (CLP)** and the **common myeloid progenitor (CMP)**—each giving rise to a distinct developmental branch:
+
+* **The Lymphoid Lineage (from CLP):** Gives rise to adaptive lymphocytes (**B cells** and **T cells**) as well as innate effector populations, specifically **natural killer (NK) cells**, **lymphoid tissue-inducer (LTi) cells**, and **innate lymphoid cells (ILCs)**.
+* **The Myeloid Lineage (from CMP):** Gives rise to non-immune blood elements—**erythrocytes (red blood cells)** and **platelets**—as well as the majority of innate immune leukocytes, including **dendritic cells**, **neutrophils**, **eosinophils**, **basophils**, **mast cells**, **monocytes**, and **macrophages**.
+
+::: {.callout-warning icon="false"}
+## Figure Placeholder: Myeloid and Lymphoid Hematopoietic Lineages (`#fig-ch03-lineages`)
+
+Upload your lineage diagram to `images/ch03-lineages.png` and replace this box with:
+
+`![Differentiation of bone marrow hematopoietic stem cells (HSCs) into common lymphoid and common myeloid progenitors.](../images/ch03-lineages.png){#fig-ch03-lineages width="85%"}`
+:::
+
+## Innate Immune Cells {#sec-ch03-cells}
+
+### Granulocytes: Neutrophils, Eosinophils, and Basophils
+
+**Granulocytes** are innate leukocytes named for the abundant cytoplasmic granules visible under light microscopy. They are generally short-lived cells that patrol the body via the bloodstream and comprise three cell types: **neutrophils**, **eosinophils**, and **basophils**.
+
+::: {.callout-tip icon="false"}
+## Fun Fact: How Granulocytes Got Their Names
+
+The names of the three granulocytes come directly from the histological dyes used to identify them in the late 19th century. Paul Ehrlich observed that the cytoplasmic granules of one white blood cell population stained strongly with basic dyes—giving rise to **basophils**. Another population stained avidly with the acidic dye eosin—hence **eosinophils**—whereas a third population stained with neutral dyes, earning the name **neutrophils**. Although Ehrlich was not the first microscopist to observe these cells, his differential staining techniques established the nomenclature still used today [@asm2016granulocytes].
+:::
+
+In human blood, **neutrophils** are the most abundant circulating leukocyte, accounting for **40–60%** of white blood cells. By contrast, **eosinophils** (**1–4%**) and **basophils** (**0.5–1%**) are much rarer in peripheral circulation.
+
+#### Eosinophils and Basophils
+
+**Eosinophils** play central roles in host defense against multicellular **parasites (helminths)** as well as in **allergic reactions**. Upon activation, eosinophils degranulate to release pre-formed granule proteins alongside *de novo* synthesized mediators, including **proteases**, **histamine**, **antimicrobial peptides**, and inflammatory lipid/cytokine mediators. While protective against helminths, excessive eosinophil activation drives chronic pathology in conditions such as **asthma** and causes collateral tissue damage [@mayo2021eosinophils; @pmc5829361].
+
+**Basophils** likewise participate in **allergic reactions** and release **histamine** upon activation, though they are less strongly linked to chronic tissue destruction than eosinophils [@jacis2000basophils].
+
+#### Neutrophils: Granule Subsets, Phagocytosis, Respiratory Burst, and NETosis
+
+The third and most abundant granulocyte is the **neutrophil**. Because mature neutrophils possess a distinctive multi-lobed (polylobate) nucleus, they are also termed **polymorphonuclear neutrophilic leukocytes (PMNs)**. Neutrophils are specialized professional phagocytes equipped with three functionally distinct classes of cytoplasmic granules:
+
+1. **Primary (Azurophilic) Granules:** Resembling lysosomes, primary granules contain potent hydrolytic and microbicidal enzymes—including **elastases** and **myeloperoxidases**—as well as **antimicrobial peptides**. Primary granules can be exocytosed extracellularly or fuse internally with phagosomes to destroy ingested pathogens.
+2. **Secondary (Specific) Granules:** Contain antimicrobial enzymes such as **lysozyme**, together with proteins that sequester iron—such as **lactoferrin** (which binds free iron) and **lipocalin-2** (which blocks bacterial siderophore-mediated iron uptake). Starving microorganisms of essential metals such as iron is termed **nutritional immunity**, a mechanism explored further in the mucosal immunology chapter [@pmc8082489].
+3. **Tertiary (Gelatinase) Granules:** Contain matrix-degrading enzymes (such as gelatinases) that remodel the **extracellular matrix**, facilitating neutrophil migration through connective tissues to reach sites of infection [@jaci2020tertiary].
+
+**Phagocytosis and the Respiratory Burst:** **Phagocytosis** is the receptor-mediated internalization of particulate matter, such as bacteria or fungi. Engagement of microbial surface ligands by neutrophil phagocytic receptors triggers actin cytoskeletal remodeling that engulfs the microbe into a membrane-bound vesicle called a **phagosome**. To kill the internalized pathogen, the phagosome fuses with lysosomes and primary granules to form a **phagolysosome**.
+
+Concurrently with phagosome maturation, neutrophils initiate the **respiratory burst**: a multiprotein enzyme complex called **NADPH oxidase** assembles on the phagolysosome membrane and consumes molecular oxygen ($\text{O}_2$) to generate **reactive oxygen species (ROS)**, beginning with the **superoxide anion ($\text{O}_2^{\bullet-}$)**. ROS exert direct bactericidal toxicity by oxidizing microbial lipids, proteins, and DNA, acting synergistically with lysosomal and primary-granule hydrolases inside the phagolysosome [@pmc7923022].
+
+**NETosis:** Neutrophils also deploy a dramatic last-resort defense mechanism called **NETosis**. When confronting pathogens that are too large to phagocytose (such as fungal hyphae) or overwhelming bacterial loads, a neutrophil undergoes a specialized form of lytic cell death in which its nuclear chromatin decondenses and mixes with cytoplasmic and granule proteins. Upon plasma membrane rupture, the cell extrudes web-like **neutrophil extracellular traps (NETs)** composed of DNA fibers studded with histones, antimicrobial peptides, and granule enzymes. NETs physically ensnare microbes—much like fish in a net—preventing dissemination and concentrating antimicrobial effectors, though high local concentrations of ROS and proteases during NETosis can also injure surrounding host tissue [@papayannopoulos2018nets].
+
+### Mast Cells
+
+A fourth granule-rich innate leukocyte is the **mast cell**. Like eosinophils and basophils, mast cells participate in **allergic reactions** and store abundant **histamine** in their cytoplasmic granules. Unlike circulating granulocytes, however, mast cells are rarely found in the bloodstream; instead, mature mast cells reside permanently within peripheral tissues—particularly near epithelial barriers and blood vessels.
+
+### Monocytes and Macrophages
+
+Continuing along the myeloid lineage, **monocytes** account for **2–8%** of circulating leukocytes in human blood. Upon detecting inflammatory signals, blood monocytes extravasate into infected or damaged tissues and differentiate into **macrophages**.
+
+**Macrophages** are large, professional phagocytic cells whose primary functions include engulfing and digesting microorganisms as well as clearing cellular debris and apoptotic host cells. In addition to arising from recruited blood monocytes during inflammation, many tissue-resident macrophage populations originate during embryonic development from the **fetal liver** (and yolk sac) and maintain themselves locally throughout life via **self-renewal**.
+
+### Dendritic Cells: Conventional (cDCs) and Plasmacytoid (pDCs)
+
+While macrophages can contribute to adaptive activation, the leukocyte originally identified as the primary **"bridge" between the innate and adaptive immune systems** is the **dendritic cell (DC)**. Discovered in the 1970s by Ralph Steinman, dendritic cells were named for their long, tree-like cytoplasmic projections resembling neuronal dendrites. DCs continuously sample surrounding extracellular fluid through non-specific uptake (**macropinocytosis**) and specialize in processing antigens to activate naive **T cells**.
+
+Among the multiple dendritic cell subsets, two major populations will recur throughout this textbook:
+
+* **Conventional Dendritic Cells (cDCs, or simply DCs):** Specialized antigen-presenting cells that capture microbial antigens in peripheral tissues and migrate to secondary lymphoid organs to prime T-cell responses.
+* **Plasmacytoid Dendritic Cells (pDCs):** Express specialized intracellular nucleic-acid sensors that make them exceptionally adept at detecting **viruses**. Upon viral recognition, pDCs produce massive quantities of **type I interferons**, potent antiviral cytokines that induce an antiviral state in neighboring cells [@pmid24854591].
+
+### Innate Cells of the Lymphoid Lineage: NK Cells, LTi Cells, and ILCs
+
+Finally, several innate immune populations arise from the **common lymphoid progenitor (CLP)** rather than the myeloid lineage:
+
+* **Natural Killer (NK) Cells:** Identified in the 1970s, NK cells are cytotoxic innate lymphocytes that play critical roles in **antiviral** and **antitumor** immunity.
+* **Lymphoid Tissue-Inducer (LTi) Cells:** Identified in 1997, LTi cells are required during embryonic development for the organogenesis of **secondary lymphoid organs** (such as lymph nodes and Peyer's patches).
+* **Innate Lymphoid Cells (ILCs):** Identified in the late 2000s, ILCs lack rearranged antigen receptors (TCR/BCR) and function primarily to **amplify and tailor immune responses** via rapid cytokine secretion rather than direct pathogen recognition.
+
+## Interactive Exploration: Innate Immune Cell Explorer {#sec-ch03-interactive}
+
+::: {.callout-tip icon="false"}
+## Guided Simulation Tasks
+
+Use **Interactive Explorer 3.1** below to compare the developmental origins, circulating frequencies, and effector weapons of the innate leukocytes covered in this chapter:
+
+1. **Lineage Mapping:** Filter or select cells derived from the **Common Myeloid Progenitor (CMP)** versus the **Common Lymphoid Progenitor (CLP)** and verify which innate cells belong to each branch.
+2. **Granulocyte & Neutrophil Arsenal:** Compare **neutrophils**, **eosinophils**, and **basophils**, then trace the three neutrophil granule classes (primary, secondary/nutritional immunity, and tertiary) alongside **NADPH oxidase respiratory burst** and **NETosis**.
+3. **Bridging to Adaptive Immunity:** Contrast **macrophages**, **conventional dendritic cells (cDCs)**, and **plasmacytoid dendritic cells (pDCs)** in phagocytosis, macropinocytosis, T-cell priming, and type I interferon secretion.
+:::
+
+::: {.content-visible when-format="html"}
+```{=html}
+<iframe
+  src="[https://bios355.github.io/innateimmunecells/](https://bios355.github.io/innateimmunecells/)"
+  title="Interactive Explorer 3.1: Innate Immune Cells Explorer"
+  width="100%"
+  height="600"
+  style="width: 100%; height: 600px; border: 1px solid #d0d7de; border-radius: 8px; display: block;"
+  loading="lazy">
+</iframe>
+```
+<p style="font-size: 0.9em; margin-top: 0.4rem;">
+  <a href="https://bios355.github.io/innateimmunecells/" target="_blank" rel="noopener">Open Interactive Explorer 3.1 in a full-screen tab ↗</a>
+</p>
+:::
+
+::: {.content-visible when-format="pdf"}
+> **Interactive Simulation Available Online:** Open `https://bios355.github.io/innateimmunecells/` to explore the interactive innate immune cell comparison tool developed for this chapter.
+:::
+
+## Check Your Understanding {#sec-ch03-self-check}
+
+1. **A patient has a genetic loss-of-function mutation in a core subunit of the NADPH oxidase complex. Which innate antimicrobial mechanism is directly impaired?**
+   - A) Generation of superoxide anion ($\text{O}_2^{\bullet-}$) and reactive oxygen species during the phagolysosomal respiratory burst
+   - B) Chelation of free iron by lactoferrin inside neutrophil secondary granules
+   - C) Secretion of type I interferons by plasmacytoid dendritic cells via macropinocytosis
+   - D) Histamine release from tissue-resident mast cell granules during allergic reactions
+
+::: {.callout-note collapse="true"}
+## Show Answer & Rationale (Question 1)
+**Correct Answer: A.** During phagocytosis, NADPH oxidase assembles on the phagolysosome membrane and uses $\text{O}_2$ to produce superoxide anion ($\text{O}_2^{\bullet-}$) and downstream reactive oxygen species (ROS) that oxidize microbial lipids, proteins, and DNA [@pmc7923022].
+:::
+
+2. **Which pairing correctly matches a neutrophil granule class with its cargo and physiological function?**
+   - A) Secondary (specific) granules — lactoferrin and lipocalin-2; restrict bacterial iron acquisition (nutritional immunity)
+   - B) Primary (azurophilic) granules — gelatinase; remodel extracellular matrix to promote tissue entry
+   - C) Tertiary granules — myeloperoxidase and elastase; fuse exclusively with nuclear chromatin during NETosis
+   - D) Secondary granules — histamine and eosin-binding proteins; mediate helminth expulsion
+
+::: {.callout-note collapse="true"}
+## Show Answer & Rationale (Question 2)
+**Correct Answer: A.** Neutrophil secondary granules contain lysozyme as well as iron-sequestering proteins such as lactoferrin and lipocalin-2 that starve bacteria of iron through nutritional immunity [@pmc8082489]. Primary granules carry elastase and myeloperoxidase, while tertiary granules carry matrix-remodeling gelatinases [@jaci2020tertiary].
+:::
+
+3. **Which innate immune cells arise from the Common Lymphoid Progenitor (CLP) rather than the Common Myeloid Progenitor (CMP)?**
+   - A) Natural killer (NK) cells, lymphoid tissue-inducer (LTi) cells, and innate lymphoid cells (ILCs)
+   - B) Plasmacytoid dendritic cells (pDCs), monocytes, and mast cells
+   - C) Neutrophils, eosinophils, and basophils
+   - D) Tissue-resident macrophages, conventional dendritic cells (cDCs), and platelets
+
+::: {.callout-note collapse="true"}
+## Show Answer & Rationale (Question 3)
+**Correct Answer: A.** Although most innate leukocytes derive from the common myeloid progenitor, NK cells, LTi cells, and ILCs differentiate from the common lymphoid progenitor in the bone marrow.
+:::
+
+## Chapter Summary & High-Yield Reference {#sec-ch03-summary}
+
+| Cell Type | Lineage | Primary Location / Blood % | Key Granules / Mediators | Core Innate Function |
+| :--- | :--- | :--- | :--- | :--- |
+| **Neutrophil (PMN)** | Myeloid | Blood (40–60%); recruited to infected tissues | Primary (elastase, MPO), Secondary (lysozyme, lactoferrin, lipocalin-2), Tertiary (gelatinase), ROS, NETs | Rapid phagocytosis, respiratory burst, nutritional immunity, and NETosis |
+| **Eosinophil** | Myeloid | Blood (1–4%); mucosal tissues | Acidophilic granules (proteases, histamine, antimicrobial peptides) | Helminth parasite defense; contributes to asthma and allergic tissue damage |
+| **Basophil** | Myeloid | Blood (0.5–1%) | Basophilic granules (histamine) | Mediates allergic reactions with minimal direct tissue damage |
+| **Mast Cell** | Myeloid | Tissue-resident (rare in blood) | Histamine-rich cytoplasmic granules | Immediate allergic responses and local vascular/epithelial signaling |
+| **Monocyte / Macrophage** | Myeloid | Blood monocytes (2–8%) → tissue macrophages (also fetal liver-derived) | Lysosomal hydrolases, ROS, inflammatory cytokines | Phagocytosis of microbes, dead cells, and debris; tissue homeostasis |
+| **Dendritic Cell (cDC & pDC)** | Myeloid | Peripheral tissues & lymphoid organs | cDC: antigen-processing machinery; pDC: **type I interferons** | Bridges innate and adaptive immunity (T-cell priming); pDCs drive antiviral defense |
+| **NK Cell, LTi Cell, ILC** | Lymphoid | Blood, secondary lymphoid organs, mucosal tissues | NK: cytotoxic granules; ILC/LTi: effector cytokines | Antiviral/antitumor killing (NK), lymphoid organogenesis (LTi), response amplification (ILC) |
