@@ -148,7 +148,7 @@ Use **Interactive Explorer 3.1** below to compare the developmental origins, cir
 :::
 
 ::: {.content-visible when-format="pdf"}
-> **Interactive Simulation Available Online:** Open `https://bios355.github.io/innateimmunecells/` to explore the interactive innate immune cell comparison tool developed for this chapter.
+> **Interactive Simulation Available Online:**
 :::
 
 ## Check Your Understanding {#sec-ch03-self-check}
