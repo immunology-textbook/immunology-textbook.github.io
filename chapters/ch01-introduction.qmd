@@ -126,7 +126,7 @@ Use **Interactive Explorer 1.1** below to connect historical milestones with hos
 **Correct Answer: A.** Innate leukocytes respond first with a generalized defense upon barrier breach and help activate adaptive T and B cells, which express specific TCRs/BCRs and form immunological memory.
 :::
 
-## Chapter Summary & High-Yield Reference {#sec-ch01-summary}
+## Chapter Summary & References {#sec-ch01-summary}
 
 | Category | Key Examples | Primary Location / Source | Core Function |
 | :--- | :--- | :--- | :--- |
