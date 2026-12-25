@@ -186,7 +186,7 @@ Use **Interactive Explorer 3.1** below to compare the developmental origins, cir
 **Correct Answer: A.** Although most innate leukocytes derive from the common myeloid progenitor, NK cells, LTi cells, and ILCs differentiate from the common lymphoid progenitor in the bone marrow.
 :::
 
-## Chapter Summary & High-Yield Reference {#sec-ch03-summary}
+## Chapter Summary & References {#sec-ch03-summary}
 
 | Cell Type | Lineage | Primary Location / Blood % | Key Granules / Mediators | Core Innate Function |
 | :--- | :--- | :--- | :--- | :--- |
