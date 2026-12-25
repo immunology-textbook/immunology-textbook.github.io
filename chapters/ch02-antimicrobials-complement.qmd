@@ -160,7 +160,7 @@ Use **Interactive Explorer 2.1** below to perturb the complement cascade and epi
 **Correct Answer: A.** Lysozyme cleaves peptidoglycan. Gram-positive bacteria display a thick outer peptidoglycan layer directly exposed to tears, saliva, and phagocyte secretions, whereas Gram-negative bacteria protect their thin peptidoglycan layer beneath an outer lipid membrane.
 :::
 
-## Chapter Summary & High-Yield Reference {#sec-ch02-summary}
+## Chapter Summary &  References {#sec-ch02-summary}
 
 | Pathway / Defense | Initiator / Trigger | Key Enzymes & Convertases | Primary Effector Outcome |
 | :--- | :--- | :--- | :--- |
