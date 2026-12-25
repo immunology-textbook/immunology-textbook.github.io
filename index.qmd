@@ -1,6 +1,6 @@
 # Preface {.unnumbered}
 
-Welcome to **Foundations of Immunology**, an open-access, interactive textbook designed for undergraduate immunology courses. Rather than treating immunology as a static catalog of surface markers and cytokines, each chapter pairs mechanistic frameworks with interactive simulations and primary experimental literature.
+Welcome to **Foundations of Immunology**, an open-access, interactive textbook designed for undergraduate immunology courses.
 
 ## How to Use This Book
 
@@ -12,4 +12,4 @@ Welcome to **Foundations of Immunology**, an open-access, interactive textbook d
 
 This textbook is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Instructors and students are free to share and adapt the text for non-commercial educational use with appropriate attribution.
 
-*Editorial Note:* All chapter text and scientific content were written by the author. Google Gemini was used as assistance to generate the code for the interactive simulations and web formatting..
+*Editorial Note:* All chapter text and scientific content were written by the author. Google Gemini was used as assistance to generate the code for the interactive simulations and web formatting.
