@@ -1,0 +1,2285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Innate Immunity: Cells</title>
+  <!-- Tailwind CSS via CDN for clean, responsive biomedical styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Inter Font for crisp academic readability -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            navy: '#0f172a',
+            tealbrand: '#0d9488',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+       
+    /* Custom scrollbar for lineage container on small screens */
+    .thin-scroll::-webkit-scrollbar {
+      height: 6px;
+      width: 6px;
+    }
+    .thin-scroll::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between py-3 gap-3">
+        <!-- Brand / Title -->
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-slate-900 text-teal-400 flex items-center justify-center shadow-sm shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="10" cy="10" r="2.2" fill="currentColor" />
+              <circle cx="15" cy="13.5" r="1.8" fill="currentColor" />
+              <circle cx="11.5" cy="15.5" r="1.4" fill="currentColor" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 leading-tight">
+              Innate Immunity: Cells
+            </h1>
+          </div>
+        </div>
+
+        <!-- 4-Module Navigation Tabs -->
+        <nav class="flex items-center gap-1.5 overflow-x-auto thin-scroll pb-1 md:pb-0" aria-label="Study Modules">
+          <button onclick="switchModule('foundations')" id="nav-foundations"
+            class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-slate-900 text-white shadow-sm">
+            1. Key Characteristics &amp; Lineage
+          </button>
+          <button onclick="switchModule('atlas')" id="nav-atlas"
+            class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all text-slate-600 hover:bg-slate-100 hover:text-slate-900">
+            2. Innate Immune Cells
+          </button>
+          <button onclick="switchModule('mechanisms')" id="nav-mechanisms"
+            class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all text-slate-600 hover:bg-slate-100 hover:text-slate-900">
+            3. Killing Mechanisms
+          </button>
+          <button onclick="switchModule('practice')" id="nav-practice"
+            class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all text-slate-600 hover:bg-slate-100 hover:text-slate-900">
+            4. Practice &amp; Quiz
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- ===================================================================== -->
+    <!-- MODULE 1: FOUNDATIONS & LINEAGE                                       -->
+    <!-- ===================================================================== -->
+    <section id="module-foundations" class="module-section space-y-10">
+      <!-- Intro Banner -->
+      <div class="bg-gradient-to-r from-slate-900 to-slate-800 rounded-2xl p-6 sm:p-8 text-white shadow-md">
+        <span class="inline-block px-3 py-1 rounded-full bg-teal-500/20 text-teal-300 text-xs font-semibold tracking-wide uppercase mb-3">
+          Module 1 • Key Characteristics &amp; Lineage
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Innate Immune Cells</h2>
+        <p class="mt-2 text-slate-300 text-sm sm:text-base max-w-3xl">
+          Explore the defining characteristics of the innate immune system and the lymphoid vs myeloid lineage
+        </p>
+      </div>
+
+      <!-- Section A: Main Characteristics vs Adaptive Immunity -->
+      <div class="space-y-4">
+        <div>
+          <h3 class="text-xl font-bold text-slate-900">Main Characteristics of the Innate Immune System vs Adaptive Immune System</h3>
+          <p class="text-sm text-slate-500">Click any card to compare how the innate and adaptive immune systems handle each feature.</p>
+        </div>
+       
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-start">
+          <!-- Card 1 -->
+          <div onclick="toggleCharacteristicCard(this)"
+            onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleCharacteristicCard(this);}"
+            role="button" tabindex="0" aria-expanded="false"
+            class="char-card cursor-pointer bg-white rounded-2xl border border-slate-200 hover:border-teal-400 p-5 shadow-sm transition-all flex flex-col gap-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="w-7 h-7 rounded-lg bg-teal-50 text-teal-700 font-bold flex items-center justify-center text-xs shrink-0">1</span>
+                <span class="card-hint text-[11px] font-semibold text-slate-400">Click to compare</span>
+              </div>
+              <div>
+                <h4 class="text-base font-bold text-slate-900 leading-snug">How does it recognize threats?</h4>
+                <p class="text-xs text-slate-500 mt-1">Target specificity</p>
+              </div>
+            </div>
+
+            <div class="char-comparison hidden pt-3.5 border-t border-slate-100 space-y-2.5">
+              <div class="p-3 rounded-xl bg-teal-50/70 border border-teal-200/80 space-y-1">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-teal-800">Innate Immunity</span>
+                <p class="text-xs text-slate-700 leading-relaxed">
+                  <strong>General recognition:</strong> Detects shared microbial structures (<strong>PAMPs</strong>) and dying/damaged host cells (<strong>DAMPs</strong>) via PRRs.
+                </p>
+              </div>
+              <div class="p-3 rounded-xl bg-sky-50/70 border border-sky-200/80 space-y-1">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-sky-800">Adaptive Immunity</span>
+                <p class="text-xs text-slate-700 leading-relaxed">
+                  <strong>Specific recognition:</strong> Distinguishes unique, individual <strong>antigens</strong> using B-cell receptors (antibodies) and T-cell receptors.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div onclick="toggleCharacteristicCard(this)"
+            onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleCharacteristicCard(this);}"
+            role="button" tabindex="0" aria-expanded="false"
+            class="char-card cursor-pointer bg-white rounded-2xl border border-slate-200 hover:border-amber-400 p-5 shadow-sm transition-all flex flex-col gap-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="w-7 h-7 rounded-lg bg-amber-50 text-amber-700 font-bold flex items-center justify-center text-xs shrink-0">2</span>
+                <span class="card-hint text-[11px] font-semibold text-slate-400">Click to compare</span>
+              </div>
+              <div>
+                <h4 class="text-base font-bold text-slate-900 leading-snug">When does it respond?</h4>
+                <p class="text-xs text-slate-500 mt-1">Response timing</p>
+              </div>
+            </div>
+
+            <div class="char-comparison hidden pt-3.5 border-t border-slate-100 space-y-2.5">
+              <div class="p-3 rounded-xl bg-amber-50/70 border border-amber-200/80 space-y-1">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800">Innate Immunity</span>
+                <p class="text-xs text-slate-700 leading-relaxed">
+                  <strong>Rapid first responders:</strong> Generally the <strong>first to respond</strong> to infections, acting immediately upon entry.
+                </p>
+              </div>
+              <div class="p-3 rounded-xl bg-sky-50/70 border border-sky-200/80 space-y-1">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-sky-800">Adaptive Immunity</span>
+                <p class="text-xs text-slate-700 leading-relaxed">
+                  <strong>Delayed primary response:</strong> Requires <strong>days to weeks</strong> to activate and expand antigen-specific lymphocytes.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div onclick="toggleCharacteristicCard(this)"
+            onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleCharacteristicCard(this);}"
+            role="button" tabindex="0" aria-expanded="false"
+            class="char-card cursor-pointer bg-white rounded-2xl border border-slate-200 hover:border-indigo-400 p-5 shadow-sm transition-all flex flex-col gap-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="w-7 h-7 rounded-lg bg-indigo-50 text-indigo-700 font-bold flex items-center justify-center text-xs shrink-0">3</span>
+                <span class="card-hint text-[11px] font-semibold text-slate-400">Click to compare</span>
+              </div>
+              <div>
+                <h4 class="text-base font-bold text-slate-900 leading-snug">Does it remember past infections?</h4>
+                <p class="text-xs text-slate-500 mt-1">Immunological recall</p>
+              </div>
+            </div>
+
+            <div class="char-comparison hidden pt-3.5 border-t border-slate-100 space-y-2.5">
+              <div class="p-3 rounded-xl bg-indigo-50/70 border border-indigo-200/80 space-y-1">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-indigo-800">Innate Immunity</span>
+                <p class="text-xs text-slate-700 leading-relaxed">
+                  <strong>No memory:</strong> Cannot generate memory—re-exposure triggers the same baseline response.
+                </p>
+              </div>
+              <div class="p-3 rounded-xl bg-sky-50/70 border border-sky-200/80 space-y-1">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-sky-800">Adaptive Immunity</span>
+                <p class="text-xs text-slate-700 leading-relaxed">
+                  <strong>Immunological memory:</strong> Generates long-lived memory cells for a faster, stronger response upon re-exposure.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div onclick="toggleCharacteristicCard(this)"
+            onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleCharacteristicCard(this);}"
+            role="button" tabindex="0" aria-expanded="false"
+            class="char-card cursor-pointer bg-white rounded-2xl border border-slate-200 hover:border-rose-400 p-5 shadow-sm transition-all flex flex-col gap-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="w-7 h-7 rounded-lg bg-rose-50 text-rose-700 font-bold flex items-center justify-center text-xs shrink-0">4</span>
+                <span class="card-hint text-[11px] font-semibold text-slate-400">Click to compare</span>
+              </div>
+              <div>
+                <h4 class="text-base font-bold text-slate-900 leading-snug">How is it established?</h4>
+                <p class="text-xs text-slate-500 mt-1">Origin of defense</p>
+              </div>
+            </div>
+
+            <div class="char-comparison hidden pt-3.5 border-t border-slate-100 space-y-2.5">
+              <div class="p-3 rounded-xl bg-rose-50/70 border border-rose-200/80 space-y-1">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-rose-800">Innate Immunity</span>
+                <p class="text-xs text-slate-700 leading-relaxed">
+                  <strong>Not acquired over time:</strong> Built-in defenses are already in place before any pathogen exposure.
+                </p>
+              </div>
+              <div class="p-3 rounded-xl bg-sky-50/70 border border-sky-200/80 space-y-1">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-sky-800">Adaptive Immunity</span>
+                <p class="text-xs text-slate-700 leading-relaxed">
+                  <strong>Acquired over time:</strong> Develops and tailors itself through exposure to specific pathogens or immunization.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Section C: Interactive Hematopoietic Lineage Explorer -->
+      <div class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+          <div>
+            <h3 class="text-xl font-bold text-slate-900">Interactive Hematopoietic Lineage Explorer</h3>
+            <p class="text-sm text-slate-500">
+              Innate immune cells mostly come from the <strong>myeloid lineage</strong>. Click any cell or progenitor to trace its lineage path and compartment.
+            </p>
+          </div>
+          <button onclick="resetLineageSelection()" class="self-start sm:self-auto px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 text-slate-700 hover:bg-slate-300 transition">
+            Reset Highlight
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Interactive Tree Diagram -->
+          <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm space-y-5 overflow-x-auto thin-scroll">
+            <!-- Compartment 1: Bone Marrow -->
+            <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Compartment: Bone Marrow</span>
+                <span class="text-xs text-slate-400">Origin of all lineages</span>
+              </div>
+              <!-- Root HSC -->
+              <div class="flex justify-center">
+                <button data-node="hsc" onclick="selectLineageNode('hsc')" class="lineage-node px-4 py-2 rounded-xl border-2 border-purple-300 bg-purple-50 text-purple-900 text-xs sm:text-sm font-bold shadow-sm hover:shadow transition">
+                  Multipotent Hematopoietic Stem Cell
+                </button>
+              </div>
+              <!-- Progenitors Row -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-200">
+                <div class="bg-sky-50/70 rounded-xl p-3 border border-sky-200 flex flex-col items-center gap-2">
+                  <span class="text-[11px] font-bold uppercase text-sky-700">Lymphoid Lineage</span>
+                  <button data-node="clp" onclick="selectLineageNode('clp')" class="lineage-node w-full px-3 py-2 rounded-lg border border-sky-300 bg-white text-sky-900 text-xs font-bold hover:bg-sky-100 transition">
+                    Common Lymphoid Progenitor
+                  </button>
+                </div>
+                <div class="bg-amber-50/70 rounded-xl p-3 border border-amber-200 flex flex-col items-center gap-2">
+                  <span class="text-[11px] font-bold uppercase text-amber-800">Myeloid Lineage (Most Innate Cells)</span>
+                  <button data-node="cmp" onclick="selectLineageNode('cmp')" class="lineage-node w-full px-3 py-2 rounded-lg border border-amber-300 bg-white text-amber-900 text-xs font-bold hover:bg-amber-100 transition">
+                    Common Myeloid Progenitor
+                  </button>
+                  <div class="grid grid-cols-2 gap-2 w-full">
+                    <button data-node="gmp" onclick="selectLineageNode('gmp')" class="lineage-node px-2 py-1.5 rounded-lg border border-amber-300 bg-white text-amber-900 text-[11px] font-semibold hover:bg-amber-100 transition">
+                      Granulocyte / Macrophage Progenitor
+                    </button>
+                    <button data-node="mep" onclick="selectLineageNode('mep')" class="lineage-node px-2 py-1.5 rounded-lg border border-rose-200 bg-white text-rose-900 text-[11px] font-semibold hover:bg-rose-50 transition">
+                      Megakaryocyte / Erythrocyte Progenitor
+                    </button>
+                  </div>
+                  <div class="grid grid-cols-2 gap-2 w-full">
+                    <div class="text-[10px] text-center text-amber-700 font-medium">↓ To Blood Innate Cells</div>
+                    <div class="flex gap-1 justify-center">
+                      <button data-node="megakaryocyte" onclick="selectLineageNode('megakaryocyte')" class="lineage-node px-2 py-1 rounded border border-rose-200 bg-white text-[10px] font-semibold text-rose-800">Megakaryocyte</button>
+                      <button data-node="erythroblast" onclick="selectLineageNode('erythroblast')" class="lineage-node px-2 py-1 rounded border border-rose-200 bg-white text-[10px] font-semibold text-rose-800">Erythroblast</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Compartment 2: Blood -->
+            <div class="rounded-xl border border-slate-200 bg-sky-50/40 p-4 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-sky-800">Compartment: Blood</span>
+                <span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded-full border border-teal-200">Circulating Cells</span>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-2.5">
+                <!-- Lymphoid in Blood -->
+                <div class="md:col-span-4 bg-white rounded-xl p-2.5 border border-sky-200 space-y-1.5">
+                  <div class="text-[10px] font-bold uppercase text-sky-700">From Lymphoid</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <button data-node="bcell" onclick="selectLineageNode('bcell')" class="lineage-node px-2.5 py-1 rounded-lg border border-sky-200 bg-sky-50 text-xs font-semibold text-sky-900">B cell</button>
+                    <button data-node="tcell" onclick="selectLineageNode('tcell')" class="lineage-node px-2.5 py-1 rounded-lg border border-sky-200 bg-sky-50 text-xs font-semibold text-sky-900">T cell</button>
+                    <button data-node="nkcell" onclick="selectLineageNode('nkcell')" class="lineage-node px-2.5 py-1 rounded-lg border border-teal-300 bg-teal-50 text-xs font-semibold text-teal-900">NK cell</button>
+                    <button data-node="ilc" onclick="selectLineageNode('ilc')" class="lineage-node px-2.5 py-1 rounded-lg border border-teal-300 bg-teal-50 text-xs font-semibold text-teal-900">ILC</button>
+                  </div>
+                </div>
+                <!-- Myeloid in Blood -->
+                <div class="md:col-span-6 bg-white rounded-xl p-2.5 border border-amber-200 space-y-2">
+                  <div class="flex flex-wrap items-center justify-between gap-1">
+                    <span class="text-[10px] font-bold uppercase text-amber-800">From Myeloid (GMP)</span>
+                    <span class="text-[10px] font-semibold text-amber-700 bg-amber-50 px-1.5 py-0.5 rounded border border-amber-200">Granulocytes / PMNs highlighted</span>
+                  </div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <button data-node="immature_dc" onclick="selectLineageNode('immature_dc')" class="lineage-node px-2.5 py-1 rounded-lg border border-teal-300 bg-teal-50 text-xs font-semibold text-teal-900">Immature Dendritic Cell</button>
+                    <button data-node="neutrophil" onclick="selectLineageNode('neutrophil')" class="lineage-node px-2.5 py-1 rounded-lg border-2 border-amber-400 bg-amber-50 text-xs font-bold text-amber-950">Neutrophil</button>
+                    <button data-node="eosinophil" onclick="selectLineageNode('eosinophil')" class="lineage-node px-2.5 py-1 rounded-lg border-2 border-amber-400 bg-amber-50 text-xs font-bold text-amber-950">Eosinophil</button>
+                    <button data-node="basophil" onclick="selectLineageNode('basophil')" class="lineage-node px-2.5 py-1 rounded-lg border-2 border-amber-400 bg-amber-50 text-xs font-bold text-amber-950">Basophil</button>
+                    <button data-node="mast_precursor" onclick="selectLineageNode('mast_precursor')" class="lineage-node px-2.5 py-1 rounded-lg border border-amber-200 bg-slate-50 text-xs font-semibold text-slate-800">Precursor of Mast Cell</button>
+                    <button data-node="monocyte" onclick="selectLineageNode('monocyte')" class="lineage-node px-2.5 py-1 rounded-lg border border-teal-300 bg-teal-50 text-xs font-semibold text-teal-900">Monocyte</button>
+                  </div>
+                </div>
+                <!-- Megakaryocyte / Erythrocyte in Blood -->
+                <div class="md:col-span-2 bg-white rounded-xl p-2.5 border border-rose-200 space-y-1.5">
+                  <div class="text-[10px] font-bold uppercase text-rose-700">From MEP</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <button data-node="platelets" onclick="selectLineageNode('platelets')" class="lineage-node px-2 py-1 rounded-lg border border-rose-200 bg-rose-50 text-xs font-semibold text-rose-900">Platelets</button>
+                    <button data-node="erythrocyte" onclick="selectLineageNode('erythrocyte')" class="lineage-node px-2 py-1 rounded-lg border border-rose-200 bg-rose-50 text-xs font-semibold text-rose-900">Erythrocyte</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Compartment 3: Tissues & Effector Cells -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <!-- Lymphoid Tissues -->
+              <div class="rounded-xl border border-indigo-200 bg-indigo-50/40 p-4 space-y-2.5">
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-800">Lymphoid Tissues &amp; Effector Cells</span>
+                <div class="flex flex-wrap gap-1.5">
+                  <button data-node="bcell" onclick="selectLineageNode('bcell')" class="lineage-node px-2.5 py-1 rounded-lg border border-indigo-200 bg-white text-xs font-semibold text-indigo-900">B cell → Plasma cell</button>
+                  <button data-node="tcell" onclick="selectLineageNode('tcell')" class="lineage-node px-2.5 py-1 rounded-lg border border-indigo-200 bg-white text-xs font-semibold text-indigo-900">T cell → Activated T cell</button>
+                  <button data-node="nkcell" onclick="selectLineageNode('nkcell')" class="lineage-node px-2.5 py-1 rounded-lg border border-teal-300 bg-teal-50 text-xs font-semibold text-teal-900">NK cell → Activated NK cell</button>
+                  <button data-node="ilc" onclick="selectLineageNode('ilc')" class="lineage-node px-2.5 py-1 rounded-lg border border-teal-300 bg-teal-50 text-xs font-semibold text-teal-900">ILC → Activated ILC</button>
+                  <button data-node="mature_dc" onclick="selectLineageNode('mature_dc')" class="lineage-node px-2.5 py-1 rounded-lg border border-teal-300 bg-teal-50 text-xs font-semibold text-teal-900">Mature Dendritic Cell</button>
+                </div>
+              </div>
+              <!-- Non-Lymphoid Tissues -->
+              <div class="rounded-xl border border-teal-200 bg-teal-50/40 p-4 space-y-2.5">
+                <span class="text-xs font-bold uppercase tracking-wider text-teal-800">Non-Lymphoid Tissues</span>
+                <div class="flex flex-wrap gap-1.5">
+                  <button data-node="immature_dc" onclick="selectLineageNode('immature_dc')" class="lineage-node px-2.5 py-1 rounded-lg border border-teal-300 bg-white text-xs font-semibold text-teal-900">Immature Dendritic Cell</button>
+                  <button data-node="mast_cell" onclick="selectLineageNode('mast_cell')" class="lineage-node px-2.5 py-1 rounded-lg border border-teal-300 bg-white text-xs font-semibold text-teal-900">Mast Cell</button>
+                  <button data-node="macrophage" onclick="selectLineageNode('macrophage')" class="lineage-node px-2.5 py-1 rounded-lg border border-teal-300 bg-white text-xs font-semibold text-teal-900">Macrophage</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lineage Info Panel -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+            <div id="lineage-info-panel" class="space-y-4">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">
+                <span class="w-2 h-2 rounded-full bg-teal-500"></span>
+                Lineage Inspector
+              </div>
+              <h4 class="text-lg font-extrabold text-slate-900">Select a Cell or Progenitor</h4>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Click any node in the hematopoietic tree to highlight its developmental pathway from the <strong>multipotent hematopoietic stem cell</strong> in the bone marrow to the blood and tissues.
+              </p>
+              <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900">
+                <strong>Key Lecture Takeaway:</strong> Cells of the innate immune system mostly come from the <strong>myeloid lineage</strong> (plus NK cells and ILCs from the lymphoid lineage).
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- MODULE 2: INNATE IMMUNE CELLS                                                  -->
+    <!-- ===================================================================== -->
+    <section id="module-atlas" class="module-section hidden space-y-10">
+      <!-- Intro Banner -->
+      <div class="bg-gradient-to-r from-teal-700 to-slate-900 rounded-2xl p-6 sm:p-8 text-white shadow-md">
+        <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-teal-100 text-xs font-semibold tracking-wide uppercase mb-3">
+          Module 2 • Innate Immune Cells
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Innate Immune Cells, Abundance &amp; Staining</h2>
+        <p class="mt-2 text-teal-100 text-sm sm:text-base max-w-3xl">
+          Review innate immune cells, their location, origin, and functions
+        </p>
+      </div>
+
+      <!-- Top Lab Row: Abundance Bar Chart + Active Neutrophil Granule Sorter -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Circulating WBC Abundance Chart -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900">Circulating WBC Abundance</h3>
+            <p class="text-xs text-slate-500">Percentages of circulating white blood cells reported in the lecture.</p>
+          </div>
+          <div class="space-y-4">
+            <!-- Neutrophils -->
+            <div>
+              <div class="flex justify-between text-sm font-semibold mb-1">
+                <span class="text-slate-800">Neutrophils <span class="text-xs font-normal text-teal-700">(Most abundant immune cells)</span></span>
+                <span class="text-slate-900">40 – 60%</span>
+              </div>
+              <div class="w-full bg-slate-100 rounded-full h-3.5 overflow-hidden">
+                <div class="bg-teal-600 h-3.5 rounded-full" style="width: 60%"></div>
+              </div>
+            </div>
+            <!-- Monocytes -->
+            <div>
+              <div class="flex justify-between text-sm font-semibold mb-1">
+                <span class="text-slate-800">Monocytes</span>
+                <span class="text-slate-900">2 – 8%</span>
+              </div>
+              <div class="w-full bg-slate-100 rounded-full h-3.5 overflow-hidden">
+                <div class="bg-indigo-500 h-3.5 rounded-full" style="width: 14%"></div>
+              </div>
+            </div>
+            <!-- Eosinophils -->
+            <div>
+              <div class="flex justify-between text-sm font-semibold mb-1">
+                <span class="text-slate-800">Eosinophils</span>
+                <span class="text-slate-900">1 – 4%</span>
+              </div>
+              <div class="w-full bg-slate-100 rounded-full h-3.5 overflow-hidden">
+                <div class="bg-rose-500 h-3.5 rounded-full" style="width: 8%"></div>
+              </div>
+            </div>
+            <!-- Basophils -->
+            <div>
+              <div class="flex justify-between text-sm font-semibold mb-1">
+                <span class="text-slate-800">Basophils</span>
+                <span class="text-slate-900">0.5 – 1.0%</span>
+              </div>
+              <div class="w-full bg-slate-100 rounded-full h-3.5 overflow-hidden">
+                <div class="bg-purple-600 h-3.5 rounded-full" style="width: 3%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Learning: Neutrophil Granule Sorting Challenge -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between space-y-4">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 mb-1">Active Check</span>
+              <h3 class="text-lg font-bold text-slate-900">Neutrophil Granule Sorter</h3>
+              <p class="text-xs text-slate-500">Sort each cargo component into the correct neutrophil granule.</p>
+            </div>
+            <span id="granule-sort-score" class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 shrink-0">0 / 6</span>
+          </div>
+
+          <!-- Active Cargo Prompt -->
+          <div id="granule-sort-card" class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center space-y-1.5">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Where is this stored?</div>
+            <div id="granule-cargo-name" class="text-base sm:text-lg font-extrabold text-slate-900"></div>
+            <div id="granule-cargo-hint" class="text-xs text-slate-500"></div>
+          </div>
+
+          <!-- 3 Granule Target Buttons -->
+          <div class="grid grid-cols-3 gap-2">
+            <button data-type="primary" onclick="guessGranuleType('primary')" class="gran-sort-btn p-2.5 rounded-xl border-2 border-slate-200 hover:border-amber-500 hover:bg-amber-50/60 text-center transition">
+              <div class="text-xs font-extrabold text-slate-900">Primary</div>
+              <div class="text-[10px] font-medium text-slate-500">(Azurophilic)</div>
+            </button>
+            <button data-type="secondary" onclick="guessGranuleType('secondary')" class="gran-sort-btn p-2.5 rounded-xl border-2 border-slate-200 hover:border-teal-500 hover:bg-teal-50/60 text-center transition">
+              <div class="text-xs font-extrabold text-slate-900">Secondary</div>
+              <div class="text-[10px] font-medium text-slate-500">(Specific)</div>
+            </button>
+            <button data-type="tertiary" onclick="guessGranuleType('tertiary')" class="gran-sort-btn p-2.5 rounded-xl border-2 border-slate-200 hover:border-indigo-500 hover:bg-indigo-50/60 text-center transition">
+              <div class="text-xs font-extrabold text-slate-900">Tertiary</div>
+              <div class="text-[10px] font-medium text-slate-500">(Gelatinase)</div>
+            </button>
+          </div>
+
+          <!-- Instant Feedback & Reset -->
+          <div class="flex items-start justify-between gap-2 pt-2 border-t border-slate-100 min-h-[28px]">
+            <div id="granule-sort-feedback" class="text-xs font-semibold text-slate-500">Click the matching granule type above.</div>
+            <button onclick="resetGranuleSorter()" class="text-xs font-bold text-slate-500 hover:text-slate-900 underline shrink-0">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filterable Cell Cards Grid + Detail Drawer -->
+      <div class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h3 class="text-xl font-bold text-slate-900">Innate Immune Cell Profiles</h3>
+            <p class="text-sm text-slate-500">Filter by category or click any cell card to inspect its complete lecture profile.</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <button onclick="filterCells('all')" id="filter-all" class="cell-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white transition">All (6)</button>
+            <button onclick="filterCells('granulocyte')" id="filter-granulocyte" class="cell-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">Granulocytes</button>
+            <button onclick="filterCells('phagocyte')" id="filter-phagocyte" class="cell-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">Phagocytes</button>
+            <button onclick="filterCells('tissue')" id="filter-tissue" class="cell-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">Tissue / APCs</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Cell Cards Grid -->
+          <div id="cell-cards-grid" class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Detailed Cell Inspector Panel -->
+          <div id="cell-detail-panel" class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- MODULE 3: KILLING MECHANISMS                                          -->
+    <!-- ===================================================================== -->
+    <section id="module-mechanisms" class="module-section hidden space-y-10">
+      <!-- Intro Banner -->
+      <div class="bg-gradient-to-r from-indigo-900 to-slate-900 rounded-2xl p-6 sm:p-8 text-white shadow-md">
+        <span class="inline-block px-3 py-1 rounded-full bg-indigo-400/20 text-indigo-200 text-xs font-semibold tracking-wide uppercase mb-3">
+          Module 3 • Killing Mechanisms
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Phagocytosis, Respiratory Burst &amp; NETs</h2>
+        <p class="mt-2 text-indigo-100 text-sm sm:text-base max-w-3xl">
+          Step through how phagocytes internalize and destroy microbes using phagolysosomes and reactive oxygen species (ROS), and explore how neutrophils deploy Neutrophil Extracellular Traps (NETs).
+        </p>
+      </div>
+
+      <!-- Simulator 1: Phagocytosis & Neutrophil Respiratory Burst -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-4">
+          <div>
+            <h3 class="text-xl font-bold text-slate-900">Simulator 1: Phagocytosis &amp; Neutrophil Respiratory Burst</h3>
+            <p class="text-sm text-slate-500">Click through all 4 stages to watch the mechanism unfold, then complete the sequence and mechanism checks below.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="changePhagoStep(-1)" id="phago-prev" class="px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-100 disabled:opacity-40 transition">← Previous</button>
+            <span id="phago-step-counter" class="text-xs font-bold text-slate-500 px-2">Step 1 / 4</span>
+            <button onclick="changePhagoStep(1)" id="phago-next" class="px-3.5 py-2 rounded-xl bg-teal-600 text-white text-xs font-bold hover:bg-teal-700 disabled:opacity-40 transition">Next →</button>
+          </div>
+        </div>
+
+        <!-- Step Selector Pills -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+          <button onclick="setPhagoStep(0)" id="phago-tab-0" class="phago-tab px-3 py-2 rounded-xl text-xs font-bold text-left border transition">1. Recognition</button>
+          <button onclick="setPhagoStep(1)" id="phago-tab-1" class="phago-tab px-3 py-2 rounded-xl text-xs font-bold text-left border transition">2. Internalization</button>
+          <button onclick="setPhagoStep(2)" id="phago-tab-2" class="phago-tab px-3 py-2 rounded-xl text-xs font-bold text-left border transition">3. Fusion</button>
+          <button onclick="setPhagoStep(3)" id="phago-tab-3" class="phago-tab px-3 py-2 rounded-xl text-xs font-bold text-left border transition">4. Resp. Burst &amp; ROS</button>
+        </div>
+
+        <!-- Interactive SVG + Step Explanation -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 bg-slate-50 rounded-2xl border border-slate-200 p-4 flex items-center justify-center">
+            <div id="phago-svg-container" class="w-full max-w-lg">
+              <!-- Dynamic SVG rendered by JS -->
+            </div>
+          </div>
+          <div id="phago-text-panel" class="lg:col-span-5 space-y-4">
+            <!-- Dynamic text rendered by JS -->
+          </div>
+        </div>
+
+        <!-- ACTIVE UPGRADE 1A: Phagocytosis Step-Ordering Challenge -->
+        <div class="pt-6 border-t border-slate-200 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 mb-1">Active Check 1A • Sequencing</span>
+              <h4 class="text-base font-extrabold text-slate-900">Order the 4 Stages of Phagocytosis &amp; Killing</h4>
+              <p class="text-xs text-slate-500">Click the scrambled stage cards below in chronological order (Step 1 → Step 4).</p>
+            </div>
+            <div class="flex items-center gap-3 self-start sm:self-auto">
+              <span id="phago-order-score" class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">0 / 4 Ordered</span>
+              <button onclick="resetPhagoOrder()" class="text-xs font-bold text-slate-500 hover:text-slate-900 underline">Shuffle / Reset</button>
+            </div>
+          </div>
+
+          <!-- Numbered Target Slots -->
+          <div id="phago-order-slots" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Shuffled Stage Cards -->
+          <div id="phago-order-pool" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <!-- Populated by JS -->
+          </div>
+
+          <p id="phago-order-fb" class="text-xs font-semibold text-slate-500">Select Step 1 from the shuffled stages above.</p>
+        </div>
+
+        <!-- ACTIVE UPGRADE 1B: Phagolysosome & Respiratory Burst Mechanism Check -->
+        <div class="pt-6 border-t border-slate-200 space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 mb-1">Active Check 1B • Molecular Mechanism</span>
+              <h4 class="text-base font-extrabold text-slate-900">Phagolysosome &amp; Respiratory Burst Checkpoint</h4>
+            </div><span id="phago-mech-progress" class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">1 / 3</span>          
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+            <p id="phago-mech-q" class="text-sm font-bold text-slate-900 leading-snug"></p>
+            <div id="phago-mech-opts" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+            <div id="phago-mech-fb" class="text-xs font-semibold text-slate-500"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Simulator 2: Neutrophil Extracellular Traps (NETs) -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-4">
+          <div>
+            <h3 class="text-xl font-bold text-slate-900">Simulator 2: Neutrophil Extracellular Traps (NETs)</h3>
+            <p class="text-sm text-slate-500">Toggle the neutrophil state to observe this unique form of cell death, then complete the decision prompt below.</p>
+          </div>
+          <div class="inline-flex rounded-xl bg-slate-100 p-1 self-start">
+            <button onclick="setNetState(0)" id="net-btn-0" class="net-btn px-3 py-2 rounded-lg text-xs font-bold transition">1. Resting Neutrophil</button>
+            <button onclick="setNetState(1)" id="net-btn-1" class="net-btn px-3 py-2 rounded-lg text-xs font-bold transition">2. Activated / Lysis</button>
+            <button onclick="setNetState(2)" id="net-btn-2" class="net-btn px-3 py-2 rounded-lg text-xs font-bold transition">3. NETs Released</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-6 bg-slate-900 rounded-2xl p-4 flex items-center justify-center">
+            <div id="net-svg-container" class="w-full max-w-md">
+              <!-- Dynamic NETs SVG rendered by JS -->
+            </div>
+          </div>
+          <div id="net-text-panel" class="lg:col-span-6 space-y-4">
+            <!-- Dynamic NETs text rendered by JS -->
+          </div>
+        </div>
+
+        <!-- ACTIVE UPGRADE 2: NETs Decision Prompt -->
+        <div class="pt-6 border-t border-slate-200 space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-800 border border-indigo-200 mb-1">Active Check 2 • Decision Prompt</span>
+              <h4 class="text-base font-extrabold text-slate-900">When &amp; At What Cost Are NETs Deployed?</h4>
+            </div>
+            <span id="nets-decision-step" class="text-xs font-extrabold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Decision 1 / 2</span>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+            <p id="nets-decision-q" class="text-sm font-bold text-slate-900 leading-snug"></p>
+            <div id="nets-decision-opts" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+            <div id="nets-decision-fb" class="text-xs font-semibold text-slate-500"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- MODULE 4: PRACTICE & QUIZ                                             -->
+    <!-- ===================================================================== -->
+    <section id="module-practice" class="module-section hidden space-y-8">
+      <!-- Intro Banner -->
+      <div class="bg-gradient-to-r from-slate-900 to-teal-800 rounded-2xl p-6 sm:p-8 text-white shadow-md">
+        <span class="inline-block px-3 py-1 rounded-full bg-teal-400/20 text-teal-200 text-xs font-semibold tracking-wide uppercase mb-3">
+          Module 4 • Practice &amp; Quiz
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Test Your Knowledge</h2>
+      </div>
+
+      <!-- Sub-mode Switcher -->
+      <div class="flex items-center gap-2 border-b border-slate-200 pb-3">
+        <button onclick="switchPracticeMode('match')" id="pmode-match" class="px-4 py-2 rounded-xl text-sm font-bold bg-slate-900 text-white shadow-sm transition">
+          Quick Match Challenge
+        </button>
+        <button onclick="switchPracticeMode('quiz')" id="pmode-quiz" class="px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition">
+          Quiz (10 Questions)
+        </button>
+      </div>
+
+      <!-- Sub-mode 1: Quick Match Challenge -->
+      <div id="practice-match-panel" class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900">Quick Match Challenge</h3>
+            <p class="text-xs text-slate-500">Select a term on the left, then click its matching description on the right.</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <button onclick="loadMatchRound(0)" id="mround-0" class="mround-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-teal-600 text-white transition">Round 1: Neutrophil Granules</button>
+            <button onclick="loadMatchRound(1)" id="mround-1" class="mround-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Round 2: Granulocytes &amp; WBC %</button>
+            <button onclick="loadMatchRound(2)" id="mround-2" class="mround-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Round 3: Key Concepts</button>
+          </div>
+        </div>
+
+        <div id="match-status-bar" class="flex items-center justify-between bg-slate-50 rounded-xl px-4 py-2.5 border border-slate-200 text-xs font-semibold">
+          <span id="match-feedback" class="text-slate-600">Select a term to begin matching.</span>
+          <div class="flex items-center gap-3">
+            <span id="match-progress" class="text-teal-700 font-bold">0 / 3 Matched</span>
+            <button onclick="loadMatchRound(currentMatchRound)" class="text-slate-500 hover:text-slate-900 underline">Reset Round</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="space-y-2.5">
+            <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Terms</div>
+            <div id="match-terms-col" class="space-y-2.5"></div>
+          </div>
+          <div class="space-y-2.5">
+            <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Definitions / Features</div>
+            <div id="match-defs-col" class="space-y-2.5"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-mode 2: Lecture Concept Quiz -->
+      <div id="practice-quiz-panel" class="hidden bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-6">
+        <!-- Progress Header -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between text-xs font-bold">
+            <span id="quiz-q-label" class="text-slate-600">Question 1 of 12</span>
+            <span id="quiz-score-label" class="text-teal-700">Score: 0</span>
+          </div>
+          <div class="w-full bg-slate-100 rounded-full h-2.5 overflow-hidden">
+            <div id="quiz-progress-bar" class="bg-teal-600 h-2.5 rounded-full transition-all duration-300" style="width: 8%"></div>
+          </div>
+        </div>
+
+        <!-- Question Body -->
+        <div id="quiz-body" class="space-y-5">
+          <h3 id="quiz-question-text" class="text-lg sm:text-xl font-bold text-slate-900 leading-snug"></h3>
+          <div id="quiz-options" class="space-y-2.5"></div>
+          <div id="quiz-feedback" class="hidden p-4 rounded-xl text-sm leading-relaxed"></div>
+          <div class="flex justify-end">
+            <button onclick="nextQuizQuestion()" id="quiz-next-btn" class="hidden px-5 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-bold hover:bg-slate-800 transition">
+              Next Question →
+            </button>
+          </div>
+        </div>
+
+        <!-- Quiz Summary Screen -->
+        <div id="quiz-summary" class="hidden text-center py-6 space-y-5">
+          <div class="w-16 h-16 rounded-2xl bg-teal-50 text-teal-600 mx-auto flex items-center justify-center text-2xl font-extrabold" id="quiz-final-badge"></div>
+          <div>
+            <h3 class="text-2xl font-extrabold text-slate-900">Quiz Complete</h3>
+            <p id="quiz-summary-text" class="text-sm text-slate-600 mt-1"></p>
+          </div>
+          <div class="flex flex-wrap justify-center gap-3">
+            <button onclick="retryMissedQuestions()" id="quiz-retry-missed-btn" class="hidden px-4 py-2.5 rounded-xl bg-amber-500 text-white text-sm font-bold hover:bg-amber-600 transition">
+              Retry Missed Questions
+            </button>
+            <button onclick="resetFullQuiz()" class="px-4 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-bold hover:bg-slate-800 transition">
+              Reset Full Quiz
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Subtle Footer -->
+  <footer class="border-t border-slate-200 bg-white mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 text-center text-xs text-slate-500 font-medium">
+      &copy; William Santus, University of Illinois Chicago
+    </div>
+  </footer>
+
+  <!-- ======================================================================= -->
+  <!-- JAVASCRIPT LOGIC (Strictly sourced from the lecture PDF)                -->
+  <!-- ======================================================================= -->
+  <script>
+    // -------------------------------------------------------------------------
+    // MODULE NAVIGATION
+    // -------------------------------------------------------------------------
+    function switchModule(moduleId) {
+      document.querySelectorAll('.module-section').forEach(sec => sec.classList.add('hidden'));
+      document.getElementById(`module-${moduleId}`).classList.remove('hidden');
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.remove('bg-slate-900', 'text-white', 'shadow-sm');
+        btn.classList.add('text-slate-600', 'hover:bg-slate-100', 'hover:text-slate-900');
+      });
+      const activeBtn = document.getElementById(`nav-${moduleId}`);
+      activeBtn.classList.add('bg-slate-900', 'text-white', 'shadow-sm');
+      activeBtn.classList.remove('text-slate-600', 'hover:bg-slate-100', 'hover:text-slate-900');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // -------------------------------------------------------------------------
+    // MODULE 1: CHARACTERISTICS
+    // -------------------------------------------------------------------------
+    function toggleCharacteristicCard(card) {
+      const panel = card.querySelector('.char-comparison');
+      const hint = card.querySelector('.card-hint');
+      const isHidden = panel.classList.contains('hidden');
+
+      if (isHidden) {
+        panel.classList.remove('hidden');
+        card.setAttribute('aria-expanded', 'true');
+        if (hint) hint.textContent = 'Hide';
+      } else {
+        panel.classList.add('hidden');
+        card.setAttribute('aria-expanded', 'false');
+        if (hint) hint.textContent = 'Click to compare';
+      }
+    }
+    // -------------------------------------------------------------------------
+    // MODULE 1: INTERACTIVE HEMATOPOIETIC LINEAGE EXPLORER
+    // -------------------------------------------------------------------------
+    const lineageData = {
+      hsc: {
+        title: 'Multipotent Hematopoietic Stem Cell',
+        compartment: 'Bone Marrow',
+        path: ['hsc'],
+        desc: 'Located in the bone marrow; gives rise to both the common lymphoid progenitor and the common myeloid progenitor.'
+      },
+      clp: {
+        title: 'Common Lymphoid Progenitor',
+        compartment: 'Bone Marrow',
+        path: ['hsc', 'clp'],
+        desc: 'Branches from the multipotent hematopoietic stem cell to produce B cells, T cells, NK cells, and ILCs.'
+      },
+      cmp: {
+        title: 'Common Myeloid Progenitor',
+        compartment: 'Bone Marrow',
+        path: ['hsc', 'cmp'],
+        desc: 'Branches into the granulocyte/macrophage progenitor and the megakaryocyte/erythrocyte progenitor. Most cells of the innate immune system come from the myeloid lineage.'
+      },
+      gmp: {
+        title: 'Granulocyte / Macrophage Progenitor',
+        compartment: 'Bone Marrow',
+        path: ['hsc', 'cmp', 'gmp'],
+        desc: 'Gives rise in the blood to immature dendritic cells, granulocytes (neutrophils, eosinophils, basophils), precursor of mast cells, and monocytes.'
+      },
+      mep: {
+        title: 'Megakaryocyte / Erythrocyte Progenitor',
+        compartment: 'Bone Marrow',
+        path: ['hsc', 'cmp', 'mep'],
+        desc: 'Gives rise to megakaryocytes (which form platelets) and erythroblasts (which form erythrocytes).'
+      },
+      megakaryocyte: {
+        title: 'Megakaryocyte',
+        compartment: 'Bone Marrow',
+        path: ['hsc', 'cmp', 'mep', 'megakaryocyte', 'platelets'],
+        desc: 'Derived from the megakaryocyte/erythrocyte progenitor; produces platelets in the blood.'
+      },
+      erythroblast: {
+        title: 'Erythroblast',
+        compartment: 'Bone Marrow',
+        path: ['hsc', 'cmp', 'mep', 'erythroblast', 'erythrocyte'],
+        desc: 'Derived from the megakaryocyte/erythrocyte progenitor; matures into erythrocytes in the blood.'
+      },
+      platelets: {
+        title: 'Platelets',
+        compartment: 'Blood',
+        path: ['hsc', 'cmp', 'mep', 'megakaryocyte', 'platelets'],
+        desc: 'Circulate in the blood; derived from megakaryocytes in the bone marrow.'
+      },
+      erythrocyte: {
+        title: 'Erythrocyte',
+        compartment: 'Blood',
+        path: ['hsc', 'cmp', 'mep', 'erythroblast', 'erythrocyte'],
+        desc: 'Circulates in the blood; derived from erythroblasts in the bone marrow.'
+      },
+      bcell: {
+        title: 'B Cell → Plasma Cell',
+        compartment: 'Blood & Lymphoid Tissues',
+        path: ['hsc', 'clp', 'bcell'],
+        desc: 'Derived from the common lymphoid progenitor; circulates in blood and lymphoid tissues, differentiating into effector plasma cells.'
+      },
+      tcell: {
+        title: 'T Cell → Activated T Cell',
+        compartment: 'Blood & Lymphoid Tissues',
+        path: ['hsc', 'clp', 'tcell'],
+        desc: 'Derived from the common lymphoid progenitor; circulates in blood and lymphoid tissues, differentiating into effector activated T cells.'
+      },
+      nkcell: {
+        title: 'NK Cell → Activated NK Cell',
+        compartment: 'Blood & Lymphoid Tissues',
+        path: ['hsc', 'clp', 'nkcell'],
+        desc: 'Innate immune cell from the common lymphoid progenitor; present in blood and lymphoid tissues, becoming an effector activated NK cell.'
+      },
+      ilc: {
+        title: 'ILC → Activated ILC',
+        compartment: 'Blood & Lymphoid Tissues',
+        path: ['hsc', 'clp', 'ilc'],
+        desc: 'Innate immune cell from the common lymphoid progenitor; present in blood and lymphoid tissues, becoming an effector activated ILC.'
+      },
+      immature_dc: {
+        title: 'Immature Dendritic Cell',
+        compartment: 'Blood & Non-Lymphoid Tissues',
+        path: ['hsc', 'cmp', 'gmp', 'immature_dc', 'mature_dc'],
+        desc: 'Originates in the bone marrow; circulates in blood and resides in non-lymphoid tissues before maturing into a mature dendritic cell in lymphoid tissues.'
+      },
+      mature_dc: {
+        title: 'Mature Dendritic Cell',
+        compartment: 'Lymphoid Tissues',
+        path: ['hsc', 'cmp', 'gmp', 'immature_dc', 'mature_dc'],
+        desc: 'Present in lymphoid tissues; matures from immature dendritic cells to present antigens and elicit immune responses.'
+      },
+      neutrophil: {
+        title: 'Neutrophil (Granulocyte / PMN)',
+        compartment: 'Blood',
+        path: ['hsc', 'cmp', 'gmp', 'neutrophil'],
+        desc: 'Myeloid granulocyte (polymorphonuclear leukocyte) originating in bone marrow and circulating in blood (40–60% of circulating WBCs).'
+      },
+      eosinophil: {
+        title: 'Eosinophil (Granulocyte / PMN)',
+        compartment: 'Blood',
+        path: ['hsc', 'cmp', 'gmp', 'eosinophil'],
+        desc: 'Myeloid granulocyte (polymorphonuclear leukocyte) originating in bone marrow and circulating in blood (1–4% of circulating WBCs).'
+      },
+      basophil: {
+        title: 'Basophil (Granulocyte / PMN)',
+        compartment: 'Blood',
+        path: ['hsc', 'cmp', 'gmp', 'basophil'],
+        desc: 'Myeloid granulocyte (polymorphonuclear leukocyte) originating in bone marrow and circulating in blood (0.5–1.0% of circulating WBCs).'
+      },
+      mast_precursor: {
+        title: 'Precursor of Mast Cell',
+        compartment: 'Blood',
+        path: ['hsc', 'cmp', 'gmp', 'mast_precursor', 'mast_cell'],
+        desc: 'Mast cells develop in bone marrow and migrate via blood as immature precursors into non-lymphoid tissues.'
+      },
+      mast_cell: {
+        title: 'Mast Cell',
+        compartment: 'Non-Lymphoid Tissues',
+        path: ['hsc', 'cmp', 'gmp', 'mast_precursor', 'mast_cell'],
+        desc: 'Mostly found in tissues rather than blood; contains granules rich in histamine and proteases.'
+      },
+      monocyte: {
+        title: 'Monocyte',
+        compartment: 'Blood',
+        path: ['hsc', 'cmp', 'gmp', 'monocyte', 'macrophage'],
+        desc: 'Circulates in the blood (2–8% of circulating WBCs) and can differentiate into tissue macrophages in non-lymphoid tissues.'
+      },
+      macrophage: {
+        title: 'Macrophage',
+        compartment: 'Non-Lymphoid Tissues',
+        path: ['hsc', 'cmp', 'gmp', 'monocyte', 'macrophage'],
+        desc: 'Tissue-resident professional phagocytic cell in non-lymphoid tissues; either differentiates from circulating monocytes or originates during embryonic development and self-renews in tissues.'
+      }
+    };
+
+    function selectLineageNode(nodeId) {
+      const info = lineageData[nodeId];
+      if (!info) return;
+
+      document.querySelectorAll('.lineage-node').forEach(el => {
+        const id = el.getAttribute('data-node');
+        if (info.path.includes(id)) {
+          el.classList.add('ring-2', 'ring-teal-500', 'ring-offset-1', 'opacity-100');
+          el.classList.remove('opacity-35');
+        } else {
+          el.classList.remove('ring-2', 'ring-teal-500', 'ring-offset-1', 'opacity-100');
+          el.classList.add('opacity-35');
+        }
+      });
+
+      const panel = document.getElementById('lineage-info-panel');
+      panel.innerHTML = `
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 text-teal-800 text-xs font-bold border border-teal-200">
+          ${info.compartment}
+        </div>
+        <h4 class="text-xl font-extrabold text-slate-900">${info.title}</h4>
+        <p class="text-sm text-slate-700 leading-relaxed">${info.desc}</p>
+        <div class="pt-3 border-t border-slate-100">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Highlighted Path</div>
+          <div class="flex flex-wrap items-center gap-1.5 text-xs font-semibold text-slate-700">
+            ${info.path.map((p, idx) => `
+              <span class="px-2 py-1 rounded-md bg-slate-100">${lineageData[p].title.split('→')[0].trim()}</span>
+              ${idx < info.path.length - 1 ? '<span class="text-teal-500">→</span>' : ''}
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function resetLineageSelection() {
+      document.querySelectorAll('.lineage-node').forEach(el => {
+        el.classList.remove('ring-2', 'ring-teal-500', 'ring-offset-1', 'opacity-35');
+      });
+      document.getElementById('lineage-info-panel').innerHTML = `
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">
+          <span class="w-2 h-2 rounded-full bg-teal-500"></span>
+          Lineage Inspector
+        </div>
+        <h4 class="text-lg font-extrabold text-slate-900">Select a Cell or Progenitor</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">
+          Click any node in the hematopoietic tree to highlight its developmental pathway from the <strong>multipotent hematopoietic stem cell</strong> in the bone marrow to the blood and tissues.
+        </p>
+        <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900">
+          <strong>Key Lecture Takeaway:</strong> Cells of the innate immune system mostly come from the <strong>myeloid lineage</strong> (plus NK cells and ILCs from the lymphoid lineage).
+        </div>
+      `;
+    }
+    // -------------------------------------------------------------------------
+    // MODULE 2: STAINING LAB & CELL ATLAS
+    // -------------------------------------------------------------------------
+    const stainData = {
+      neutral: {
+        cell: 'Neutrophil',
+        dye: 'Dye with neutral pH',
+        pct: '40 – 60% of circulating WBCs',
+        color: '#0d9488',
+        bg: '#f0fdfa',
+        note: 'Polylobate nucleus (PMNs); most abundant cells of the immune system.'
+      },
+      basic: {
+        cell: 'Basophil',
+        dye: 'Dye with basic pH',
+        pct: '0.5 – 1.0% of circulating WBCs',
+        color: '#7c3aed',
+        bg: '#f5f3ff',
+        note: 'Granules contain histamine as one of their main components.'
+      },
+      acidic: {
+        cell: 'Eosinophil',
+        dye: 'Dye with acidic pH (eosin)',
+        pct: '1 – 4% of circulating WBCs',
+        color: '#e11d48',
+        bg: '#fff1f2',
+        note: 'Important in killing antibody-coated parasites, helminths, and in allergic reactions.'
+      }
+    };
+
+    function selectStain(type) {
+      document.querySelectorAll('.stain-btn').forEach(b => {
+        b.classList.remove('border-teal-500', 'bg-teal-50', 'text-teal-900', 'border-purple-500', 'bg-purple-50', 'text-purple-900', 'border-rose-500', 'bg-rose-50', 'text-rose-900');
+        b.classList.add('border-slate-200', 'bg-white', 'text-slate-700');
+      });
+      const btn = document.getElementById(`stain-btn-${type}`);
+      btn.classList.remove('border-slate-200', 'bg-white', 'text-slate-700');
+      if (type === 'neutral') btn.classList.add('border-teal-500', 'bg-teal-50', 'text-teal-900');
+      if (type === 'basic') btn.classList.add('border-purple-500', 'bg-purple-50', 'text-purple-900');
+      if (type === 'acidic') btn.classList.add('border-rose-500', 'bg-rose-50', 'text-rose-900');
+
+      const d = stainData[type];
+      document.getElementById('stain-result').innerHTML = `
+        <div class="w-14 h-14 rounded-2xl flex items-center justify-center shrink-0 border" style="background:${d.bg}; border-color:${d.color}40;">
+          <svg class="w-10 h-10" viewBox="0 0 48 48">
+            <circle cx="24" cy="24" r="20" fill="${d.bg}" stroke="${d.color}" stroke-width="2.5"/>
+            <circle cx="18" cy="20" r="4" fill="${d.color}" opacity="0.85"/>
+            <circle cx="29" cy="22" r="4.5" fill="${d.color}" opacity="0.85"/>
+            <circle cx="23" cy="30" r="3.5" fill="${d.color}" opacity="0.85"/>
+            <circle cx="14" cy="29" r="1.5" fill="${d.color}"/>
+            <circle cx="33" cy="31" r="1.5" fill="${d.color}"/>
+            <circle cx="25" cy="13" r="1.5" fill="${d.color}"/>
+          </svg>
+        </div>
+        <div class="space-y-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-base font-extrabold text-slate-900">${d.cell}</span>
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full text-white" style="background:${d.color}">${d.pct}</span>
+          </div>
+          <p class="text-xs font-semibold text-slate-700">Stained by: ${d.dye}</p>
+          <p class="text-xs text-slate-500">${d.note}</p>
+        </div>
+      `;
+    }
+
+    const cellAtlasData = [
+      {
+        id: 'macrophage',
+        name: 'Monocytes & Macrophages',
+        badge: '2–8% Blood (Monocytes)',
+        categories: ['phagocyte', 'tissue'],
+        accent: 'teal',
+        summary: 'Professional phagocytic cells; macrophages are tissue-resident phagocytes.',
+        renderDetail: () => `
+          <div class="space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-teal-600">Professional Phagocytic Cells</span>
+                <h4 class="text-2xl font-extrabold text-slate-900 mt-0.5">Monocytes &amp; Macrophages</h4>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-teal-50 text-teal-800 text-xs font-bold border border-teal-200">Monocytes: 2–8% of circulating WBCs</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+                <h5 class="text-xs font-bold uppercase tracking-wider text-slate-500">Core Functions</h5>
+                <ul class="text-sm text-slate-700 space-y-1.5 list-disc pl-4">
+                  <li><strong>Phagocytosis</strong> and activation of bactericidal mechanisms</li>
+                  <li><strong>Antigen presentation</strong> and cytokine production</li>
+                  <li>Tissue macrophages are also important in removal of debris and dead cells</li>
+                </ul>
+              </div>
+              <div class="p-4 rounded-xl bg-teal-50/60 border border-teal-200 space-y-2">
+                <h5 class="text-xs font-bold uppercase tracking-wider text-teal-800">Two Origins of Macrophages</h5>
+                <ol class="text-sm text-slate-700 space-y-1.5 list-decimal pl-4">
+                  <li>Differentiate from <strong>circulating monocytes</strong></li>
+                  <li>Originate during embryonic development and then self-renew in tissues</li>
+                </ol>
+              </div>
+            </div>
+            <div class="p-4 rounded-xl bg-amber-50 border border-amber-200 text-sm text-amber-950">
+              <strong>Recognition of Damage (DAMPs):</strong> Some PRRs can also recognize self-derived host molecules that flag problems — <strong>DAMPs (damage-associated molecular patterns)</strong>.
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 'neutrophil',
+        name: 'Neutrophils (PMNs)',
+        badge: '40–60% Blood',
+        categories: ['granulocyte', 'phagocyte'],
+        accent: 'amber',
+        summary: 'Most abundant immune cells; polylobate nucleus; 3 specialized granule types.',
+        renderDetail: () => `
+          <div class="space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Granulocyte • Professional Phagocyte</span>
+                <h4 class="text-2xl font-extrabold text-slate-900 mt-0.5">Neutrophils</h4>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-bold border border-amber-200">40–60% of circulating WBCs</span>
+            </div>
+            <ul class="text-sm text-slate-700 space-y-2 list-disc pl-5">
+              <li>Characterized by a <strong>polylobate nucleus</strong> (AKA polymorphonuclear neutrophilic leukocytes – <strong>PMNs</strong>).</li>
+              <li><strong>Most abundant cells</strong> of the immune system.</li>
+              <li>Highly specialized <strong>phagocytic cells</strong> that engulf and kill the microbes to which they bind (phagocytosis and activation of bactericidal mechanisms).</li>
+            </ul>
+            <!-- Interactive 3-Granule Tabs -->
+            <div class="pt-2 space-y-3">
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Interactive 3-Granule Explorer</div>
+              <div class="grid grid-cols-3 gap-2">
+                <button onclick="selectNeutrophilGranule('primary')" id="ngran-primary" class="ngran-btn px-3 py-2 rounded-xl text-xs font-bold bg-slate-900 text-white transition">1. Primary (Azurophilic)</button>
+                <button onclick="selectNeutrophilGranule('secondary')" id="ngran-secondary" class="ngran-btn px-3 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">2. Secondary (Specific)</button>
+                <button onclick="selectNeutrophilGranule('tertiary')" id="ngran-tertiary" class="ngran-btn px-3 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">3. Tertiary (Gelatinase)</button>
+              </div>
+              <div id="ngran-content" class="p-4 rounded-xl bg-amber-50/70 border border-amber-200 text-sm text-slate-800">
+                <strong>Primary (or azurophilic) granules:</strong> Similar to lysosomes. Contain antimicrobial peptides and hydrolytic enzymes (e.g., elastases, myeloperoxidases).
+              </div>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 'eosinophil',
+        name: 'Eosinophils',
+        badge: '1–4% Blood',
+        categories: ['granulocyte'],
+        accent: 'rose',
+        summary: 'Killing of antibody-coated parasites, involved in allergic reactions.',
+        renderDetail: () => `
+          <div class="space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-rose-600">Granulocyte • Myeloid Lineage</span>
+                <h4 class="text-2xl font-extrabold text-slate-900 mt-0.5">Eosinophils</h4>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-rose-50 text-rose-800 text-xs font-bold border border-rose-200">1–4% of circulating WBCs</span>
+            </div>
+            <ul class="text-sm text-slate-700 space-y-2.5 list-disc pl-5">
+              <li>Far less abundant than neutrophils</li>
+              <li>Important in fighting <strong>parasites, helminths</strong>, and also playing a role in <strong>allergic reactions</strong>.</li>
+            </ul>
+          </div>
+        `
+      },
+      {
+        id: 'basophil',
+        name: 'Basophils',
+        badge: '0.5–1.0% Blood',
+        categories: ['granulocyte'],
+        accent: 'purple',
+        summary: 'Histamine-rich granules; allergic responses & anti-parasitic immunity.',
+        renderDetail: () => `
+          <div class="space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-purple-600">Granulocyte • Myeloid Lineage</span>
+                <h4 class="text-2xl font-extrabold text-slate-900 mt-0.5">Basophils</h4>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-purple-50 text-purple-800 text-xs font-bold border border-purple-200">0.5–1.0% of circulating WBCs</span>
+            </div>
+            <ul class="text-sm text-slate-700 space-y-2.5 list-disc pl-5">
+              <li>Far less abundant than neutrophils.</li>
+              <li>Involved in <strong>allergies</strong> and <strong>anti-parasitic immunity</strong>.</li>
+              <li><strong>Histamine</strong> is one of the main components of their granules.</li>
+            </ul>
+          </div>
+        `
+      },
+      {
+        id: 'mast',
+        name: 'Mast Cells',
+        badge: 'Tissue-Resident',
+        categories: ['tissue'],
+        accent: 'indigo',
+        summary: 'Migrate to non-lymphoid tissues; granules rich in histamine and proteases.',
+        renderDetail: () => `
+          <div class="space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Tissue-Resident Innate Cell</span>
+                <h4 class="text-2xl font-extrabold text-slate-900 mt-0.5">Mast Cells</h4>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-800 text-xs font-bold border border-indigo-200">Mostly in Tissues</span>
+            </div>
+            <ul class="text-sm text-slate-700 space-y-2.5 list-disc pl-5">
+              <li>Develop in the <strong>bone marrow</strong> and migrate to <strong>non-lymphoid tissues</strong>.</li>
+              <li><strong>Mostly found in tissues rather than blood</strong>.</li>
+              <li>Granules are rich in <strong>histamine and proteases</strong>.</li>
+              <li>Play a major role in <strong>allergic responses</strong>.</li>
+            </ul>
+          </div>
+        `
+      },
+      {
+        id: 'dc',
+        name: 'Dendritic Cells (cDCs & pDCs)',
+        badge: 'Bridge to Adaptive',
+        categories: ['tissue'],
+        accent: 'teal',
+        summary: 'Bridge between innate and adaptive immune systems.',
+        renderDetail: () => `
+          <div class="space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-teal-600">Antigen Uptake &amp; Presentation</span>
+                <h4 class="text-2xl font-extrabold text-slate-900 mt-0.5">Dendritic Cells</h4>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-teal-50 text-teal-800 text-xs font-bold border border-teal-200">Ralph Steinman • 1970s (Nobel 2011)</span>
+            </div>
+            <ul class="text-sm text-slate-700 space-y-1.5 list-disc pl-5">
+              <li>Named for membranous processes that resembles dendrites in neurons.</li>
+              <li>Major role is <strong>not to eliminate pathogens, but to elicit immune response</strong>.</li>
+              <li>Continually ingest extracellular fluid (<strong>macropinocytosis</strong>); perform antigen uptake in peripheral sites, <strong>antigen presentation</strong>, and cytokine production.</li>
+              <li>Identified for their role in <strong>activating T cells</strong>.</li>
+              <li>Both cDCs and pDCs <strong>originate from the bone marrow</strong> and <strong>reach secondary lymphoid organs and tissues via blood vessels</strong>.</li>
+            </ul>
+            <!-- Interactive cDC vs pDC Toggle -->
+            <div class="pt-2 space-y-3">
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Compare Dendritic Cell Subsets</div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="selectDcSubset('cdc')" id="dc-btn-cdc" class="dc-sub-btn px-3 py-2 rounded-xl text-xs font-bold bg-slate-900 text-white transition">Conventional DCs (cDCs)</button>
+                <button onclick="selectDcSubset('pdc')" id="dc-btn-pdc" class="dc-sub-btn px-3 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Plasmacytoid DCs (pDCs)</button>
+              </div>
+              <div id="dc-sub-content" class="p-4 rounded-xl bg-teal-50/70 border border-teal-200 text-sm text-slate-800 space-y-1.5">
+                <p><strong>Conventional Dendritic Cells (cDCs):</strong></p>
+                <ul class="list-disc pl-4 space-y-1">
+                  <li>Main role is processing ingested microbes to activate T cells through the generation and presentation of antigens.</li>
+                  <li>Considered the overall <strong>bridge between innate and adaptive immune system</strong>.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        `
+      }
+    ];
+
+    let currentCellFilter = 'all';
+    let selectedCellId = 'macrophage';
+
+    function renderCellCards() {
+      const grid = document.getElementById('cell-cards-grid');
+      const filtered = cellAtlasData.filter(c => currentCellFilter === 'all' || c.categories.includes(currentCellFilter));
+      grid.innerHTML = filtered.map(c => {
+        const isSelected = c.id === selectedCellId;
+        return `
+          <button onclick="selectCell('${c.id}')"
+            class="w-full text-left p-4 rounded-2xl border-2 transition-all ${isSelected ? 'border-teal-600 bg-teal-50/40 shadow-sm' : 'border-slate-200 bg-white hover:border-slate-300'}">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-slate-900 text-sm">${c.name}</span>
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 shrink-0">${c.badge}</span>
+            </div>
+            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">${c.summary}</p>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectCell(id) {
+      selectedCellId = id;
+      renderCellCards();
+      const cell = cellAtlasData.find(c => c.id === id);
+      if (cell) {
+        document.getElementById('cell-detail-panel').innerHTML = cell.renderDetail();
+      }
+    }
+
+    function filterCells(cat) {
+      currentCellFilter = cat;
+      document.querySelectorAll('.cell-filter-btn').forEach(b => {
+        b.classList.remove('bg-slate-900', 'text-white');
+        b.classList.add('bg-white', 'border', 'border-slate-200', 'text-slate-600');
+      });
+      const active = document.getElementById(`filter-${cat}`);
+      active.classList.add('bg-slate-900', 'text-white');
+      active.classList.remove('bg-white', 'border', 'border-slate-200', 'text-slate-600');
+
+      const filtered = cellAtlasData.filter(c => cat === 'all' || c.categories.includes(cat));
+      if (!filtered.some(c => c.id === selectedCellId) && filtered.length > 0) {
+        selectedCellId = filtered[0].id;
+      }
+      selectCell(selectedCellId);
+    }
+
+    function selectNeutrophilGranule(type) {
+      document.querySelectorAll('.ngran-btn').forEach(b => {
+        b.classList.remove('bg-slate-900', 'text-white');
+        b.classList.add('bg-slate-100', 'text-slate-700');
+      });
+      const active = document.getElementById(`ngran-${type}`);
+      active.classList.add('bg-slate-900', 'text-white');
+      active.classList.remove('bg-slate-100', 'text-slate-700');
+
+      const content = document.getElementById('ngran-content');
+      if (type === 'primary') {
+        content.innerHTML = '<strong>Primary (or azurophilic) granules:</strong> Similar to lysosomes. Contain antimicrobial peptides and hydrolytic enzymes (e.g., elastases, myeloperoxidases).';
+      } else if (type === 'secondary') {
+        content.innerHTML = '<strong>Secondary (specific) granules:</strong> Contain mostly iron-binding proteins such as lactoferrin.';
+      } else {
+        content.innerHTML = '<strong>Tertiary (gelatinase) granules:</strong> Contain less antimicrobial peptides and more metalloproteinases.';
+      }
+    }
+
+    function selectDcSubset(sub) {
+      document.querySelectorAll('.dc-sub-btn').forEach(b => {
+        b.classList.remove('bg-slate-900', 'text-white');
+        b.classList.add('bg-slate-100', 'text-slate-700');
+      });
+      const active = document.getElementById(`dc-btn-${sub}`);
+      active.classList.add('bg-slate-900', 'text-white');
+      active.classList.remove('bg-slate-100', 'text-slate-700');
+
+      const content = document.getElementById('dc-sub-content');
+      if (sub === 'cdc') {
+        content.innerHTML = `
+          <p><strong>Conventional Dendritic Cells (cDCs):</strong></p>
+          <ul class="list-disc pl-4 space-y-1">
+            <li>Main role is processing ingested microbes to activate T cells through the generation and presentation of antigens.</li>
+            <li>Considered the overall <strong>bridge between innate and adaptive immune system</strong>.</li>
+          </ul>
+        `;
+      } else {
+        content.innerHTML = `
+          <p><strong>Plasmacytoid Dendritic Cells (pDCs):</strong></p>
+          <ul class="list-disc pl-4 space-y-1">
+            <li>Class of dendritic cells capable of producing large amounts of <strong>type I interferons</strong> (important for antiviral defense).</li>
+            <li>Express a particular set of receptors that is associated with <strong>detection of viruses</strong>.</li>
+          </ul>
+        `;
+      }
+    }
+
+    // -------------------------------------------------------------------------
+    // MODULE 3: KILLING MECHANISMS LAB
+    // -------------------------------------------------------------------------
+    const phagoSteps = [
+      {
+        title: 'Step 1: Recognition (PRRs & PAMPs / DAMPs)',
+        badge: 'Surface Binding',
+        bullets: [
+          'Receptors of the immune system known as <strong>Pattern Recognition Receptors (PRRs)</strong> bind to common microbial structures known as <strong>Pathogen Associated Molecular Patterns (PAMPs)</strong> on microorganisms such as bacteria and yeast.',
+          'Some PRRs can also recognize self-derived host molecules flagging problems: <strong>DAMPs (damage-associated molecular patterns)</strong>.',
+          'This interaction triggers an immune response (phagocytosis, cytokine production, etc.).'
+        ],
+        svg: `
+          <svg viewBox="0 0 420 260" class="w-full h-auto">
+            <rect x="0" y="130" width="420" height="130" fill="#fef9c3" rx="12"/>
+            <path d="M0,130 Q140,130 165,165 Q210,205 255,165 Q280,130 420,130" fill="#f8fafc" stroke="#64748b" stroke-width="5"/>
+            <!-- PRRs -->
+            <path d="M168,162 L180,148 M252,162 L240,148" stroke="#0d9488" stroke-width="5" stroke-linecap="round"/>
+            <rect x="160" y="156" width="16" height="12" rx="3" fill="#0d9488"/>
+            <rect x="244" y="156" width="16" height="12" rx="3" fill="#0d9488"/>
+            <!-- Microorganism with PAMPs -->
+            <g>
+              <rect x="156" y="108" width="108" height="32" rx="16" fill="#e11d48" stroke="#9f1239" stroke-width="2.5"/>
+              <text x="210" y="128" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">Microorganism</text>
+            </g>
+            <!-- Labels -->
+            <text x="210" y="34" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="800">PRRs bind PAMPs (or DAMPs)</text>
+            <text x="115" y="160" text-anchor="end" fill="#0d9488" font-size="11" font-weight="700">PRRs</text>
+            <text x="210" y="232" text-anchor="middle" fill="#64748b" font-size="11" font-weight="600">Phagocyte Cytoplasm</text>
+          </svg>
+        `
+      },
+      {
+        title: 'Step 2: Internalization into a Phagosome',
+        badge: 'Cytoskeletal Rearrangement',
+        bullets: [
+          '<strong>Phagocytosis</strong> is the ability of cells to internalize particulate matter.',
+          '<strong>Cytoskeletal rearrangement</strong> allows internalization of bound microorganisms.',
+          'The internalized vesicle containing the microorganism is called a <strong>phagosome</strong>.'
+        ],
+        svg: `
+          <svg viewBox="0 0 420 260" class="w-full h-auto">
+            <rect x="0" y="55" width="420" height="205" fill="#fef9c3" rx="12"/>
+            <line x1="0" y1="55" x2="420" y2="55" stroke="#64748b" stroke-width="5"/>
+            <!-- Phagosome -->
+            <g>
+              <circle cx="210" cy="155" r="56" fill="#ffffff" stroke="#64748b" stroke-width="5"/>
+              <rect x="160" y="140" width="100" height="30" rx="15" fill="#e11d48" stroke="#9f1239" stroke-width="2"/>
+              <text x="210" y="159" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">Microorganism</text>
+            </g>
+            <!-- Arrow down -->
+            <path d="M210,66 L210,90" stroke="#0d9488" stroke-width="4" stroke-linecap="round"/>
+            <polygon points="203,86 217,86 210,96" fill="#0d9488"/>
+            <text x="210" y="34" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="800">Internalized Vesicle = Phagosome</text>
+            <text x="210" y="235" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Phagosome</text>
+          </svg>
+        `
+      },
+      {
+        title: 'Step 3: Granule & Lysosome Fusion',
+        badge: 'Phagolysosome Formation',
+        bullets: [
+          'The phagosome fuses with a <strong>lysosome</strong> in order to destroy microorganisms, forming the <strong>phagolysosome</strong>.',
+          'In neutrophils, granules not only can release their content in the extracellular space—<strong>primary and secondary granules</strong> can also fuse with the phagosome.'
+        ],
+        svg: `
+          <svg viewBox="0 0 420 260" class="w-full h-auto">
+            <rect x="0" y="40" width="420" height="220" fill="#f1f5f9" rx="12"/>
+            <!-- Central Phagosome -->
+            <circle cx="210" cy="150" r="56" fill="#ffffff" stroke="#64748b" stroke-width="4"/>
+            <text x="210" y="122" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">Phagosome</text>
+            <rect x="163" y="138" width="94" height="28" rx="14" fill="#e11d48"/>
+            <text x="210" y="156" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">Microorganism</text>
+            <!-- Lysosome -->
+            <g>
+              <circle cx="80" cy="85" r="28" fill="#6366f1" stroke="#312e81" stroke-width="3"/>
+              <text x="80" y="89" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">Lysosome</text>
+            </g>
+            <path d="M112,102 L148,120" stroke="#6366f1" stroke-width="4" stroke-linecap="round"/>
+            <!-- Secondary Granule -->
+            <g>
+              <circle cx="80" cy="215" r="26" fill="#f97316" stroke="#9a3412" stroke-width="3"/>
+              <text x="80" y="213" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">Secondary</text>
+              <text x="80" y="224" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">Granule</text>
+            </g>
+            <path d="M112,198 L148,180" stroke="#f97316" stroke-width="4" stroke-linecap="round"/>
+            <!-- Primary Granule -->
+            <g>
+              <circle cx="340" cy="215" r="26" fill="#eab308" stroke="#854d0e" stroke-width="3"/>
+              <text x="340" y="213" text-anchor="middle" fill="#0f172a" font-size="9" font-weight="700">Primary</text>
+              <text x="340" y="224" text-anchor="middle" fill="#0f172a" font-size="9" font-weight="700">Granule</text>
+            </g>
+            <path d="M308,198 L272,180" stroke="#eab308" stroke-width="4" stroke-linecap="round"/>
+            <text x="210" y="26" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="800">Fusion Forms the Phagolysosome</text>
+          </svg>
+        `
+      },
+      {
+        title: 'Step 4: Respiratory Burst & ROS Killing',
+        badge: 'NADPH Oxidase & Reactive Oxygen Species',
+        bullets: [
+          '<strong>Respiratory burst:</strong> activated neutrophils rapidly consume oxygen (O₂) via <strong>NADPH oxidase</strong> on the phagolysosome membrane to generate <strong>reactive oxygen species (ROS)</strong>.',
+          '<strong>Why ROS are important:</strong> ROS damage microbial membranes, proteins, and DNA, facilitating the elimination of phagocytosed microorganisms inside the phagolysosome.',
+          'Key ROS in neutrophilic phagolysosomes:superoxide anion (O₂⁻), hydrogen peroxide (H₂O₂), hydroxylic radical (OH•), hypochlorite (OCl⁻), and hypobromite (OBr⁻).'
+        ],
+        svg: `
+          <svg viewBox="0 0 420 260" class="w-full h-auto">
+            <rect x="0" y="40" width="420" height="220" fill="#f1f5f9" rx="12"/>
+            <!-- Phagolysosome -->
+            <circle cx="210" cy="150" r="78" fill="#fef3c7" stroke="#64748b" stroke-width="5"/>
+            <!-- NADPH Oxidase Complex on Membrane -->
+            <g>
+              <rect x="114" y="139" width="38" height="22" rx="6" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+              <text x="64" y="148" text-anchor="middle" fill="#14532d" font-size="10" font-weight="800">NADPH</text>
+              <text x="64" y="160" text-anchor="middle" fill="#14532d" font-size="10" font-weight="800">oxidase</text>
+            </g>
+            <!-- Fragmented Microorganism -->
+            <polygon points="195,140 212,130 208,150" fill="#e11d48"/>
+            <polygon points="215,152 232,144 224,164" fill="#e11d48"/>
+            <polygon points="188,158 205,156 196,172" fill="#e11d48"/>
+            <!-- ROS Badges -->
+            <g>
+              <rect x="152" y="96" width="44" height="22" rx="11" fill="#0284c7"/>
+              <text x="174" y="111" text-anchor="middle" fill="#fff" font-size="10" font-weight="800">H₂O₂</text>
+              <rect x="222" y="96" width="46" height="22" rx="11" fill="#0d9488"/>
+              <text x="245" y="111" text-anchor="middle" fill="#fff" font-size="10" font-weight="800">OCl⁻</text>
+              <rect x="150" y="182" width="42" height="22" rx="11" fill="#4f46e5"/>
+              <text x="171" y="197" text-anchor="middle" fill="#fff" font-size="10" font-weight="800">O₂⁻</text>
+              <rect x="218" y="182" width="52" height="22" rx="11" fill="#d97706"/>
+              <text x="244" y="197" text-anchor="middle" fill="#fff" font-size="10" font-weight="800">OH• / OBr⁻</text>
+            </g>
+            <text x="210" y="26" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="800">Respiratory Burst &amp; ROS Microbial Killing</text>
+          </svg>
+        `
+      }
+    ];
+
+    let currentPhagoStep = 0;
+
+    function setPhagoStep(idx) {
+      currentPhagoStep = idx;
+      const step = phagoSteps[idx];
+      document.getElementById('phago-step-counter').textContent = `Step ${idx + 1} / ${phagoSteps.length}`;
+      document.querySelectorAll('.phago-tab').forEach((btn, i) => {
+        if (i === idx) {
+          btn.classList.add('bg-teal-600', 'text-white', 'border-teal-600');
+          btn.classList.remove('bg-slate-50', 'text-slate-600', 'border-slate-200');
+        } else {
+          btn.classList.remove('bg-teal-600', 'text-white', 'border-teal-600');
+          btn.classList.add('bg-slate-50', 'text-slate-600', 'border-slate-200');
+        }
+      });
+
+      document.getElementById('phago-svg-container').innerHTML = step.svg;
+      document.getElementById('phago-text-panel').innerHTML = `
+        <span class="inline-block px-3 py-1 rounded-full bg-teal-50 text-teal-800 text-xs font-bold border border-teal-200">${step.badge}</span>
+        <h4 class="text-xl font-extrabold text-slate-900">${step.title}</h4>
+        <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+          ${step.bullets.map(b => `<li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-teal-500 mt-2 shrink-0"></span><span>${b}</span></li>`).join('')}
+        </ul>
+      `;
+    }
+
+    function changePhagoStep(delta) {
+      const next = currentPhagoStep + delta;
+      if (next >= 0 && next < phagoSteps.length) setPhagoStep(next);
+    }
+
+    // Simulator 2: NETs
+    const netStates = [
+      {
+        title: 'Resting Neutrophil',
+        badge: 'Intact PMN',
+        text: 'A circulating neutrophil with its characteristic polylobate nucleus and cytoplasmic granules containing ROS-generating machinery and antimicrobial peptides.',
+        svg: `
+          <img src="net-resting.jpg" alt="Intact Neutrophil (Polylobate Nucleus)" class="w-full h-auto rounded-xl shadow-md" />
+          <p class="text-center text-xs font-bold text-slate-300 mt-3">Intact Neutrophil (Polylobate Nucleus)</p>
+        `
+      },
+      {
+        title: 'Activated Neutrophil & Lysis',
+        badge: 'Unique Form of Cell Death',
+        text: 'Upon activation, neutrophils undergo a unique form of cell death: they lyse and prepare to release their chromatin into the extracellular space.',
+        svg: `
+          <img src="net-lysis.jpg" alt="Activation, Membrane Lysis, and Chromatin Decondensation" class="w-full h-auto rounded-xl shadow-md" />
+          <p class="text-center text-xs font-bold text-amber-300 mt-3">Activation → Membrane Lysis &amp; Chromatin Decondensation</p>
+        `
+      },
+      {
+        title: 'NETs Released into Extracellular Space',
+        badge: 'Trapping & Eliminating Pathogens',
+        text: 'Together with chromatin, neutrophils release ROS and antimicrobial peptides. NETs allow neutrophils to trap and eliminate pathogens when they are too abundant or too big to be phagocytosed.',
+        svg: `
+          <img src="net-released.jpg" alt="Chromatin, ROS, and Antimicrobial Peptides Trapping Pathogens" class="w-full h-auto rounded-xl shadow-md" />
+          <p class="text-center text-xs font-bold text-sky-300 mt-3">Chromatin + ROS + Antimicrobial Peptides Trap Pathogens</p>
+        `
+      }
+    ];
+
+    function setNetState(idx) {
+      document.querySelectorAll('.net-btn').forEach((b, i) => {
+        if (i === idx) {
+          b.classList.add('bg-slate-900', 'text-white', 'shadow-sm');
+          b.classList.remove('text-slate-600');
+        } else {
+          b.classList.remove('bg-slate-900', 'text-white', 'shadow-sm');
+          b.classList.add('text-slate-600');
+        }
+      });
+      const s = netStates[idx];
+      document.getElementById('net-svg-container').innerHTML = s.svg;
+      document.getElementById('net-text-panel').innerHTML = `
+        <span class="inline-block px-3 py-1 rounded-full bg-indigo-50 text-indigo-800 text-xs font-bold border border-indigo-200">${s.badge}</span>
+        <h4 class="text-xl font-extrabold text-slate-900">${s.title}</h4>
+        <p class="text-sm text-slate-700 leading-relaxed">${s.text}</p>
+      `;
+    }
+// -------------------------------------------------------------------------
+    // MODULE 3 ACTIVE UPGRADE 1A: PHAGOCYTOSIS STEP-ORDERING
+    // -------------------------------------------------------------------------
+    const phagoOrderStages = [
+      {
+        order: 1,
+        label: 'PRR–PAMP / DAMP Binding',
+        detail: 'Pattern Recognition Receptors (PRRs) bind common microbial structures (PAMPs) or DAMPs to trigger an immune response.'
+      },
+      {
+        order: 2,
+        label: 'Phagosome Formation',
+        detail: 'Cytoskeletal rearrangement internalizes the bound microorganism into a vesicle called a phagosome.'
+      },
+      {
+        order: 3,
+        label: 'Phagolysosome Fusion',
+        detail: 'The phagosome fuses with a lysosome (and primary/secondary granules in neutrophils) to form the phagolysosome.'
+      },
+      {
+        order: 4,
+        label: 'Respiratory Burst & ROS',
+        detail: 'NADPH oxidase on the phagolysosome membrane consumes O₂ to generate reactive oxygen species (ROS) that destroy the microbe.'
+      }
+    ];
+
+    let phagoShuffledStages = [];
+    let phagoNextExpected = 1;
+
+    function resetPhagoOrder() {
+      phagoShuffledStages = shuffleArray([...phagoOrderStages]);
+      phagoNextExpected = 1;
+      document.getElementById('phago-order-fb').textContent = 'Select Step 1 from the shuffled stages above.';
+      document.getElementById('phago-order-fb').className = 'text-xs font-semibold text-slate-500';
+      renderPhagoOrder();
+    }
+
+    function renderPhagoOrder() {
+      document.getElementById('phago-order-score').textContent = `${phagoNextExpected - 1} / 4 Ordered`;
+
+      // Render numbered slots (1..4)
+      document.getElementById('phago-order-slots').innerHTML = [1, 2, 3, 4].map(stepNum => {
+        const placed = phagoOrderStages.find(s => s.order === stepNum && stepNum < phagoNextExpected);
+        if (placed) {
+          return `
+            <div class="p-3 rounded-xl border-2 border-emerald-500 bg-emerald-50/70 space-y-1">
+              <div class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-700">Step ${stepNum} • Locked</div>
+              <div class="text-xs font-extrabold text-slate-900">${placed.label}</div>
+            </div>
+          `;
+        }
+        return `
+          <div class="p-3 rounded-xl border-2 border-dashed ${stepNum === phagoNextExpected ? 'border-teal-400 bg-teal-50/30' : 'border-slate-200 bg-slate-50/60'} flex items-center justify-center min-h-[62px]">
+            <span class="text-xs font-bold ${stepNum === phagoNextExpected ? 'text-teal-700' : 'text-slate-400'}">
+              ${stepNum === phagoNextExpected ? `Select Step ${stepNum}...` : `Step ${stepNum}`}
+            </span>
+          </div>
+        `;
+      }).join('');
+
+      // Render scrambled pool cards
+      document.getElementById('phago-order-pool').innerHTML = phagoShuffledStages.map(stage => {
+        const isPlaced = stage.order < phagoNextExpected;
+        return `
+          <button onclick="selectPhagoOrderStage(${stage.order})" ${isPlaced ? 'disabled' : ''}
+            class="text-left p-3.5 rounded-xl border-2 transition ${isPlaced
+              ? 'border-slate-200 bg-slate-100 text-slate-400 opacity-50 cursor-default'
+              : 'border-slate-200 bg-white hover:border-teal-500 text-slate-800 shadow-sm'}">
+            <div class="text-xs font-extrabold">${stage.label}</div>
+            <div class="text-[11px] mt-0.5 leading-snug ${isPlaced ? 'text-slate-400' : 'text-slate-600'}">${stage.detail}</div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectPhagoOrderStage(chosenOrder) {
+      if (chosenOrder !== phagoNextExpected) {
+        const fb = document.getElementById('phago-order-fb');
+        fb.className = 'text-xs font-semibold text-rose-600';
+        if (phagoNextExpected === 1) {
+          fb.textContent = 'Not yet — the phagocyte must first recognize and bind the microbe via surface receptors (Step 1).';
+        } else if (phagoNextExpected === 2) {
+          fb.textContent = 'Not yet — after PRR binding, the bound microbe must first be internalized into a vesicle (Step 2).';
+        } else if (phagoNextExpected === 3) {
+          fb.textContent = 'Not yet — the phagosome must fuse with lysosomes and granules before the respiratory burst occurs inside the phagolysosome (Step 3).';
+        }
+        return;
+      }
+
+      const matched = phagoOrderStages.find(s => s.order === chosenOrder);
+      phagoNextExpected++;
+      renderPhagoOrder();
+
+      const fb = document.getElementById('phago-order-fb');
+      fb.className = 'text-xs font-semibold text-emerald-700';
+      if (phagoNextExpected > 4) {
+        fb.textContent = 'Complete! Sequence verified: PRR–PAMP/DAMP binding → Phagosome → Phagolysosome → Respiratory burst & ROS.';
+      } else {
+        fb.textContent = `Step ${chosenOrder} placed (${matched.label}). Now select Step ${phagoNextExpected}.`;
+      }
+    }
+
+    // -------------------------------------------------------------------------
+    // MODULE 3 ACTIVE UPGRADE 1B: PHAGOLYSOSOME & ROS MECHANISM CHECK
+    // -------------------------------------------------------------------------
+    const phagoMechPrompts = [
+      {
+        q: '1. NADPH Oxidase & Respiratory Burst: What happens during the neutrophil respiratory burst?',
+        opts: [
+          'Decreased consumption of O₂ so anaerobic bacteria cannot replicate in the phagosome',
+          'Secretion of histamine and proteases from granules',
+          'Increased consumption of O₂ by neutrophils via NADPH oxidase to generate superoxide anion (O₂⁻) and other reactive oxygen species',
+          'Continual ingestion of extracellular fluid via macropinocytosis'
+        ],
+        ans: 2,
+        fb: 'Correct! The respiratory burst is the increased consumption of O₂ by neutrophils, where NADPH oxidase uses O₂ to generate O₂⁻ and other reactive oxygen species (ROS).'
+      },
+      {
+        q: '2. The 5 ROS: Which set lists all five reactive oxygen species (ROS) generated in neutrophilic phagolysosomes?',
+        opts: [
+          'Superoxide anion (O₂⁻), lactoferrin, elastase, myeloperoxidase, and histamine',
+          'Superoxide anion (O₂⁻), hydrogen peroxide (H₂O₂), hydroxylic radical (OH•), hypochlorite (OCl⁻), and hypobromite (OBr⁻)',
+          'Hydrogen peroxide (H₂O₂), nitric oxide, complement, chromatin, and gelatinase',
+          'Hypochlorite (OCl⁻), hypobromite (OBr⁻), type I interferon, PRRs, and DAMPs'
+        ],
+        ans: 1,
+        fb: 'Correct! Neutrophilic phagolysosomes generate superoxide anion (O₂⁻), hydrogen peroxide (H₂O₂), hydroxylic radical (OH•), hypochlorite (OCl⁻), and hypobromite (OBr⁻).'
+      }
+    ];
+
+    let phagoMechIdx = 0;
+
+    function renderPhagoMechCheck() {
+      const item = phagoMechPrompts[phagoMechIdx];
+      document.getElementById('phago-mech-progress').textContent = `${phagoMechIdx + 1} / ${phagoMechPrompts.length}`;
+      document.getElementById('phago-mech-q').textContent = item.q;
+      document.getElementById('phago-mech-fb').textContent = 'Select an answer above.';
+      document.getElementById('phago-mech-fb').className = 'text-xs font-semibold text-slate-500';
+
+      document.getElementById('phago-mech-opts').innerHTML = item.opts.map((opt, i) => `
+        <button onclick="answerPhagoMech(${i})" id="pmech-opt-${i}"
+          class="pmech-btn text-left p-3 rounded-xl border-2 border-slate-200 bg-white hover:border-teal-500 text-xs font-semibold text-slate-800 transition leading-relaxed">
+          ${opt}
+        </button>
+      `).join('');
+    }
+
+    function answerPhagoMech(selectedIdx) {
+      const item = phagoMechPrompts[phagoMechIdx];
+      const fb = document.getElementById('phago-mech-fb');
+
+      if (selectedIdx === item.ans) {
+        document.querySelectorAll('.pmech-btn').forEach((btn, i) => {
+          btn.disabled = true;
+          if (i === item.ans) {
+            btn.classList.remove('border-slate-200', 'bg-white');
+            btn.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-950');
+          } else {
+            btn.classList.add('opacity-50');
+          }
+        });
+        fb.className = 'text-xs font-semibold text-emerald-700 leading-relaxed';
+        const nextAction = phagoMechIdx < phagoMechPrompts.length - 1
+          ? `<button onclick="phagoMechIdx++;renderPhagoMechCheck();" class="mt-2 inline-block px-3 py-1.5 rounded-lg bg-slate-900 text-white font-bold">Next Prompt →</button>`
+          : `<button onclick="phagoMechIdx=0;renderPhagoMechCheck();" class="mt-2 inline-block px-3 py-1.5 rounded-lg bg-teal-700 text-white font-bold">Restart Checkpoint</button>`;
+        fb.innerHTML = `<div>${item.fb}</div>${nextAction}`;
+      } else {
+        const wrongBtn = document.getElementById(`pmech-opt-${selectedIdx}`);
+        wrongBtn.classList.remove('border-slate-200', 'bg-white');
+        wrongBtn.classList.add('border-rose-400', 'bg-rose-50', 'text-rose-900');
+        fb.className = 'text-xs font-semibold text-rose-600';
+        fb.textContent = 'Not quite — review Step 3 and Step 4 in Simulator 1 above and try again.';
+      }
+    }
+
+    // -------------------------------------------------------------------------
+    // MODULE 3 ACTIVE UPGRADE 2: NETs DECISION PROMPT
+    // -------------------------------------------------------------------------
+    const netsDecisionSteps = [
+      {
+        q: 'Decision 1 (Deployment Condition): Under which condition do neutrophils undergo lysis to release chromatin, ROS, and antimicrobial peptides as NETs?',
+        opts: [
+          'When pathogens must be carried to secondary lymphoid organs to activate T cells',
+          'When pathogens are too abundant or too big to be phagocytosed',
+          'When parasites are coated with antibodies and require the release of primary granules',
+          'When the innate immune system needs to generate long-term immunological memory'
+        ],
+        ans: 1,
+        fb: 'Correct! NETs allow neutrophils to trap and eliminate pathogens when they are too abundant or too big to be phagocytosed.'
+      },
+      {
+        q: 'Decision 2 (Biological Trade-Off): What is the primary negative consequence of NETs or overactivation of neutrophils?',
+        opts: [
+          'Loss of circulating platelets and erythrocytes',
+          'Inhibition of macropinocytosis in dendritic cells',
+          'Conversion of monocytes into basophils',
+          'Tissue damage'
+        ],
+        ans: 3,
+        fb: 'Correct! While NETs trap and eliminate extracellular pathogens, NETs (or overactivation of neutrophils) can lead to tissue damage.'
+      }
+    ];
+
+    let netsDecisionIdx = 0;
+
+    function renderNetsDecision() {
+      const item = netsDecisionSteps[netsDecisionIdx];
+      document.getElementById('nets-decision-step').textContent = `Decision ${netsDecisionIdx + 1} / ${netsDecisionSteps.length}`;
+      document.getElementById('nets-decision-q').textContent = item.q;
+      document.getElementById('nets-decision-fb').textContent = 'Choose the best answer above.';
+      document.getElementById('nets-decision-fb').className = 'text-xs font-semibold text-slate-500';
+
+      document.getElementById('nets-decision-opts').innerHTML = item.opts.map((opt, i) => `
+        <button onclick="answerNetsDecision(${i})" id="nets-opt-${i}"
+          class="nets-dec-btn text-left p-3 rounded-xl border-2 border-slate-200 bg-white hover:border-indigo-500 text-xs font-semibold text-slate-800 transition leading-relaxed">
+          ${opt}
+        </button>
+      `).join('');
+    }
+
+    function answerNetsDecision(selectedIdx) {
+      const item = netsDecisionSteps[netsDecisionIdx];
+      const fb = document.getElementById('nets-decision-fb');
+
+      if (selectedIdx === item.ans) {
+        document.querySelectorAll('.nets-dec-btn').forEach((btn, i) => {
+          btn.disabled = true;
+          if (i === item.ans) {
+            btn.classList.remove('border-slate-200', 'bg-white');
+            btn.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-950');
+          } else {
+            btn.classList.add('opacity-50');
+          }
+        });
+        fb.className = 'text-xs font-semibold text-emerald-700 leading-relaxed';
+        const nextBtn = netsDecisionIdx < netsDecisionSteps.length - 1
+          ? `<button onclick="netsDecisionIdx++;renderNetsDecision();" class="mt-2 inline-block px-3 py-1.5 rounded-lg bg-slate-900 text-white font-bold">Next: Identify Trade-Off →</button>`
+          : `<button onclick="netsDecisionIdx=0;renderNetsDecision();" class="mt-2 inline-block px-3 py-1.5 rounded-lg bg-indigo-700 text-white font-bold">Reset Decision Prompt</button>`;
+        fb.innerHTML = `<div>${item.fb}</div>${nextBtn}`;
+      } else {
+        const wrongBtn = document.getElementById(`nets-opt-${selectedIdx}`);
+        wrongBtn.classList.remove('border-slate-200', 'bg-white');
+        wrongBtn.classList.add('border-rose-400', 'bg-rose-50', 'text-rose-900');
+        fb.className = 'text-xs font-semibold text-rose-600';
+        fb.textContent = 'Not quite — toggle through the 3 NETs states above and try again.';
+      }
+    }
+    // -------------------------------------------------------------------------
+    // MODULE 4: PRACTICE & QUIZ
+    // -------------------------------------------------------------------------
+    function switchPracticeMode(mode) {
+      const mPanel = document.getElementById('practice-match-panel');
+      const qPanel = document.getElementById('practice-quiz-panel');
+      const mBtn = document.getElementById('pmode-match');
+      const qBtn = document.getElementById('pmode-quiz');
+
+      if (mode === 'match') {
+        mPanel.classList.remove('hidden');
+        qPanel.classList.add('hidden');
+        mBtn.classList.add('bg-slate-900', 'text-white');
+        mBtn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+        qBtn.classList.remove('bg-slate-900', 'text-white');
+        qBtn.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+      } else {
+        qPanel.classList.remove('hidden');
+        mPanel.classList.add('hidden');
+        qBtn.classList.add('bg-slate-900', 'text-white');
+        qBtn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+        mBtn.classList.remove('bg-slate-900', 'text-white');
+        mBtn.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+      }
+    }
+
+    // Quick Match Challenge Data
+    const matchRounds = [
+      [
+        { id: 'p', term: 'Primary (Azurophilic) Granules', def: 'Similar to lysosomes; contain antimicrobial peptides and hydrolytic enzymes (e.g., elastases, myeloperoxidases).' },
+        { id: 's', term: 'Secondary (Specific) Granules', def: 'Contain mostly iron-binding proteins such as lactoferrin.' },
+        { id: 't', term: 'Tertiary (Gelatinase) Granules', def: 'Contain less antimicrobial peptides and more metalloproteinases.' }
+      ],
+      [
+        { id: 'n', term: 'Neutrophil', def: '40–60% of circulating WBCs; most abundant immune cells with a polylobate nucleus.' },
+        { id: 'e', term: 'Eosinophil', def: '1–4% of circulating WBCs; important in killing antibody-coated parasites and allergic reactions.' },
+        { id: 'b', term: 'Basophil', def: '0.5–1.0% of circulating WBCs; histamine-rich granules involved in allergic and anti-parasitic responses.' }
+      ],
+      [
+        { id: 'prr', term: 'PRRs', def: 'Pattern Recognition Receptors that bind common microbial structures (PAMPs) or DAMPs.' },
+        { id: 'pamp', term: 'PAMPs', def: 'Pathogen Associated Molecular Patterns — common microbial structures.' },
+        { id: 'damp', term: 'DAMPs', def: 'Damage-associated molecular patterns — self-derived host molecules that flag problems.' },
+        { id: 'macro', term: 'Macropinocytosis', def: 'Continual ingestion of extracellular fluid by dendritic cells.' },
+        { id: 'rb', term: 'Respiratory Burst', def: 'Increased consumption of O₂ by neutrophils to generate reactive oxygen species (ROS).' },
+        { id: 'nets', term: 'NETs', def: 'Extracellular chromatin, ROS, and antimicrobial peptides released upon neutrophil lysis to trap/eliminate pathogens.' },
+        { id: 'cdc', term: 'cDCs', def: 'Process ingested microbes to activate T cells; overall bridge between innate and adaptive immunity.' },
+        { id: 'pdc', term: 'pDCs', def: 'Produce large amounts of type I interferons (antiviral defense) and express receptors for virus detection.' }
+      ]
+    ];
+
+    let currentMatchRound = 0;
+    let selectedTermId = null;
+    let matchedIds = new Set();
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function loadMatchRound(roundIdx) {
+      currentMatchRound = roundIdx;
+      selectedTermId = null;
+      matchedIds = new Set();
+
+      document.querySelectorAll('.mround-btn').forEach((b, i) => {
+        if (i === roundIdx) {
+          b.classList.add('bg-teal-600', 'text-white');
+          b.classList.remove('bg-slate-100', 'text-slate-700');
+        } else {
+          b.classList.remove('bg-teal-600', 'text-white');
+          b.classList.add('bg-slate-100', 'text-slate-700');
+        }
+      });
+
+      const pairs = matchRounds[roundIdx];
+      const shuffledDefs = shuffleArray(pairs);
+
+      document.getElementById('match-terms-col').innerHTML = pairs.map(p => `
+        <button onclick="selectMatchTerm('${p.id}')" id="mterm-${p.id}"
+          class="mterm-btn w-full text-left p-3.5 rounded-xl border-2 border-slate-200 bg-white text-sm font-bold text-slate-800 hover:border-teal-400 transition">
+          ${p.term}
+        </button>
+      `).join('');
+
+      document.getElementById('match-defs-col').innerHTML = shuffledDefs.map(p => `
+        <button onclick="selectMatchDef('${p.id}')" id="mdef-${p.id}"
+          class="mdef-btn w-full text-left p-3.5 rounded-xl border-2 border-slate-200 bg-slate-50 text-xs sm:text-sm text-slate-700 hover:border-teal-400 transition leading-relaxed">
+          ${p.def}
+        </button>
+      `).join('');
+
+      document.getElementById('match-feedback').textContent = 'Select a term on the left, then its matching definition on the right.';
+      document.getElementById('match-feedback').className = 'text-slate-600';
+      document.getElementById('match-progress').textContent = `0 / ${pairs.length} Matched`;
+    }
+
+    function selectMatchTerm(id) {
+      if (matchedIds.has(id)) return;
+      selectedTermId = id;
+      document.querySelectorAll('.mterm-btn').forEach(b => {
+        if (!b.disabled) b.classList.remove('border-teal-600', 'bg-teal-50');
+      });
+      document.getElementById(`mterm-${id}`).classList.add('border-teal-600', 'bg-teal-50');
+    }
+
+    function selectMatchDef(defId) {
+      if (matchedIds.has(defId)) return;
+      const fb = document.getElementById('match-feedback');
+      if (!selectedTermId) {
+        fb.textContent = 'Please select a term on the left first.';
+        fb.className = 'text-amber-700';
+        return;
+      }
+
+      const pairs = matchRounds[currentMatchRound];
+      if (selectedTermId === defId) {
+        matchedIds.add(defId);
+        const tBtn = document.getElementById(`mterm-${defId}`);
+        const dBtn = document.getElementById(`mdef-${defId}`);
+        [tBtn, dBtn].forEach(b => {
+          b.disabled = true;
+          b.classList.remove('border-slate-200', 'border-teal-600', 'bg-white', 'bg-slate-50');
+          b.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-900', 'opacity-80');
+        });
+        selectedTermId = null;
+        document.getElementById('match-progress').textContent = `${matchedIds.size} / ${pairs.length} Matched`;
+        if (matchedIds.size === pairs.length) {
+          fb.textContent = 'Excellent! All items in this round are matched correctly.';
+          fb.className = 'text-emerald-700 font-bold';
+        } else {
+          fb.textContent = 'Correct match!';
+          fb.className = 'text-emerald-700';
+        }
+      } else {
+        fb.textContent = 'Not a match — try again!';
+        fb.className = 'text-rose-600 font-bold';
+      }
+    }
+
+    // 12-Question Quiz
+    const allQuizQuestions = [
+      {
+        q: 'Which of the following is NOT one of the 4 main characteristics of the innate immune system?',
+        options: [
+          'Can recognize general structures on microorganisms (and dying/damaged cells)',
+          'Are generally the first to respond to infections',
+          'Generates long-term immunological memory',
+          'It is not acquired over time'
+        ],
+        answer: 2,
+        explanation: 'The innate immune system CANNOT generate memory. Its 4 main characteristics are: general recognition, first to respond, cannot generate memory, and not acquired over time.'
+      },
+      {
+        q: 'During phagocytosis, what is the internalized vesicle called before it fuses with a lysosome?',
+        options: ['Phagolysosome', 'Phagosome', 'Granulocyte', 'Macropinosome'],
+        answer: 1,
+        explanation: 'Cytoskeletal rearrangement internalizes microbes into a vesicle called a phagosome, which then fuses with a lysosome to form the phagolysosome.'
+      },
+      {
+        q: 'What are the two different origins of tissue macrophages?',
+        options: [
+          'Bone marrow granulocytes and lymphoid progenitors',
+          'Differentiation from circulating monocytes and embryonic development (self-renewing in tissues)',
+          'Circulating neutrophils and immature dendritic cells',
+          'Lymphoid tissues and megakaryocyte progenitors'
+        ],
+        answer: 1,
+        explanation: 'Macrophages either originate during embryonic development and self-renew in tissues, or differentiate from circulating monocytes (which make up 2–8% of circulating WBCs).'
+      },
+      {
+        q: 'What does the acronym DAMPs stand for?',
+        options: [
+          'Dendritic-Associated Microbial Patterns',
+          'Damage-Associated Molecular Patterns',
+          'Degranulation-Activated Macrophage Proteins',
+          'Dye-Affinity Myeloid Particles'
+        ],
+        answer: 1,
+        explanation: 'Some PRRs can recognize self-derived host molecules that flag problems, known as DAMPs (damage-associated molecular patterns).'
+      },
+      {
+        q: 'Which granulocyte makes up 1–4% of circulating white blood cells and is important in killing antibody-coated parasites and allergic reactions?',
+        options: ['Neutrophil', 'Basophil', 'Eosinophil', 'Mast cell'],
+        answer: 2,
+        explanation: 'Eosinophils represent 1–4% of circulating WBCs and play key roles in killing antibody-coated parasites, helminths, and allergic reactions (Neutrophils: 40–60%; Basophils: 0.5–1.0%).'
+      },
+      {
+        q: 'Which type of neutrophil granule contains mostly iron-binding proteins such as lactoferrin?',
+        options: [
+          'Primary (azurophilic) granules',
+          'Secondary (specific) granules',
+          'Tertiary (gelatinase) granules',
+          'Histamine granules'
+        ],
+        answer: 1,
+        explanation: 'Secondary (specific) granules contain mostly iron-binding proteins such as lactoferrin. Primary granules contain antimicrobial peptides and hydrolytic enzymes (elastases, myeloperoxidases), and tertiary granules contain more metalloproteinases.'
+      },
+      {
+        q: 'Why are reactive oxygen species (ROS) generated during the neutrophil respiratory burst important?',
+        options: [
+          'They present microbial antigens directly to T cells in lymph nodes',
+          'They act as potent antimicrobial oxidants that damage microbial membranes, proteins, and DNA to kill engulfed pathogens inside the phagolysosome',
+          'They stimulate monocytes to differentiate into erythrocytes',
+          'They prevent lysosomes from fusing with phagosomes'
+        ],
+        answer: 1,
+        explanation: 'During the respiratory burst, NADPH oxidase uses O₂ to generate ROS (such as O₂⁻, H₂O₂, OH•, OCl⁻, and OBr⁻), which damage microbial membranes, proteins, and DNA to rapidly destroy engulfed pathogens.'
+      },
+      {
+        q: 'What is the primary purpose of Neutrophil Extracellular Traps (NETs)?',
+        options: [
+          'To present antigens to T cells in lymphoid organs',
+          'To trap and eliminate pathogens when they are too abundant or too big to be phagocytosed',
+          'To differentiate circulating monocytes into macrophages',
+          'To produce type I interferons during viral infections'
+        ],
+        answer: 1,
+        explanation: 'Upon activation, neutrophils lyse and release chromatin together with ROS and antimicrobial peptides to trap and eliminate pathogens that are too abundant or too big to be phagocytosed.'
+      },
+      {
+        q: 'Which statement accurately describes mast cells?',
+        options: [
+          'They are the most abundant white blood cells in the bloodstream',
+          'They have granules rich in histamine and proteases',
+          'They are have a polylobate nucleus and release NETs',
+          'They are the primary producers of type I interferons'
+        ],
+        answer: 1,
+        explanation: 'Mast cells develop in bone marrow, migrate as immature cells into tissues (mostly found in tissues rather than blood), and have granules rich in histamine and proteases.'
+      },
+      {
+        q: 'How do plasmacytoid dendritic cells (pDCs) differ from conventional dendritic cells (cDCs)?',
+        options: [
+          'pDCs are considered the overall bridge between innate and adaptive immunity, while cDCs only detect viruses',
+          'pDCs produce large amounts of type I interferons for antiviral defense and express receptors associated with virus detection',
+          'pDCs do not originate from the bone marrow',
+          'pDCs are granulocytes found only in non-lymphoid tissues'
+        ],
+        answer: 1,
+        explanation: 'pDCs produce large amounts of type I interferons (important for antiviral defense) and express receptors associated with virus detection. cDCs process ingested microbes to activate T cells and are considered the overall bridge between innate and adaptive immunity.'
+      }
+    ];
+
+    let activeQuizList = [...allQuizQuestions];
+    let quizIndex = 0;
+    let quizScore = 0;
+    let missedQuestions = [];
+    let answeredCurrent = false;
+
+    function renderQuizQuestion() {
+      const qObj = activeQuizList[quizIndex];
+      answeredCurrent = false;
+      document.getElementById('quiz-body').classList.remove('hidden');
+      document.getElementById('quiz-summary').classList.add('hidden');
+      document.getElementById('quiz-q-label').textContent = `Question ${quizIndex + 1} of ${activeQuizList.length}`;
+      document.getElementById('quiz-score-label').textContent = `Score: ${quizScore}`;
+      document.getElementById('quiz-progress-bar').style.width = `${((quizIndex + 1) / activeQuizList.length) * 100}%`;
+      document.getElementById('quiz-question-text').textContent = qObj.q;
+
+      const fb = document.getElementById('quiz-feedback');
+      fb.classList.add('hidden');
+      document.getElementById('quiz-next-btn').classList.add('hidden');
+
+      document.getElementById('quiz-options').innerHTML = qObj.options.map((opt, i) => `
+        <button onclick="answerQuiz(${i})" id="qopt-${i}"
+          class="qopt-btn w-full text-left p-4 rounded-xl border-2 border-slate-200 bg-white hover:border-teal-400 text-sm font-medium text-slate-800 transition flex items-start gap-3">
+          <span class="w-6 h-6 rounded-lg bg-slate-100 text-slate-600 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">${String.fromCharCode(65 + i)}</span>
+          <span>${opt}</span>
+        </button>
+      `).join('');
+    }
+
+    function answerQuiz(selectedIdx) {
+      if (answeredCurrent) return;
+      answeredCurrent = true;
+      const qObj = activeQuizList[quizIndex];
+      const isCorrect = selectedIdx === qObj.answer;
+
+      document.querySelectorAll('.qopt-btn').forEach((btn, i) => {
+        btn.disabled = true;
+        btn.classList.remove('hover:border-teal-400');
+        if (i === qObj.answer) {
+          btn.classList.remove('border-slate-200', 'bg-white');
+          btn.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-950');
+        } else if (i === selectedIdx && !isCorrect) {
+          btn.classList.remove('border-slate-200', 'bg-white');
+          btn.classList.add('border-rose-500', 'bg-rose-50', 'text-rose-950');
+        } else {
+          btn.classList.add('opacity-50');
+        }
+      });
+
+      const fb = document.getElementById('quiz-feedback');
+      fb.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-200', 'text-emerald-900', 'bg-rose-50', 'border-rose-200', 'text-rose-900');
+
+      if (isCorrect) {
+        quizScore++;
+        document.getElementById('quiz-score-label').textContent = `Score: ${quizScore}`;
+        fb.classList.add('bg-emerald-50', 'border', 'border-emerald-200', 'text-emerald-900');
+        fb.innerHTML = `<strong>Correct!</strong> ${qObj.explanation}`;
+      } else {
+        missedQuestions.push(qObj);
+        fb.classList.add('bg-rose-50', 'border', 'border-rose-200', 'text-rose-900');
+        fb.innerHTML = `<strong>Not quite.</strong> ${qObj.explanation}`;
+      }
+
+      const nextBtn = document.getElementById('quiz-next-btn');
+      nextBtn.textContent = quizIndex === activeQuizList.length - 1 ? 'View Results →' : 'Next Question →';
+      nextBtn.classList.remove('hidden');
+    }
+
+    function nextQuizQuestion() {
+      if (quizIndex < activeQuizList.length - 1) {
+        quizIndex++;
+        renderQuizQuestion();
+      } else {
+        showQuizSummary();
+      }
+    }
+
+    function showQuizSummary() {
+      document.getElementById('quiz-body').classList.add('hidden');
+      document.getElementById('quiz-summary').classList.remove('hidden');
+      const pct = Math.round((quizScore / activeQuizList.length) * 100);
+      document.getElementById('quiz-final-badge').textContent = `${pct}%`;
+      document.getElementById('quiz-summary-text').textContent = `You answered ${quizScore} out of ${activeQuizList.length} questions correctly.`;
+
+      const retryBtn = document.getElementById('quiz-retry-missed-btn');
+      if (missedQuestions.length > 0) {
+        retryBtn.classList.remove('hidden');
+        retryBtn.textContent = `Retry Missed Questions (${missedQuestions.length})`;
+      } else {
+        retryBtn.classList.add('hidden');
+      }
+    }
+
+    function retryMissedQuestions() {
+      activeQuizList = [...missedQuestions];
+      missedQuestions = [];
+      quizIndex = 0;
+      quizScore = 0;
+      renderQuizQuestion();
+    }
+
+    function resetFullQuiz() {
+      activeQuizList = [...allQuizQuestions];
+      missedQuestions = [];
+      quizIndex = 0;
+      quizScore = 0;
+      renderQuizQuestion();
+    }
+
+    // -------------------------------------------------------------------------
+    // ACTIVE LEARNING: NEUTROPHIL GRANULE SORTER
+    // -------------------------------------------------------------------------
+    const granuleCargoItems = [
+      { name: 'Myeloperoxidase (MPO)', hint: 'Hydrolytic / oxidative enzyme', type: 'primary', reason: 'Primary (azurophilic) granules are lysosome-like and store hydrolytic enzymes like myeloperoxidases and elastases.' },
+      { name: 'Lactoferrin', hint: 'Iron-binding protein', type: 'secondary', reason: 'Secondary (specific) granules contain mostly iron-binding proteins such as lactoferrin.' },
+      { name: 'Metalloproteinases', hint: 'Extracellular matrix-degrading enzymes', type: 'tertiary', reason: 'Tertiary (gelatinase) granules contain less antimicrobial peptides and more metalloproteinases.' },
+      { name: 'Elastases', hint: 'Proteolytic hydrolytic enzyme', type: 'primary', reason: 'Elastases are hydrolytic enzymes housed in primary (azurophilic) granules.' },
+      { name: 'Antimicrobial Peptides (High Concentration)', hint: 'Stored alongside lysosome-like hydrolases', type: 'primary', reason: 'Primary (azurophilic) granules are rich in antimicrobial peptides and hydrolytic enzymes.' },
+      { name: 'Iron-Binding Proteins', hint: 'Sequester iron to limit bacterial growth', type: 'secondary', reason: 'Secondary (specific) granules specialize in iron-binding proteins like lactoferrin.' }
+    ];
+
+    let granuleQueue = [];
+    let granuleSortedCount = 0;
+    let granuleAnsweredCurrent = false;
+
+    function resetGranuleSorter() {
+      granuleQueue = shuffleArray([...granuleCargoItems]);
+      granuleSortedCount = 0;
+      granuleAnsweredCurrent = false;
+      renderCurrentGranuleCargo();
+    }
+
+    function renderCurrentGranuleCargo() {
+      granuleAnsweredCurrent = false;
+      const scoreEl = document.getElementById('granule-sort-score');
+      const nameEl = document.getElementById('granule-cargo-name');
+      const hintEl = document.getElementById('granule-cargo-hint');
+      const fb = document.getElementById('granule-sort-feedback');
+      scoreEl.textContent = `${granuleSortedCount} / ${granuleCargoItems.length}`;
+
+      document.querySelectorAll('.gran-sort-btn').forEach(b => {
+        b.classList.remove('border-emerald-500', 'bg-emerald-50', 'border-rose-400', 'bg-rose-50', 'opacity-50');
+        b.classList.add('border-slate-200');
+      });
+
+      if (granuleQueue.length === 0) {
+        nameEl.textContent = 'All 6 Granule Components Sorted!';
+        hintEl.textContent = 'Click Reset to practice again with a shuffled order.';
+        document.querySelectorAll('.gran-sort-btn').forEach(b => b.disabled = true);
+        fb.className = 'text-xs font-semibold text-emerald-700 leading-relaxed';
+        fb.innerHTML = `<div>All components sorted!</div><button onclick="resetGranuleSorter()" class="mt-2 inline-block px-3 py-1.5 rounded-lg bg-teal-700 text-white font-bold">Restart Sorter</button>`;
+      } else {
+        document.querySelectorAll('.gran-sort-btn').forEach(b => b.disabled = false);
+        nameEl.textContent = granuleQueue[0].name;
+        hintEl.textContent = granuleQueue[0].hint;
+        fb.className = 'text-xs font-semibold text-slate-500';
+        fb.textContent = 'Click the matching granule type above.';
+      }
+    }
+
+    function nextGranuleCargo() {
+      granuleQueue.shift();
+      renderCurrentGranuleCargo();
+    }
+
+    function guessGranuleType(chosenType) {
+      if (granuleQueue.length === 0 || granuleAnsweredCurrent) return;
+      const current = granuleQueue[0];
+      const fb = document.getElementById('granule-sort-feedback');
+
+      if (chosenType === current.type) {
+        granuleAnsweredCurrent = true;
+        granuleSortedCount++;
+        document.getElementById('granule-sort-score').textContent = `${granuleSortedCount} / ${granuleCargoItems.length}`;
+
+        document.querySelectorAll('.gran-sort-btn').forEach(btn => {
+          btn.disabled = true;
+          if (btn.dataset.type === current.type) {
+            btn.classList.remove('border-slate-200', 'border-rose-400', 'bg-rose-50');
+            btn.classList.add('border-emerald-500', 'bg-emerald-50');
+          } else {
+            btn.classList.add('opacity-50');
+          }
+        });
+
+        fb.className = 'text-xs font-semibold text-emerald-700 leading-relaxed';
+        const nextBtnLabel = granuleQueue.length > 1 ? 'Next Prompt →' : 'Finish →';
+        fb.innerHTML = `<div>Correct! ${current.reason}</div><button onclick="nextGranuleCargo()" class="mt-2 inline-block px-3 py-1.5 rounded-lg bg-slate-900 text-white font-bold">${nextBtnLabel}</button>`;
+      } else {
+        const wrongBtn = document.querySelector(`.gran-sort-btn[data-type="${chosenType}"]`);
+        if (wrongBtn) {
+          wrongBtn.classList.remove('border-slate-200');
+          wrongBtn.classList.add('border-rose-400', 'bg-rose-50');
+        }
+        fb.className = 'text-xs font-semibold text-rose-600 leading-relaxed';
+        fb.textContent = `Not quite — ${current.reason}`;
+      }
+    }
+
+    // -------------------------------------------------------------------------
+    // INITIALIZATION
+    // -------------------------------------------------------------------------
+    window.addEventListener('DOMContentLoaded', () => {
+      selectCell('macrophage');
+      setPhagoStep(0);
+      setNetState(0);
+      resetPhagoOrder();
+      renderPhagoMechCheck();
+      renderNetsDecision();
+      loadMatchRound(0);
+      renderQuizQuestion();
+      resetGranuleSorter();
+    });
+  </script>
+</body>
+</html>
