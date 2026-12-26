@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 710" width="1200" height="710">
+  
+  
+  
+  <style>
+    .bg-canvas      { fill: #ffffff; }
+    .banner-navy    { fill: #1e3a5f; }
+    .banner-text    { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #ffffff; letter-spacing: 0.5px; }
+    .panel-card     { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.75; }
+    .header-pill    { fill: #0f766e; }
+    .header-navy    { fill: #1e3a5f; }
+    .col-title      { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #ffffff; }
+    .label-bold     { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+    .label-sub      { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 500; fill: #334155; }
+    .line-navy      { stroke: #1e3a5f; stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .convertase-box { fill: #f1f5f9; stroke: #1e3a5f; stroke-width: 2.2; }
+    .prot-c3        { fill: #ccfbf1; stroke: #0f766e; stroke-width: 2.5; }
+    .prot-c3b       { fill: #5eead4; stroke: #0f766e; stroke-width: 2.2; }
+    .prot-c3a       { fill: #fde68a; stroke: #d97706; stroke-width: 2.2; }
+    .lectin-teal    { fill: #2dd4bf; stroke: #0f766e; stroke-width: 2; }
+    .antibody-blue  { fill: #93c5fd; stroke: #1e3a5f; stroke-width: 2; }
+    .sugar-amber    { fill: #fbbf24; stroke: #b45309; stroke-width: 1.5; }
+  </style>
+
+  
+  
+  
+  <defs>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e3a5f" />
+    </marker>
+  </defs>
+
+  
+  <rect class="bg-canvas" x="0" y="0" width="1200" height="710" />
+
+  
+  <rect class="banner-navy" x="260" y="18" width="680" height="44" rx="8" />
+  <text class="banner-text" x="600" y="47" text-anchor="middle">COMPLEMENT SYSTEM ACTIVATION PATHWAYS</text>
+
+  
+  
+  
+  <g id="col-1-lectin">
+    <rect class="panel-card" x="35" y="80" width="350" height="415" rx="12" />
+    <rect class="header-pill" x="95" y="96" width="230" height="36" rx="8" />
+    <text class="col-title" x="210" y="120" text-anchor="middle">Lectin Pathway</text>
+
+    
+    <path d="M 95 234 Q 210 206, 325 234" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round" />
+    <line x1="125" y1="224" x2="125" y2="206" stroke="#475569" stroke-width="2" />
+    <polygon class="sugar-amber" points="125,194 132,198 132,205 125,209 118,205 118,198" />
+
+    <line x1="165" y1="216" x2="165" y2="198" stroke="#475569" stroke-width="2" />
+    <polygon class="sugar-amber" points="165,186 172,190 172,197 165,201 158,197 158,190" />
+
+    <line x1="210" y1="212" x2="210" y2="194" stroke="#475569" stroke-width="2" />
+    <polygon class="sugar-amber" points="210,182 217,186 217,193 210,197 203,193 203,186" />
+
+    <line x1="255" y1="216" x2="255" y2="198" stroke="#475569" stroke-width="2" />
+    <polygon class="sugar-amber" points="255,186 262,190 262,197 255,201 248,197 248,190" />
+
+    <line x1="295" y1="224" x2="295" y2="206" stroke="#475569" stroke-width="2" />
+    <polygon class="sugar-amber" points="295,194 302,198 302,205 295,209 288,205 288,198" />
+
+    
+    <rect class="lectin-teal" x="205" y="144" width="10" height="22" rx="3" />
+    <line x1="207" y1="166" x2="168" y2="184" stroke="#0f766e" stroke-width="3" />
+    <line x1="210" y1="166" x2="210" y2="180" stroke="#0f766e" stroke-width="3" />
+    <line x1="213" y1="166" x2="252" y2="184" stroke="#0f766e" stroke-width="3" />
+    <circle class="lectin-teal" cx="168" cy="183" r="5" />
+    <circle class="lectin-teal" cx="210" cy="179" r="5" />
+    <circle class="lectin-teal" cx="252" cy="183" r="5" />
+    <text class="label-bold" x="266" y="162" text-anchor="start">MBL / Ficolins</text>
+
+    
+    <line class="line-navy" x1="210" y1="242" x2="210" y2="274" marker-end="url(#arrow-navy)" />
+    <text class="label-bold" x="210" y="296" text-anchor="middle">MASPs</text>
+
+    <line class="line-navy" x1="210" y1="306" x2="210" y2="338" marker-end="url(#arrow-navy)" />
+    <text class="label-bold" x="210" y="360" text-anchor="middle">C4 &amp; C2</text>
+
+    <line class="line-navy" x1="210" y1="370" x2="210" y2="402" marker-end="url(#arrow-navy)" />
+
+    
+    <rect class="convertase-box" x="85" y="408" width="250" height="70" rx="10" />
+    <text class="label-bold" x="210" y="438" text-anchor="middle">C4b2a</text>
+    <text class="label-sub" x="210" y="460" text-anchor="middle">(C3 Convertase)</text>
+  </g>
+
+  
+  
+  
+  <g id="col-2-classical">
+    <rect class="panel-card" x="425" y="80" width="350" height="415" rx="12" />
+    <rect class="header-navy" x="485" y="96" width="230" height="36" rx="8" />
+    <text class="col-title" x="600" y="120" text-anchor="middle">Classical Pathway</text>
+
+    
+    <path d="M 485 234 Q 600 206, 715 234" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round" />
+    <ellipse cx="520" cy="222" rx="5" ry="9" fill="#93c5fd" stroke="#1e3a5f" stroke-width="1.5" />
+    <ellipse cx="565" cy="214" rx="5" ry="9" fill="#93c5fd" stroke="#1e3a5f" stroke-width="1.5" />
+    <ellipse cx="635" cy="214" rx="5" ry="9" fill="#93c5fd" stroke="#1e3a5f" stroke-width="1.5" />
+    <ellipse cx="680" cy="222" rx="5" ry="9" fill="#93c5fd" stroke="#1e3a5f" stroke-width="1.5" />
+
+    
+    <g stroke="#1e3a5f" stroke-width="3" stroke-linecap="round">
+      
+      <line x1="565" y1="204" x2="574" y2="190" />
+      <line x1="582" y1="202" x2="574" y2="190" />
+      <line x1="574" y1="190" x2="582" y2="174" />
+      
+      <line x1="618" y1="202" x2="626" y2="190" />
+      <line x1="635" y1="204" x2="626" y2="190" />
+      <line x1="626" y1="190" x2="618" y2="174" />
+    </g>
+
+    
+    <rect class="antibody-blue" x="595" y="142" width="10" height="18" rx="3" />
+    <line x1="597" y1="160" x2="582" y2="172" stroke="#1e3a5f" stroke-width="2.5" />
+    <line x1="603" y1="160" x2="618" y2="172" stroke="#1e3a5f" stroke-width="2.5" />
+    <circle class="antibody-blue" cx="582" cy="172" r="4.5" />
+    <circle class="antibody-blue" cx="618" cy="172" r="4.5" />
+
+    <text class="label-bold" x="616" y="156" text-anchor="start">C1q</text>
+    <text class="label-bold" x="646" y="190" text-anchor="start">IgG / IgM</text>
+
+    
+    <line class="line-navy" x1="600" y1="242" x2="600" y2="274" marker-end="url(#arrow-navy)" />
+    <text class="label-bold" x="600" y="296" text-anchor="middle">C1r → C1s</text>
+
+    <line class="line-navy" x1="600" y1="306" x2="600" y2="338" marker-end="url(#arrow-navy)" />
+    <text class="label-bold" x="600" y="360" text-anchor="middle">C4 &amp; C2</text>
+
+    <line class="line-navy" x1="600" y1="370" x2="600" y2="402" marker-end="url(#arrow-navy)" />
+
+    
+    <rect class="convertase-box" x="475" y="408" width="250" height="70" rx="10" />
+    <text class="label-bold" x="600" y="438" text-anchor="middle">C4b2a</text>
+    <text class="label-sub" x="600" y="460" text-anchor="middle">(C3 Convertase)</text>
+  </g>
+
+  
+  
+  
+  <g id="col-3-alternative">
+    <rect class="panel-card" x="815" y="80" width="350" height="415" rx="12" />
+    <rect class="header-pill" x="875" y="96" width="230" height="36" rx="8" />
+    <text class="col-title" x="990" y="120" text-anchor="middle">Alternative Pathway</text>
+
+    
+    <text class="label-bold" x="990" y="160" text-anchor="middle">Spontaneous C3 Hydrolysis</text>
+    <line class="line-navy" x1="990" y1="168" x2="990" y2="196" marker-end="url(#arrow-navy)" />
+
+    
+    <path d="M 885 236 Q 990 212, 1095 236" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round" />
+    <rect x="944" y="202" width="92" height="30" rx="15" fill="#ffffff" stroke="#0f766e" stroke-width="2" />
+    <text class="label-bold" x="990" y="222" text-anchor="middle">C3(H<tspan dy="3" font-size="11">2</tspan><tspan dy="-3">O)</tspan></text>
+
+    
+    <line class="line-navy" x1="990" y1="242" x2="990" y2="274" marker-end="url(#arrow-navy)" />
+    <text class="label-bold" x="990" y="296" text-anchor="middle">Factor B &amp; Factor D</text>
+
+    <line class="line-navy" x1="990" y1="306" x2="990" y2="338" marker-end="url(#arrow-navy)" />
+    <text class="label-bold" x="990" y="360" text-anchor="middle">C3(H<tspan dy="3" font-size="11">2</tspan><tspan dy="-3">O)Bb</tspan></text>
+
+    <line class="line-navy" x1="990" y1="370" x2="990" y2="402" marker-end="url(#arrow-navy)" />
+
+    
+    <rect class="convertase-box" x="865" y="408" width="250" height="70" rx="10" />
+    <text class="label-bold" x="990" y="438" text-anchor="middle">C3bBb + Properdin</text>
+    <text class="label-sub" x="990" y="460" text-anchor="middle">(C3 Convertase)</text>
+  </g>
+
+  
+  
+  
+  <g id="c3-convergence">
+    
+    <path class="line-navy" d="M 210 478 L 210 562 L 538 562" marker-end="url(#arrow-navy)" />
+    <line class="line-navy" x1="600" y1="478" x2="600" y2="526" marker-end="url(#arrow-navy)" />
+    <path class="line-navy" d="M 990 478 L 990 562 L 662 562" marker-end="url(#arrow-navy)" />
+
+    
+    <rect class="prot-c3" x="546" y="534" width="108" height="56" rx="28" />
+    <text class="label-bold" x="600" y="568" text-anchor="middle" font-size="20">C3</text>
+
+    
+    <path class="line-navy" d="M 584 590 Q 554 644, 496 654" marker-end="url(#arrow-navy)" />
+    <path class="line-navy" d="M 616 590 Q 646 644, 704 654" marker-end="url(#arrow-navy)" />
+
+    
+    <rect class="prot-c3a" x="404" y="632" width="84" height="44" rx="22" />
+    <text class="label-bold" x="446" y="660" text-anchor="middle">C3a</text>
+
+    
+    <rect class="prot-c3b" x="712" y="632" width="84" height="44" rx="22" />
+    <text class="label-bold" x="754" y="660" text-anchor="middle">C3b</text>
+  </g>
+</svg>
