@@ -26,7 +26,7 @@ jobs:
         with:
           tinytex: true
           
-- name: Install SVG converter for PDF
+      - name: Install SVG converter for PDF
         run: |
           sudo apt-get update
           sudo apt-get install -y librsvg2-bin
