@@ -48,13 +48,15 @@ Jules Bordet soon expanded on this finding: serum from an immunized individual c
 
 The **complement system** comprises more than 50 plasma proteins with antimicrobial functions, synthesized primarily by the liver. Like defensins, complement proteins circulate in an inactive precursor (zymogen) state and are activated sequentially by **proteolytic cleavage**—frequently carried out by upstream complement proteases themselves. This sequential chain reaction is known as the **complement cascade**, and its overarching goal is the rapid elimination of invading microorganisms.
 
-The complement cascade can be initiated through three distinct pathways:
+The complement cascade can be initiated through three distinct pathways @fig-complement-activation:
 
 1. **The Lectin Pathway**
 2. **The Classical Pathway**
 3. **The Alternative Pathway**
 
 All three initiation pathways converge on the cleavage and activation of one central complement protein: **C3**. Downstream of C3 activation, the complement system executes three core effector outcomes: **immune cell recruitment**, **opsonization**, and **target cell lysis**.
+
+![Convergence of the lectin, classical, and alternative complement pathways on C3 cleavage into C3a and C3b [@nesargikar2012complement].](../images/complement-activation.svg){#fig-complement-activation width="95%" fig-alt="Diagram showing the lectin pathway (MBL/ficolins and MASPs), classical pathway (C1q and IgG/IgM), and alternative pathway (spontaneous C3 hydrolysis and Factors B and D) converging to cleave C3 into C3a and C3b."}
 
 ### Lectin Pathway {#sec-ch02-lectin}
 
@@ -87,11 +89,13 @@ $\text{C3(H}_2\text{O)Bb}$ cleaves native C3 into **C3b** and **C3a**. When C3b 
 
 ### Complement Cascade Outcomes {#sec-ch02-outcomes}
 
-All three pathways converge at the assembly of a **C3 convertase** ($\text{C4b2a}$ from the lectin and classical pathways, or $\text{C3bBb}$ from the alternative pathway), which cleaves **C3** into the small soluble fragment **C3a** and the larger fragment **C3b**. Together, C3 cleavage and downstream C5 cleavage drive three protective outcomes:
+All three pathways converge at the assembly of a **C3 convertase** ($\text{C4b2a}$ from the lectin and classical pathways, or $\text{C3bBb}$ from the alternative pathway), which cleaves **C3** into the small soluble fragment **C3a** and the larger fragment **C3b**. Together, C3 cleavage and downstream C5 cleavage drive three protective outcomes @fig-complement-outcomes:
 
 1. **Immune Cell Recruitment (Chemotaxis):** The smaller cleavage fragment, **C3a**, acts as a potent chemoattractant. Innate leukocytes such as **neutrophils** and **monocytes** express C3a receptors and migrate up the C3a concentration gradient directly toward the site of microbial complement activation. Downstream cleavage of C5 generates **C5a** (also termed an **anaphylatoxin**), which is among the most potent chemoattractants in the immune system and further amplifies leukocyte recruitment.
 2. **Opsonization:** The larger fragment, **C3b**, covalently attaches to the microbial surface, coating the pathogen. Phagocytes express complement receptors that recognize surface-bound C3b, triggering engulfment and intracellular destruction—a process known as **opsonization**. Alongside C3b, other soluble host proteins that opsonize microbes to accelerate phagocytosis include **IgG antibodies** and **C-reactive protein (CRP)**, an acute-phase protein produced by the liver.
 3. **Target Cell Lysis (Membrane Attack Complex):** Surface-bound C3b also associates with existing C3 convertases to shift their substrate specificity toward **C5**, cleaving C5 into **C5a** and **C5b**. **C5b** initiates assembly of the **membrane attack complex (MAC)** by sequentially recruiting **C6**, **C7**, **C8**, and multiple molecules of **C9** ($\text{C5b–9}$). The assembled MAC inserts directly into the microbial lipid bilayer, forming a transmembrane pore that causes osmotic lysis of the target cell [@nesargikar2012complement; @sarma2011complement].
+
+![Three effector outcomes of the complement cascade downstream of C3 cleavage: immune cell recruitment, opsonization, and target cell lysis [@sarma2011complement].](../images/complement-outcomes.svg){#fig-complement-outcomes width="95%" fig-alt="Three-panel diagram illustrating C3a and C5a anaphylatoxin chemotaxis of neutrophils and monocytes, C3b-mediated opsonization and phagocytosis, and C5b-C9 membrane attack complex pore formation causing microbial lysis."}
 
 ## Interactive Exploration {#sec-ch02-interactive}
 
