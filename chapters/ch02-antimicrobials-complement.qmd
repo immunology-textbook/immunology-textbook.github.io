@@ -7,7 +7,7 @@ After completing this chapter and its interactive exercises, you should be able 
 
 1. **Explain** how epithelial barriers, tight junctions, goblet-cell mucus, and secreted antimicrobials (**defensins** and **lysozyme**) provide constitutive and inducible chemical defense.
 2. **Compare** the structural classes, proteolytic activation mechanisms, and antimicrobial actions of **α-, β-, and θ-defensins** versus **lysozyme** on Gram-positive and Gram-negative bacteria.
-3. **Trace** the three complement initiation pathways (**lectin**, **classical**, and **alternative**) and identify how each assembles a **C3 convertase** ($\text{C4b2a}$ vs. $\text{C3bBb}$ stabilized by properdin).
+3. **Trace** the three complement initiation pathways (**lectin**, **classical**, and **alternative**) and identify how each assembles a **C3 convertase** (C4b2a vs. C3bBb stabilized by properdin).
 4. **Distinguish** the three effector outcomes downstream of C3 cleavage: **immune cell recruitment** ($\text{C3a}$, $\text{C5a}$), **opsonization** ($\text{C3b}$, $\text{IgG}$, C-reactive protein), and **target cell lysis** via the **membrane attack complex (MAC, $\text{C5b–9}$)**.
 :::
 
