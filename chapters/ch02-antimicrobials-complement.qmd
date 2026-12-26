@@ -77,7 +77,7 @@ Upon binding microbial surface carbohydrates, both MBL and ficolins recruit and 
 
 The **classical pathway** parallels the enzymatic logic of the lectin pathway but relies on a distinct recognition complex. Instead of MBL or ficolins, the classical pathway is initiated by **C1q**.
 
-Like MBL, C1q can bind directly to certain microbial surfaces; however, it is most potently triggered when C1q binds to **antibodies**—specifically **IgG** and **IgM**—that have already bound antigens on a pathogen surface. Target binding induces a conformational change in C1q that activates its associated serine protease **C1r**, which in turn cleaves and activates **C1s**. Acting analogously to MASPs in the lectin pathway, activated C1s cleaves **C4** and **C2** to generate the identical **C3 convertase ($\text{C4b2a}$)**.
+Like MBL, C1q can bind directly to certain microbial surfaces; however, differntly from MBL, C1q can also bind to **antibodies**, specifically **IgG** and **IgM**, that are already bound to the pathogen surface. Target binding induces a conformational change in C1q that activates its associated serine protease **C1r**, which in turn cleaves and activates **C1s**. Acting analogously to MASPs in the lectin pathway, activated C1s cleaves **C4** and **C2** to generate the identical **C3 convertase ($\text{C4b2a}$)**.
 
 ### Alternative Pathway {#sec-ch02-alternative}
 
