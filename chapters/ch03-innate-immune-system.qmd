@@ -109,7 +109,7 @@ While macrophages can contribute to adaptive activation, the leukocyte originall
 Among the multiple dendritic cell subsets, two major populations will recur throughout this textbook:
 
 * **Conventional Dendritic Cells (cDCs, or simply DCs):** Specialized antigen-presenting cells that capture microbial antigens in peripheral tissues and migrate to secondary lymphoid organs to prime T-cell responses.
-* **Plasmacytoid Dendritic Cells (pDCs):** Express specialized intracellular nucleic-acid sensors that make them exceptionally adept at detecting **viruses**. Upon viral recognition, pDCs produce massive quantities of **type I interferons**, potent antiviral cytokines that induce an antiviral state in neighboring cells [@pmid24854591].
+* **Plasmacytoid Dendritic Cells (pDCs):** Express specialized intracellular nucleic-acid sensors that make them exceptionally adept at detecting **viruses**. Upon viral recognition, pDCs produce massive quantities of **type I interferons**, potent antiviral cytokines that induce an antiviral state in neighboring cells [@pdc].
 
 ### Innate Cells of the Lymphoid Lineage: NK Cells, LTi Cells, and ILCs
 
