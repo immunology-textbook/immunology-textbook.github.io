@@ -192,12 +192,12 @@
     
     <rect class="summary-card" x="818" y="140" width="198" height="198" rx="10" />
     <text class="label-bold" x="917" y="166" text-anchor="middle">Phagocytic Clearance</text>
-    <text class="label-sub" x="830" y="194" text-anchor="start">• C3b coats and tags</text>
-    <text class="label-sub" x="840" y="213" text-anchor="start">microorganism surfaces</text>
-    <text class="label-sub" x="830" y="242" text-anchor="start">• Immune cell CR1 &amp; CR3</text>
-    <text class="label-sub" x="840" y="261" text-anchor="start">bind C3b opsonins</text>
+    <text class="label-sub" x="830" y="194" text-anchor="start">• C3b binds to microbial</text>
+    <text class="label-sub" x="840" y="213" text-anchor="start">surface</text>
+    <text class="label-sub" x="830" y="242" text-anchor="start">• Immune cell receptors</text>
+    <text class="label-sub" x="840" y="261" text-anchor="start">CR1 &amp; CR3 bind C3b</text>
     <text class="label-sub" x="830" y="290" text-anchor="start">• Engagement drives</text>
-    <text class="label-sub" x="840" y="309" text-anchor="start">phagocytic killing</text>
+    <text class="label-sub" x="840" y="309" text-anchor="start">phagocytosis</text>
   </g>
 
   
@@ -269,8 +269,8 @@
     <rect class="summary-card" x="818" y="430" width="198" height="198" rx="10" />
     <text class="label-bold" x="917" y="456" text-anchor="middle">Leukocyte Recruitment</text>
     <text class="label-sub" x="830" y="484" text-anchor="start">• C3a &amp; C5a act as potent</text>
-    <text class="label-sub" x="840" y="503" text-anchor="start">anaphylatoxins</text>
-    <text class="label-sub" x="830" y="532" text-anchor="start">• Bind GPCRs on</text>
+    <text class="label-sub" x="840" y="503" text-anchor="start">chemoattractant</text>
+    <text class="label-sub" x="830" y="532" text-anchor="start">• Bind receptors on</text>
     <text class="label-sub" x="840" y="551" text-anchor="start">neutrophils &amp; monocytes</text>
     <text class="label-sub" x="830" y="580" text-anchor="start">• Chemotactic gradient</text>
     <text class="label-sub" x="840" y="599" text-anchor="start">guides cells to infection</text>
