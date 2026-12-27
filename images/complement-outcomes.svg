@@ -1,37 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 865" width="1280" height="865">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 960" width="1050" height="960">
   
   
   
   <style>
     .bg-canvas      { fill: #ffffff; }
     .banner-navy    { fill: #1e3a5f; }
-    .banner-text    { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #ffffff; letter-spacing: 0.5px; }
-    .hub-box        { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.75; }
-    .panel-card     { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.75; }
-    .summary-card   { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+    .banner-text    { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 26px; font-weight: 700; fill: #ffffff; letter-spacing: 0.5px; }
+    .hub-box        { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+    .panel-card     { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; }
+    .summary-card   { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.75; }
     .header-teal    { fill: #0f766e; }
     .header-navy    { fill: #1e3a5f; }
-    .col-title      { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #ffffff; }
-    .label-bold     { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
-    .label-sm-bold  { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
-    .label-sub      { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 500; fill: #334155; }
-    .label-teal     { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0f766e; }
-    .label-navy     { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1e3a5f; }
-    .label-amber    { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #b45309; }
-    .line-navy      { stroke: #1e3a5f; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-    .line-teal      { stroke: #0f766e; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-    .line-amber     { stroke: #d97706; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-    .line-thin      { stroke: #475569; stroke-width: 1.5; fill: none; stroke-linecap: round; }
-    .convertase-box { fill: #ffffff; stroke: #1e3a5f; stroke-width: 2; }
-    .prot-c3        { fill: #ccfbf1; stroke: #0f766e; stroke-width: 2.4; }
-    .prot-c3b       { fill: #5eead4; stroke: #0f766e; stroke-width: 2; }
-    .prot-c3a       { fill: #fde68a; stroke: #d97706; stroke-width: 2; }
-    .prot-c5        { fill: #dbeafe; stroke: #1e3a5f; stroke-width: 2.4; }
-    .prot-c5a       { fill: #93c5fd; stroke: #1e3a5f; stroke-width: 2; }
-    .prot-c5b       { fill: #60a5fa; stroke: #1e3a5f; stroke-width: 2; }
-    .mac-stalk      { fill: #fbbf24; stroke: #b45309; stroke-width: 1.8; }
-    .mac-c8         { fill: #60a5fa; stroke: #1e3a5f; stroke-width: 1.8; }
-    .mac-pore       { fill: #2dd4bf; stroke: #0f766e; stroke-width: 1.9; }
+    .col-title      { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #ffffff; }
+    .label-xl       { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+    .label-bold     { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+    .label-med      { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16.5px; font-weight: 700; fill: #0f172a; }
+    .label-sub      { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 500; fill: #334155; }
+    .label-teal     { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0f766e; }
+    .label-navy     { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #1e3a5f; }
+    .label-amber    { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #b45309; }
+    .line-navy      { stroke: #1e3a5f; stroke-width: 2.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-teal      { stroke: #0f766e; stroke-width: 2.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-amber     { stroke: #d97706; stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-thin      { stroke: #475569; stroke-width: 1.8; fill: none; stroke-linecap: round; }
+    .convertase-box { fill: #ffffff; stroke: #1e3a5f; stroke-width: 2.2; }
+    .prot-c3        { fill: #ccfbf1; stroke: #0f766e; stroke-width: 2.6; }
+    .prot-c3b       { fill: #5eead4; stroke: #0f766e; stroke-width: 2.2; }
+    .prot-c3a       { fill: #fde68a; stroke: #d97706; stroke-width: 2.2; }
+    .prot-c5        { fill: #dbeafe; stroke: #1e3a5f; stroke-width: 2.6; }
+    .prot-c5a       { fill: #93c5fd; stroke: #1e3a5f; stroke-width: 2.2; }
+    .prot-c5b       { fill: #60a5fa; stroke: #1e3a5f; stroke-width: 2.2; }
+    .mac-stalk      { fill: #fbbf24; stroke: #b45309; stroke-width: 2; }
+    .mac-c8         { fill: #60a5fa; stroke: #1e3a5f; stroke-width: 2; }
+    .mac-pore       { fill: #2dd4bf; stroke: #0f766e; stroke-width: 2.2; }
   </style>
 
   
@@ -50,68 +51,68 @@
   </defs>
 
   
-  <rect class="bg-canvas" x="0" y="0" width="1280" height="865" />
+  <rect class="bg-canvas" x="0" y="0" width="1050" height="960" />
 
   
-  <rect class="banner-navy" x="260" y="16" width="760" height="44" rx="8" />
-  <text class="banner-text" x="640" y="45" text-anchor="middle">COMPLEMENT SYSTEM EFFECTOR OUTCOMES</text>
+  <rect class="banner-navy" x="150" y="14" width="750" height="48" rx="8" />
+  <text class="banner-text" x="525" y="46" text-anchor="middle">COMPLEMENT EFFECTOR OUTCOMES</text>
 
   
   
   
   <g id="top-convertase-hub">
-    <rect class="hub-box" x="30" y="72" width="1220" height="142" rx="12" />
-    <text class="label-navy" x="48" y="94" text-anchor="start">Enzymatic Cascade Hub</text>
+    <rect class="hub-box" x="20" y="74" width="1010" height="166" rx="12" />
+    <text class="label-navy" x="38" y="98" text-anchor="start">Enzymatic Cascade Hub</text>
 
     
-    <rect class="convertase-box" x="68" y="106" width="174" height="48" rx="8" />
-    <text class="label-sm-bold" x="155" y="127" text-anchor="middle">C3 Convertase</text>
-    <text class="label-sub" x="155" y="145" text-anchor="middle">(C4b2a or C3bBb)</text>
+    <rect class="convertase-box" x="38" y="112" width="168" height="56" rx="8" />
+    <text class="label-med" x="122" y="136" text-anchor="middle">C3 Convertase</text>
+    <text class="label-sub" x="122" y="156" text-anchor="middle">C4b2a / C3bBb</text>
 
-    <line class="line-teal" x1="242" y1="130" x2="284" y2="130" marker-end="url(#arrow-teal)" />
-
-    
-    <rect class="prot-c3" x="288" y="108" width="76" height="44" rx="22" />
-    <text class="label-bold" x="326" y="136" text-anchor="middle" font-size="18">C3</text>
+    <line class="line-teal" x1="206" y1="140" x2="236" y2="140" marker-end="url(#arrow-teal)" />
 
     
-    <path class="line-amber" d="M 364 122 Q 386 102, 412 100" marker-end="url(#arrow-amber)" />
-    <path class="line-teal" d="M 364 138 Q 386 158, 412 160" marker-end="url(#arrow-teal)" />
+    <rect class="prot-c3" x="240" y="114" width="74" height="52" rx="26" />
+    <text class="label-xl" x="277" y="148" text-anchor="middle">C3</text>
 
     
-    <rect class="prot-c3a" x="416" y="84" width="78" height="32" rx="16" />
-    <text class="label-sm-bold" x="455" y="105" text-anchor="middle">C3a</text>
+    <path class="line-amber" d="M 314 130 Q 332 110, 350 109" marker-end="url(#arrow-amber)" />
+    <path class="line-teal" d="M 314 150 Q 332 174, 350 177" marker-end="url(#arrow-teal)" />
 
     
-    <rect class="prot-c3b" x="416" y="144" width="78" height="32" rx="16" />
-    <text class="label-sm-bold" x="455" y="165" text-anchor="middle">C3b</text>
+    <rect class="prot-c3a" x="354" y="90" width="82" height="38" rx="19" />
+    <text class="label-bold" x="395" y="115" text-anchor="middle">C3a</text>
 
     
-    <line class="line-teal" x1="494" y1="160" x2="626" y2="160" marker-end="url(#arrow-teal)" />
-    <text class="label-sub" x="560" y="150" text-anchor="middle">+ C3 Convertase</text>
+    <rect class="prot-c3b" x="354" y="158" width="82" height="38" rx="19" />
+    <text class="label-bold" x="395" y="183" text-anchor="middle">C3b</text>
 
     
-    <rect class="convertase-box" x="630" y="134" width="194" height="50" rx="8" />
-    <text class="label-sm-bold" x="727" y="156" text-anchor="middle">C5 Convertase</text>
-    <text class="label-sub" x="727" y="174" text-anchor="middle">(C4b2a3b or C3bBb3b)</text>
-
-    <line class="line-navy" x1="824" y1="159" x2="866" y2="159" marker-end="url(#arrow-navy)" />
+    <line class="line-teal" x1="436" y1="177" x2="536" y2="177" marker-end="url(#arrow-teal)" />
+    <text class="label-sub" x="486" y="165" text-anchor="middle">+ C3 Conv.</text>
 
     
-    <rect class="prot-c5" x="870" y="137" width="76" height="44" rx="22" />
-    <text class="label-bold" x="908" y="165" text-anchor="middle" font-size="18">C5</text>
+    <rect class="convertase-box" x="540" y="148" width="186" height="58" rx="8" />
+    <text class="label-med" x="633" y="172" text-anchor="middle">C5 Convertase</text>
+    <text class="label-sub" x="633" y="193" text-anchor="middle">C4b2a3b / C3bBb3b</text>
+
+    <line class="line-navy" x1="726" y1="177" x2="756" y2="177" marker-end="url(#arrow-navy)" />
 
     
-    <path class="line-navy" d="M 946 150 Q 970 112, 998 106" marker-end="url(#arrow-navy)" />
-    <path class="line-navy" d="M 946 168 Q 970 176, 998 176" marker-end="url(#arrow-navy)" />
+    <rect class="prot-c5" x="760" y="151" width="74" height="52" rx="26" />
+    <text class="label-xl" x="797" y="185" text-anchor="middle">C5</text>
 
     
-    <rect class="prot-c5a" x="1002" y="88" width="80" height="32" rx="16" />
-    <text class="label-sm-bold" x="1042" y="109" text-anchor="middle">C5a</text>
+    <path class="line-navy" d="M 834 166 Q 854 122, 872 115" marker-end="url(#arrow-navy)" />
+    <path class="line-navy" d="M 834 186 Q 854 189, 872 189" marker-end="url(#arrow-navy)" />
 
     
-    <rect class="prot-c5b" x="1002" y="160" width="80" height="32" rx="16" />
-    <text class="label-sm-bold" x="1042" y="181" text-anchor="middle">C5b</text>
+    <rect class="prot-c5a" x="876" y="96" width="84" height="38" rx="19" />
+    <text class="label-bold" x="918" y="121" text-anchor="middle">C5a</text>
+
+    
+    <rect class="prot-c5b" x="876" y="170" width="84" height="38" rx="19" />
+    <text class="label-bold" x="918" y="195" text-anchor="middle">C5b</text>
   </g>
 
   
@@ -119,271 +120,252 @@
   
   <g id="hub-routing-arrows">
     
-    <path class="line-amber" d="M 416 100 L 382 100 L 382 224 L 185 224 L 185 256" marker-end="url(#arrow-amber)" />
+    <path class="line-amber" d="M 354 109 L 330 109 L 330 254 L 145 254 L 145 286" marker-end="url(#arrow-amber)" />
 
     
-    <path class="line-navy" d="M 1082 104 L 1124 104 L 1124 234 L 258 234 L 258 256" marker-end="url(#arrow-navy)" />
+    <path class="line-navy" d="M 960 115 L 994 115 L 994 266 L 220 266 L 220 286" marker-end="url(#arrow-navy)" />
 
     
-    <path class="line-teal" d="M 522 160 L 522 224 L 640 224 L 640 256" marker-end="url(#arrow-teal)" />
+    <path class="line-teal" d="M 468 177 L 468 254 L 525 254 L 525 286" marker-end="url(#arrow-teal)" />
 
     
-    <path class="line-navy" d="M 1042 192 L 1042 224 L 1057.5 224 L 1057.5 256" marker-end="url(#arrow-navy)" />
+    <path class="line-navy" d="M 918 208 L 918 254 L 867 254 L 867 286" marker-end="url(#arrow-navy)" />
   </g>
 
   
   
   
   <g id="col-1-inflammation">
-    <rect class="panel-card" x="30" y="262" width="385" height="585" rx="12" />
-    <rect class="header-teal" x="62.5" y="276" width="320" height="36" rx="8" />
-    <text class="col-title" x="222.5" y="300" text-anchor="middle">1. Inflammation &amp; Recruitment</text>
+    <rect class="panel-card" x="20" y="292" width="326" height="653" rx="12" />
+    <rect class="header-teal" x="36" y="306" width="294" height="42" rx="8" />
+    <text class="col-title" x="183" y="334" text-anchor="middle">1. Inflammation</text>
 
     
-    <text class="label-amber" x="118" y="338" text-anchor="middle">C3a</text>
-    <polygon class="prot-c3a" points="98,348 106,353 106,362 98,367 90,362 90,353" />
-    <polygon class="prot-c3a" points="122,354 130,359 130,368 122,373 114,368 114,359" />
-    <circle class="prot-c3a" cx="106" cy="386" r="6" />
-    <circle class="prot-c3a" cx="128" cy="404" r="5" />
-    <circle class="prot-c3a" cx="112" cy="426" r="4.5" />
+    <text class="label-amber" x="82" y="372" text-anchor="middle">C3a</text>
+    <polygon class="prot-c3a" points="65,382 73,387 73,396 65,401 57,396 57,387" />
+    <polygon class="prot-c3a" points="92,388 100,393 100,402 92,407 84,402 84,393" />
+    <circle class="prot-c3a" cx="76" cy="422" r="6.5" />
+    <circle class="prot-c3a" cx="98" cy="442" r="5.5" />
+    <circle class="prot-c3a" cx="82" cy="466" r="5" />
 
-    <text class="label-navy" x="202" y="338" text-anchor="middle">C5a (Potent)</text>
-    <polygon class="prot-c5a" points="184,348 192,353 192,362 184,367 176,362 176,353" />
-    <polygon class="prot-c5a" points="210,352 218,357 218,366 210,371 202,366 202,357" />
-    <polygon class="prot-c5a" points="196,374 204,379 204,388 196,393 188,388 188,379" />
-    <circle class="prot-c5a" cx="182" cy="408" r="5.5" />
-    <circle class="prot-c5a" cx="206" cy="422" r="5" />
-    <circle class="prot-c5a" cx="188" cy="442" r="4.5" />
-
-    
-    <line class="line-amber" x1="224" y1="364" x2="274" y2="378" marker-end="url(#arrow-amber)" />
-    <circle cx="332" cy="386" r="38" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" />
-    <circle cx="332" cy="386" r="12" fill="#1e3a5f" />
-    
-    <circle cx="314" cy="372" r="3.5" fill="#d97706" />
-    <circle cx="348" cy="370" r="3.5" fill="#d97706" />
-    <circle cx="312" cy="400" r="3.5" fill="#d97706" />
-    <circle cx="352" cy="402" r="3.5" fill="#d97706" />
-    
-    <circle cx="294" cy="422" r="3.5" fill="#d97706" />
-    <circle cx="314" cy="434" r="3.5" fill="#d97706" />
-    <circle cx="346" cy="434" r="3.5" fill="#d97706" />
-    <text class="label-sm-bold" x="332" y="338" text-anchor="middle">Mast Cell</text>
-    <text class="label-amber" x="332" y="452" text-anchor="middle">Histamine &amp; TNF-α</text>
-    <text class="label-sub" x="332" y="468" text-anchor="middle">↑ Vascular Permeability</text>
+    <text class="label-navy" x="166" y="372" text-anchor="middle">C5a</text>
+    <polygon class="prot-c5a" points="148,382 156,387 156,396 148,401 140,396 140,387" />
+    <polygon class="prot-c5a" points="176,386 184,391 184,400 176,405 168,400 168,391" />
+    <polygon class="prot-c5a" points="162,410 170,415 170,424 162,429 154,424 154,415" />
+    <circle class="prot-c5a" cx="148" cy="446" r="6" />
+    <circle class="prot-c5a" cx="172" cy="464" r="5.5" />
+    <circle class="prot-c5a" cx="156" cy="486" r="5" />
 
     
-    <path class="line-navy" d="M 162 498 Q 168 466, 182 452" marker-end="url(#arrow-navy)" />
-    <path class="line-navy" d="M 276 508 Q 258 474, 224 446" marker-end="url(#arrow-navy)" />
-    <text class="label-navy" x="218" y="486" text-anchor="middle">Chemotaxis</text>
+    <line class="line-amber" x1="190" y1="398" x2="226" y2="410" marker-end="url(#arrow-amber)" />
+    <circle cx="278" cy="420" r="38" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.4" />
+    <circle cx="278" cy="420" r="12" fill="#1e3a5f" />
+    <circle cx="260" cy="406" r="3.5" fill="#d97706" />
+    <circle cx="294" cy="404" r="3.5" fill="#d97706" />
+    <circle cx="258" cy="434" r="3.5" fill="#d97706" />
+    <circle cx="298" cy="436" r="3.5" fill="#d97706" />
+    <circle cx="242" cy="456" r="3.5" fill="#d97706" />
+    <circle cx="262" cy="468" r="3.5" fill="#d97706" />
+    <circle cx="294" cy="468" r="3.5" fill="#d97706" />
+    <text class="label-med" x="278" y="372" text-anchor="middle">Mast Cell</text>
+    <text class="label-amber" x="278" y="492" text-anchor="middle">Histamine</text>
+    <text class="label-sub" x="278" y="510" text-anchor="middle">↑ Permeability</text>
 
     
-    <g id="recruited-neutrophil">
-      <circle cx="122" cy="574" r="46" fill="#e0e7ff" stroke="#1e3a5f" stroke-width="2.2" />
-      
-      <path d="M 104 558 C 98 548, 114 540, 122 550 C 130 558, 120 568, 114 574 C 122 578, 136 572, 142 582 C 148 592, 132 604, 122 594 C 114 586, 108 596, 98 590 C 90 584, 96 568, 104 558 Z" fill="#93c5fd" stroke="#1e3a5f" stroke-width="1.6" />
-      
-      <path d="M 134 528 L 138 518 L 143 526 L 148 516 L 152 526" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-      <text class="label-teal" x="158" y="514" text-anchor="start">C5aR / C3aR</text>
-      <text class="label-bold" x="122" y="644" text-anchor="middle">Neutrophil</text>
-    </g>
+    <path class="line-navy" d="M 134 544 Q 142 512, 152 496" marker-end="url(#arrow-navy)" />
+    <path class="line-navy" d="M 234 552 Q 214 518, 184 492" marker-end="url(#arrow-navy)" />
+    <text class="label-navy" x="183" y="534" text-anchor="middle">Chemotaxis</text>
 
     
-    <g id="recruited-monocyte">
-      <circle cx="304" cy="586" r="44" fill="#f1f5f9" stroke="#1e3a5f" stroke-width="2.2" />
-      
-      <path d="M 294 560 C 316 556, 332 570, 330 588 C 328 606, 310 616, 292 610 C 282 606, 286 594, 296 592 C 304 590, 304 578, 294 574 C 284 570, 284 562, 294 560 Z" fill="#94a3b8" stroke="#1e3a5f" stroke-width="1.6" />
-      
-      <path d="M 278 548 L 273 538 L 281 536 L 276 527 L 285 526" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-      <text class="label-bold" x="304" y="652" text-anchor="middle">Monocyte</text>
-    </g>
+    <circle cx="104" cy="610" r="44" fill="#e0e7ff" stroke="#1e3a5f" stroke-width="2.4" />
+    <path d="M 86 594 C 80 584, 96 576, 104 586 C 112 594, 102 604, 96 610 C 104 614, 118 608, 124 618 C 130 628, 114 640, 104 630 C 96 622, 90 632, 80 626 C 72 620, 78 604, 86 594 Z" fill="#93c5fd" stroke="#1e3a5f" stroke-width="1.8" />
+    <path d="M 116 566 L 120 556 L 125 564 L 130 554 L 134 564" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    <text class="label-teal" x="140" y="556" text-anchor="start">C5aR / C3aR</text>
+    <text class="label-bold" x="104" y="678" text-anchor="middle">Neutrophil</text>
 
     
-    <rect class="summary-card" x="46" y="676" width="353" height="154" rx="10" />
-    <text class="label-sm-bold" x="222.5" y="700" text-anchor="middle">Inflammatory Amplification</text>
-    <text class="label-sub" x="60" y="724" text-anchor="start">• C5a &amp; C3a bind GPCRs (C5aR, C3aR) on</text>
-    <text class="label-sub" x="69" y="742" text-anchor="start">mast cells, endothelium &amp; phagocytes</text>
-    <text class="label-sub" x="60" y="766" text-anchor="start">• Histamine release widens endothelial</text>
-    <text class="label-sub" x="69" y="784" text-anchor="start">gaps, increasing fluid &amp; antibody influx</text>
-    <text class="label-sub" x="60" y="808" text-anchor="start">• C5a gradient guides leukocyte extravasation</text>
+    <circle cx="264" cy="620" r="42" fill="#f1f5f9" stroke="#1e3a5f" stroke-width="2.4" />
+    <path d="M 254 594 C 276 590, 292 604, 290 622 C 288 640, 270 650, 252 644 C 242 640, 246 628, 256 626 C 264 624, 264 612, 254 608 C 244 604, 244 596, 254 594 Z" fill="#94a3b8" stroke="#1e3a5f" stroke-width="1.8" />
+    <path d="M 238 584 L 233 574 L 241 572 L 236 563 L 245 562" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    <text class="label-bold" x="264" y="684" text-anchor="middle">Monocyte</text>
+
+    
+    <rect class="summary-card" x="34" y="706" width="298" height="224" rx="10" />
+    <text class="label-bold" x="183" y="734" text-anchor="middle">Inflammatory Response</text>
+    <text class="label-sub" x="48" y="764" text-anchor="start">• C3a &amp; C5a bind GPCRs</text>
+    <text class="label-sub" x="60" y="786" text-anchor="start">(C3aR, C5aR) on leukocytes</text>
+    <text class="label-sub" x="48" y="818" text-anchor="start">• Mast cell histamine widens</text>
+    <text class="label-sub" x="60" y="840" text-anchor="start">vascular endothelial gaps</text>
+    <text class="label-sub" x="48" y="872" text-anchor="start">• C5a gradient guides</text>
+    <text class="label-sub" x="60" y="894" text-anchor="start">leukocyte chemotaxis</text>
   </g>
 
   
   
   
   <g id="col-2-opsonization">
-    <rect class="panel-card" x="447.5" y="262" width="385" height="585" rx="12" />
-    <rect class="header-navy" x="480" y="276" width="320" height="36" rx="8" />
-    <text class="col-title" x="640" y="300" text-anchor="middle">2. Opsonization &amp; Phagocytosis</text>
+    <rect class="panel-card" x="362" y="292" width="326" height="653" rx="12" />
+    <rect class="header-navy" x="378" y="306" width="294" height="42" rx="8" />
+    <text class="col-title" x="525" y="334" text-anchor="middle">2. Opsonization</text>
 
     
-    <g transform="translate(632, 378) rotate(-20)">
-      
-      <rect x="-58" y="-22" width="116" height="44" rx="22" fill="#fee2e2" stroke="#b91c1c" stroke-width="2" />
-      <path d="M -32 0 Q -16 -9, 0 0 T 32 0" fill="none" stroke="#991b1b" stroke-width="1.8" />
-      
-      <rect class="prot-c3b" x="-38" y="-39" width="18" height="17" rx="4" />
-      <circle cx="-29" cy="-22" r="3" fill="#d97706" />
+    <g transform="translate(518, 412) rotate(-18)">
+      <rect x="-56" y="-22" width="112" height="44" rx="22" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.2" />
+      <path d="M -30 0 Q -15 -9, 0 0 T 30 0" fill="none" stroke="#991b1b" stroke-width="2" />
+      <rect class="prot-c3b" x="-36" y="-39" width="18" height="17" rx="4" />
+      <circle cx="-27" cy="-22" r="3.5" fill="#d97706" />
 
       <rect class="prot-c3b" x="14" y="-39" width="18" height="17" rx="4" />
-      <circle cx="23" cy="-22" r="3" fill="#d97706" />
+      <circle cx="23" cy="-22" r="3.5" fill="#d97706" />
 
-      <rect class="prot-c3b" x="-38" y="22" width="18" height="17" rx="4" />
-      <circle cx="-29" cy="22" r="3" fill="#d97706" />
+      <rect class="prot-c3b" x="-36" y="22" width="18" height="17" rx="4" />
+      <circle cx="-27" cy="22" r="3.5" fill="#d97706" />
 
       <rect class="prot-c3b" x="14" y="22" width="18" height="17" rx="4" />
-      <circle cx="23" cy="22" r="3" fill="#d97706" />
+      <circle cx="23" cy="22" r="3.5" fill="#d97706" />
     </g>
 
     
-    <text class="label-teal" x="546" y="336" text-anchor="end">Covalent C3b</text>
-    <text class="label-sub" x="546" y="352" text-anchor="end">(Thioester Bond)</text>
-    <line class="line-thin" x1="552" y1="342" x2="582" y2="346" />
+    <text class="label-teal" x="456" y="370" text-anchor="end">Covalent C3b</text>
+    <text class="label-sub" x="456" y="388" text-anchor="end">(Thioester)</text>
+    <line class="line-thin" x1="462" y1="376" x2="480" y2="380" />
 
-    <text class="label-sm-bold" x="724" y="336" text-anchor="start">Microbial</text>
-    <text class="label-sm-bold" x="724" y="352" text-anchor="start">Surface</text>
-    <line class="line-thin" x1="718" y1="344" x2="688" y2="356" />
-
-    
-    <path class="line-navy" d="M 692 418 Q 726 446, 732 484" marker-end="url(#arrow-navy)" />
+    <text class="label-med" x="606" y="374" text-anchor="start">Microbe</text>
+    <line class="line-thin" x1="600" y1="372" x2="574" y2="388" />
 
     
-    <path d="M 449 514 C 504 508, 574 510, 626 520 C 664 528, 668 584, 718 592 C 768 600, 786 558, 760 528 C 746 512, 792 508, 831 522 L 831 654 C 831 660, 825 664, 818 664 L 462 664 C 454 664, 449 660, 449 654 Z" fill="#f1f5f9" stroke="#1e3a5f" stroke-width="2.2" />
+    <path class="line-navy" d="M 572 452 Q 602 478, 608 514" marker-end="url(#arrow-navy)" />
 
     
-    <ellipse cx="516" cy="616" rx="34" ry="20" fill="#cbd5e1" stroke="#475569" stroke-width="1.6" />
-    <text class="label-bold" x="516" y="652" text-anchor="middle">Phagocyte</text>
+    <path d="M 364 542 C 412 536, 472 538, 516 548 C 548 556, 552 612, 594 620 C 636 628, 652 586, 630 556 C 618 540, 656 536, 686 550 L 686 680 C 686 686, 680 690, 674 690 L 376 690 C 369 690, 364 686, 364 680 Z" fill="#f1f5f9" stroke="#1e3a5f" stroke-width="2.4" />
 
     
-    <g transform="translate(534, 510)">
-      <line x1="0" y1="0" x2="0" y2="-22" stroke="#0f766e" stroke-width="3.5" />
-      <path d="M -10 -34 C -10 -20, 10 -20, 10 -34" fill="none" stroke="#0f766e" stroke-width="3.5" stroke-linecap="round" />
+    <ellipse cx="424" cy="642" rx="34" ry="20" fill="#cbd5e1" stroke="#475569" stroke-width="1.8" />
+    <text class="label-bold" x="424" y="680" text-anchor="middle">Phagocyte</text>
+
+    
+    <g transform="translate(436, 538)">
+      <line x1="0" y1="0" x2="0" y2="-22" stroke="#0f766e" stroke-width="3.6" />
+      <path d="M -10 -34 C -10 -20, 10 -20, 10 -34" fill="none" stroke="#0f766e" stroke-width="3.6" stroke-linecap="round" />
     </g>
-    <g transform="translate(588, 514)">
-      <line x1="0" y1="0" x2="0" y2="-22" stroke="#1e3a5f" stroke-width="3.5" />
-      <path d="M -10 -34 C -10 -20, 10 -20, 10 -34" fill="none" stroke="#1e3a5f" stroke-width="3.5" stroke-linecap="round" />
+    <g transform="translate(486, 542)">
+      <line x1="0" y1="0" x2="0" y2="-22" stroke="#1e3a5f" stroke-width="3.6" />
+      <path d="M -10 -34 C -10 -20, 10 -20, 10 -34" fill="none" stroke="#1e3a5f" stroke-width="3.6" stroke-linecap="round" />
     </g>
-    <text class="label-sm-bold" x="560" y="546" text-anchor="middle">CR1 &amp; CR3/CR4</text>
-    <text class="label-sub" x="560" y="562" text-anchor="middle">(Bind C3b / iC3b)</text>
+    <text class="label-med" x="462" y="578" text-anchor="middle">CR1 &amp; CR3</text>
+    <text class="label-sub" x="462" y="597" text-anchor="middle">(Bind C3b)</text>
 
     
-    <g transform="translate(718, 548) rotate(18)">
-      <rect x="-38" y="-15" width="76" height="30" rx="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8" />
-      <rect class="prot-c3b" x="-20" y="14" width="13" height="12" rx="3" />
-      <rect class="prot-c3b" x="10" y="14" width="13" height="12" rx="3" />
+    <g transform="translate(596, 576) rotate(16)">
+      <rect x="-36" y="-14" width="72" height="28" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="2" />
+      <rect class="prot-c3b" x="-18" y="13" width="13" height="12" rx="3" />
+      <rect class="prot-c3b" x="8" y="13" width="13" height="12" rx="3" />
     </g>
-    <text class="label-bold" x="734" y="638" text-anchor="middle">Phagocytosis &amp;</text>
-    <text class="label-sub" x="734" y="654" text-anchor="middle">Phagolysosomal Killing</text>
+    <text class="label-bold" x="604" y="680" text-anchor="middle">Phagocytosis</text>
 
     
-    <rect class="summary-card" x="463.5" y="676" width="353" height="154" rx="10" />
-    <text class="label-sm-bold" x="640" y="700" text-anchor="middle">Enhanced Phagocytic Clearance</text>
-    <text class="label-sub" x="477.5" y="724" text-anchor="start">• Exposed C3b thioester bond covalently</text>
-    <text class="label-sub" x="486.5" y="742" text-anchor="start">tags bacterial &amp; fungal surfaces</text>
-    <text class="label-sub" x="477.5" y="766" text-anchor="start">• Macrophage/neutrophil CR1 binds C3b;</text>
-    <text class="label-sub" x="486.5" y="784" text-anchor="start">CR3 &amp; CR4 bind cleaved iC3b fragments</text>
-    <text class="label-sub" x="477.5" y="808" text-anchor="start">• Receptor clustering drives actin engulfment</text>
+    <rect class="summary-card" x="376" y="706" width="298" height="224" rx="10" />
+    <text class="label-bold" x="525" y="734" text-anchor="middle">Phagocytic Clearance</text>
+    <text class="label-sub" x="390" y="764" text-anchor="start">• C3b thioester bond tags</text>
+    <text class="label-sub" x="402" y="786" text-anchor="start">microbial cell surfaces</text>
+    <text class="label-sub" x="390" y="818" text-anchor="start">• Phagocyte CR1 &amp; CR3/CR4</text>
+    <text class="label-sub" x="402" y="840" text-anchor="start">bind C3b &amp; iC3b opsonins</text>
+    <text class="label-sub" x="390" y="872" text-anchor="start">• Receptor clustering drives</text>
+    <text class="label-sub" x="402" y="894" text-anchor="start">engulfment &amp; killing</text>
   </g>
 
   
   
   
   <g id="col-3-lysis">
-    <rect class="panel-card" x="865" y="262" width="385" height="585" rx="12" />
-    <rect class="header-teal" x="897.5" y="276" width="320" height="36" rx="8" />
-    <text class="col-title" x="1057.5" y="300" text-anchor="middle">3. Target Cell Lysis (MAC)</text>
+    <rect class="panel-card" x="704" y="292" width="326" height="653" rx="12" />
+    <rect class="header-teal" x="720" y="306" width="294" height="42" rx="8" />
+    <text class="col-title" x="867" y="334" text-anchor="middle">3. Target Cell Lysis</text>
 
     
-    <rect class="prot-c5b" x="920" y="328" width="68" height="28" rx="14" />
-    <text class="label-sm-bold" x="954" y="347" text-anchor="middle">C5b</text>
+    <rect class="prot-c5b" x="722" y="362" width="66" height="30" rx="15" />
+    <text class="label-med" x="755" y="383" text-anchor="middle">C5b</text>
 
-    <line class="line-navy" x1="992" y1="342" x2="1032" y2="342" marker-end="url(#arrow-navy)" />
-    <text class="label-sub" x="1012" y="334" text-anchor="middle">+ C6, C7</text>
+    <line class="line-navy" x1="792" y1="377" x2="858" y2="377" marker-end="url(#arrow-navy)" />
+    <text class="label-sub" x="824" y="367" text-anchor="middle">+ C6, C7</text>
 
-    <rect x="1038" y="328" width="164" height="28" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.8" />
-    <text class="label-sm-bold" x="1120" y="347" text-anchor="middle">C5b67 (Inserts Membrane)</text>
+    <rect x="862" y="362" width="150" height="30" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+    <text class="label-med" x="937" y="383" text-anchor="middle">C5b67 (Inserts)</text>
 
-    <line class="line-navy" x1="1120" y1="358" x2="1120" y2="384" marker-end="url(#arrow-navy)" />
-    <text class="label-sub" x="1110" y="376" text-anchor="end">+ C8 (Transmembrane)</text>
+    <line class="line-navy" x1="937" y1="394" x2="937" y2="418" marker-end="url(#arrow-navy)" />
+    <text class="label-sub" x="926" y="411" text-anchor="end">+ C8</text>
 
-    <rect x="920" y="388" width="128" height="28" rx="8" fill="#dbeafe" stroke="#1e3a5f" stroke-width="1.8" />
-    <text class="label-sm-bold" x="984" y="407" text-anchor="middle">C5b678 Complex</text>
+    <rect x="722" y="422" width="118" height="32" rx="8" fill="#dbeafe" stroke="#1e3a5f" stroke-width="2" />
+    <text class="label-med" x="781" y="444" text-anchor="middle">C5b678</text>
 
-    <line class="line-teal" x1="1052" y1="402" x2="1094" y2="402" marker-end="url(#arrow-teal)" />
-    <text class="label-teal" x="1164" y="398" text-anchor="middle">+ 10–18 C9</text>
-    <text class="label-sub" x="1164" y="413" text-anchor="middle">(Polymerization)</text>
-
-    
-    <line class="line-navy" x1="1057.5" y1="420" x2="1057.5" y2="452" marker-end="url(#arrow-navy)" />
+    <line class="line-teal" x1="844" y1="438" x2="880" y2="438" marker-end="url(#arrow-teal)" />
+    <text class="label-teal" x="948" y="434" text-anchor="middle">+ 10–18 C9</text>
+    <text class="label-sub" x="948" y="452" text-anchor="middle">(Poly-C9)</text>
 
     
-    <rect x="867" y="546" width="381" height="118" rx="8" fill="#f1f5f9" />
+    <line class="line-navy" x1="867" y1="458" x2="867" y2="486" marker-end="url(#arrow-navy)" />
 
     
-    <g id="mac-lipid-bilayer" stroke="#475569" stroke-width="1.3">
+    <rect x="706" y="574" width="322" height="116" rx="8" fill="#f1f5f9" />
+
+    
+    <g id="mac-lipid-bilayer" stroke="#475569" stroke-width="1.4">
       
-      <line x1="882" y1="504" x2="882" y2="540" /><circle cx="882" cy="499" r="5" fill="#cbd5e1" /><circle cx="882" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="896" y1="504" x2="896" y2="540" /><circle cx="896" cy="499" r="5" fill="#cbd5e1" /><circle cx="896" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="910" y1="504" x2="910" y2="540" /><circle cx="910" cy="499" r="5" fill="#cbd5e1" /><circle cx="910" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="924" y1="504" x2="924" y2="540" /><circle cx="924" cy="499" r="5" fill="#cbd5e1" /><circle cx="924" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="938" y1="504" x2="938" y2="540" /><circle cx="938" cy="499" r="5" fill="#cbd5e1" /><circle cx="938" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="952" y1="504" x2="952" y2="540" /><circle cx="952" cy="499" r="5" fill="#cbd5e1" /><circle cx="952" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="966" y1="504" x2="966" y2="540" /><circle cx="966" cy="499" r="5" fill="#cbd5e1" /><circle cx="966" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="980" y1="504" x2="980" y2="540" /><circle cx="980" cy="499" r="5" fill="#cbd5e1" /><circle cx="980" cy="545" r="5" fill="#cbd5e1" />
+      <line x1="720" y1="534" x2="720" y2="570" /><circle cx="720" cy="529" r="5" fill="#cbd5e1" /><circle cx="720" cy="575" r="5" fill="#cbd5e1" />
+      <line x1="734" y1="534" x2="734" y2="570" /><circle cx="734" cy="529" r="5" fill="#cbd5e1" /><circle cx="734" cy="575" r="5" fill="#cbd5e1" />
+      <line x1="748" y1="534" x2="748" y2="570" /><circle cx="748" cy="529" r="5" fill="#cbd5e1" /><circle cx="748" cy="575" r="5" fill="#cbd5e1" />
+      <line x1="762" y1="534" x2="762" y2="570" /><circle cx="762" cy="529" r="5" fill="#cbd5e1" /><circle cx="762" cy="575" r="5" fill="#cbd5e1" />
+      <line x1="776" y1="534" x2="776" y2="570" /><circle cx="776" cy="529" r="5" fill="#cbd5e1" /><circle cx="776" cy="575" r="5" fill="#cbd5e1" />
+      <line x1="790" y1="534" x2="790" y2="570" /><circle cx="790" cy="529" r="5" fill="#cbd5e1" /><circle cx="790" cy="575" r="5" fill="#cbd5e1" />
 
       
-      <line x1="1134" y1="504" x2="1134" y2="540" /><circle cx="1134" cy="499" r="5" fill="#cbd5e1" /><circle cx="1134" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="1148" y1="504" x2="1148" y2="540" /><circle cx="1148" cy="499" r="5" fill="#cbd5e1" /><circle cx="1148" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="1162" y1="504" x2="1162" y2="540" /><circle cx="1162" cy="499" r="5" fill="#cbd5e1" /><circle cx="1162" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="1176" y1="504" x2="1176" y2="540" /><circle cx="1176" cy="499" r="5" fill="#cbd5e1" /><circle cx="1176" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="1190" y1="504" x2="1190" y2="540" /><circle cx="1190" cy="499" r="5" fill="#cbd5e1" /><circle cx="1190" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="1204" y1="504" x2="1204" y2="540" /><circle cx="1204" cy="499" r="5" fill="#cbd5e1" /><circle cx="1204" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="1218" y1="504" x2="1218" y2="540" /><circle cx="1218" cy="499" r="5" fill="#cbd5e1" /><circle cx="1218" cy="545" r="5" fill="#cbd5e1" />
-      <line x1="1232" y1="504" x2="1232" y2="540" /><circle cx="1232" cy="499" r="5" fill="#cbd5e1" /><circle cx="1232" cy="545" r="5" fill="#cbd5e1" />
+      <line x1="944" y1="534" x2="944" y2="570" /><circle cx="944" cy="529" r="5" fill="#cbd5e1" /><circle cx="944" cy="575" r="5" fill="#cbd5e1" />
+      <line x1="958" y1="534" x2="958" y2="570" /><circle cx="958" cy="529" r="5" fill="#cbd5e1" /><circle cx="958" cy="575" r="5" fill="#cbd5e1" />
+      <line x1="972" y1="534" x2="972" y2="570" /><circle cx="972" cy="529" r="5" fill="#cbd5e1" /><circle cx="972" cy="575" r="5" fill="#cbd5e1" />
+      <line x1="986" y1="534" x2="986" y2="570" /><circle cx="986" cy="529" r="5" fill="#cbd5e1" /><circle cx="986" cy="575" r="5" fill="#cbd5e1" />
+      <line x1="1000" y1="534" x2="1000" y2="570" /><circle cx="1000" cy="529" r="5" fill="#cbd5e1" /><circle cx="1000" cy="575" r="5" fill="#cbd5e1" />
+      <line x1="1014" y1="534" x2="1014" y2="570" /><circle cx="1014" cy="529" r="5" fill="#cbd5e1" /><circle cx="1014" cy="575" r="5" fill="#cbd5e1" />
     </g>
 
     
     <g id="mac-pore-assembly">
-      
-      <rect class="mac-stalk" x="992" y="450" width="12" height="96" rx="6" />
-      <rect class="mac-stalk" x="1004" y="458" width="12" height="94" rx="6" />
-      
-      <rect class="mac-c8" x="1016" y="464" width="13" height="94" rx="6.5" />
-      
-      <rect class="mac-pore" x="1029" y="470" width="14" height="92" rx="7" />
-      <rect x="1043" y="476" width="50" height="80" fill="#0f172a" opacity="0.14" />
-      <rect class="mac-pore" x="1093" y="470" width="14" height="92" rx="7" />
-      <rect class="mac-pore" x="1107" y="474" width="13" height="86" rx="6.5" />
+      <rect class="mac-stalk" x="802" y="482" width="12" height="96" rx="6" />
+      <rect class="mac-stalk" x="814" y="490" width="12" height="94" rx="6" />
+      <rect class="mac-c8" x="826" y="496" width="13" height="94" rx="6.5" />
+      <rect class="mac-pore" x="839" y="502" width="14" height="92" rx="7" />
+      <rect x="853" y="508" width="48" height="80" fill="#0f172a" opacity="0.14" />
+      <rect class="mac-pore" x="901" y="502" width="14" height="92" rx="7" />
+      <rect class="mac-pore" x="915" y="506" width="13" height="86" rx="6.5" />
     </g>
 
     
-    <text class="label-amber" x="984" y="466" text-anchor="end">C5b678</text>
-    <text class="label-teal" x="1128" y="466" text-anchor="start">Poly-C9 Pore</text>
-    <text class="label-sub" x="1128" y="481" text-anchor="start">(~10 nm channel)</text>
+    <text class="label-amber" x="794" y="504" text-anchor="end">C5b678</text>
+    <text class="label-teal" x="934" y="504" text-anchor="start">Poly-C9</text>
 
     
-    <line class="line-navy" x1="1068" y1="484" x2="1068" y2="612" marker-end="url(#arrow-navy)" />
-    <path class="line-navy" d="M 1058 558 Q 1044 584, 1032 608" marker-end="url(#arrow-navy)" />
-    <path class="line-navy" d="M 1078 558 Q 1092 584, 1104 608" marker-end="url(#arrow-navy)" />
+    <line class="line-navy" x1="877" y1="516" x2="877" y2="640" marker-end="url(#arrow-navy)" />
+    <path class="line-navy" d="M 867 588 Q 854 614, 842 636" marker-end="url(#arrow-navy)" />
+    <path class="line-navy" d="M 887 588 Q 900 614, 912 636" marker-end="url(#arrow-navy)" />
 
-    <text class="label-sm-bold" x="942" y="588" text-anchor="middle">H<tspan dy="2" font-size="10">2</tspan><tspan dy="-2">O &amp; Ion</tspan></text>
-    <text class="label-sm-bold" x="942" y="604" text-anchor="middle">Influx</text>
+    <text class="label-med" x="760" y="618" text-anchor="middle">H<tspan dy="3" font-size="12">2</tspan><tspan dy="-3">O &amp; Ion</tspan></text>
+    <text class="label-med" x="760" y="638" text-anchor="middle">Influx</text>
 
-    <circle cx="1024" cy="624" r="3.5" fill="#0f766e" />
-    <circle cx="1052" cy="634" r="4" fill="#1e3a5f" />
-    <circle cx="1084" cy="632" r="3.5" fill="#0f766e" />
-    <circle cx="1112" cy="622" r="4" fill="#1e3a5f" />
+    <circle cx="834" cy="654" r="4" fill="#0f766e" />
+    <circle cx="862" cy="664" r="4.5" fill="#1e3a5f" />
+    <circle cx="892" cy="662" r="4" fill="#0f766e" />
+    <circle cx="920" cy="652" r="4.5" fill="#1e3a5f" />
 
-    <text class="label-bold" x="1182" y="594" text-anchor="middle">Osmotic</text>
-    <text class="label-bold" x="1182" y="612" text-anchor="middle">Lysis</text>
+    <text class="label-bold" x="978" y="620" text-anchor="middle">Osmotic</text>
+    <text class="label-bold" x="978" y="640" text-anchor="middle">Lysis</text>
 
     
-    <rect class="summary-card" x="881" y="676" width="353" height="154" rx="10" />
-    <text class="label-sm-bold" x="1057.5" y="700" text-anchor="middle">Membrane Attack Complex (MAC)</text>
-    <text class="label-sub" x="895" y="724" text-anchor="start">• C5b recruits C6, C7 &amp; C8 to insert into</text>
-    <text class="label-sub" x="904" y="742" text-anchor="start">target phospholipid bilayers</text>
-    <text class="label-sub" x="895" y="766" text-anchor="start">• Polymerized C9 (poly-C9) forms a stable</text>
-    <text class="label-sub" x="904" y="784" text-anchor="start">~10 nm hydrophilic transmembrane pore</text>
-    <text class="label-sub" x="895" y="808" text-anchor="start">• Loss of osmotic balance lyses target cells</text>
+    <rect class="summary-card" x="718" y="706" width="298" height="224" rx="10" />
+    <text class="label-bold" x="867" y="734" text-anchor="middle">Membrane Attack (MAC)</text>
+    <text class="label-sub" x="732" y="764" text-anchor="start">• C5b recruits C6, C7 &amp; C8</text>
+    <text class="label-sub" x="744" y="786" text-anchor="start">into target lipid bilayer</text>
+    <text class="label-sub" x="732" y="818" text-anchor="start">• Polymerized C9 forms a</text>
+    <text class="label-sub" x="744" y="840" text-anchor="start">~10 nm transmembrane pore</text>
+    <text class="label-sub" x="732" y="872" text-anchor="start">• Ion &amp; water influx causes</text>
+    <text class="label-sub" x="744" y="894" text-anchor="start">osmotic target cell lysis</text>
   </g>
 </svg>
