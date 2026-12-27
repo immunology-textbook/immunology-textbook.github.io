@@ -56,7 +56,7 @@ The complement cascade can be initiated through three distinct pathways @fig-com
 
 All three initiation pathways converge on the cleavage and activation of one central complement protein: **C3**. Downstream of C3 activation, the complement system executes three core effector outcomes: **immune cell recruitment**, **opsonization**, and **target cell lysis**.
 
-![Convergence of the lectin, classical, and alternative complement pathways on C3 cleavage into C3a and C3b [@nesargikar2012complement].](../images/complement-activation.svg){#fig-complement-activation width="95%" fig-alt="Diagram showing the lectin pathway (MBL/ficolins and MASPs), classical pathway (C1q and IgG/IgM), and alternative pathway (spontaneous C3 hydrolysis and Factors B and D) converging to cleave C3 into C3a and C3b."}
+![Convergence of the lectin, classical, and alternative complement pathways on C3 cleavage into C3a and C3b [@nesargikar2012complement].](../images/complement-activation.svg){#fig-complement-activation width="100%" fig-alt="Diagram showing the lectin pathway (MBL/ficolins and MASPs), classical pathway (C1q and IgG/IgM), and alternative pathway (spontaneous C3 hydrolysis and Factors B and D) converging to cleave C3 into C3a and C3b."}
 
 ### Lectin Pathway {#sec-ch02-lectin}
 
@@ -95,7 +95,7 @@ All three pathways converge at the assembly of a **C3 convertase** (C4b2a from t
 2. **Opsonization:** The larger fragment, **C3b**, covalently attaches to the microbial surface, coating the pathogen. Phagocytes express complement receptors that recognize surface-bound C3b, triggering engulfment and intracellular destruction—a process known as **opsonization**. Alongside C3b, other soluble host proteins that opsonize microbes to accelerate phagocytosis include **IgG antibodies** and **C-reactive protein (CRP)**, an acute-phase protein produced by the liver.
 3. **Target Cell Lysis (Membrane Attack Complex):** Surface-bound C3b also associates with existing C3 convertases to shift their substrate specificity toward **C5**, cleaving C5 into **C5a** and **C5b**. **C5b** initiates assembly of the **membrane attack complex (MAC)** by sequentially recruiting **C6**, **C7**, **C8**, and multiple molecules of **C9** (C5b–9). The assembled MAC inserts directly into the microbial lipid bilayer, forming a transmembrane pore that causes osmotic lysis of the target cell [@nesargikar2012complement; @sarma2011complement].
 
-![Three effector outcomes of the complement cascade downstream of C3 cleavage: immune cell recruitment, opsonization, and target cell lysis [@sarma2011complement].](../images/complement-outcomes.svg){#fig-complement-outcomes width="95%" fig-alt="Three-panel diagram illustrating C3a and C5a chemotaxis of neutrophils and monocytes, C3b-mediated opsonization and phagocytosis, and C5b-C9 membrane attack complex (MAC) pore formation causing microbial lysis."}
+![Three effector outcomes of the complement cascade downstream of C3 cleavage: immune cell recruitment, opsonization, and target cell lysis [@sarma2011complement].](../images/complement-outcomes.svg){#fig-complement-outcomes width="100%" fig-alt="Three-panel diagram illustrating C3a and C5a chemotaxis of neutrophils and monocytes, C3b-mediated opsonization and phagocytosis, and C5b-C9 membrane attack complex (MAC) pore formation causing microbial lysis."}
 
 ## Interactive Exploration {#sec-ch02-interactive}
 
