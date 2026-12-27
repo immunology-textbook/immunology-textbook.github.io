@@ -293,7 +293,10 @@
     <text class="label-teal" x="516" y="808" text-anchor="middle">C6, C7, C8 &amp; C9</text>
 
     
-    <text class="label-med" x="696" y="734" text-anchor="middle">Membrane Attack Complex (MAC)</text>
+    <text class="label-med" x="696" y="728" text-anchor="middle">
+      Membrane Attack
+      <tspan x="696" dy="19">Complex (MAC)</tspan>
+    </text>
 
     
     <rect x="586" y="832" width="224" height="96" rx="8" fill="#f1f5f9" />
