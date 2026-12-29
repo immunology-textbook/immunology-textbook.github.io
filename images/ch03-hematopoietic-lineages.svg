@@ -56,7 +56,7 @@
     <text class="cell-lbl" x="543" y="13" text-anchor="start">Myeloid Lineage</text>
 
     <rect x="755" y="0" width="16" height="16" rx="4" fill="#ffe4e6" stroke="#be123c" stroke-width="1.8" />
-    <text class="cell-lbl" x="778" y="13" text-anchor="start">Megakaryoid / Erythroid Lineage</text>
+    <text class="cell-lbl" x="778" y="13" text-anchor="start">Platelets / Erythrocytes</text>
   </g>
 
   
