@@ -126,7 +126,7 @@ Use **Interactive Explorer 2.1** below to perturb the complement cascade and epi
 :::
 
 ::: {.content-visible when-format="pdf"}
-> **Interactive Simulation Available Online:** Open `https://immunology-textbook.github.io/interactives/ch02-sim.html` to test the three complement pathways, simulate $55\,^\circ\text{C}$ serum heat inactivation, and compare lysozyme and defensin activity on Gram-positive versus Gram-negative bacteria.
+> **Interactive Simulation Available Online:**
 :::
 
 ## Check Your Understanding {#sec-ch02-self-check}
