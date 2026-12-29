@@ -51,7 +51,7 @@ As introduced in Chapter 1, most innate immune cells originate in the **bone mar
 * **The Myeloid Lineage (from CMP):** Gives rise to non-immune blood elements—**erythrocytes (red blood cells)** and **platelets**—as well as the majority of innate immune leukocytes, including **dendritic cells**, **neutrophils**, **eosinophils**, **basophils**, **mast cells**, **monocytes**, and **macrophages**.
 
 ::: {#fig-ch03-lineages}
-![](images/ch03-hematopoietic-lineages.svg){fig-alt="Branching maturation tree showing multipotent hematopoietic stem cells dividing into common lymphoid and common myeloid progenitors, which differentiate into adaptive immune cells (B and T cells), innate immune cells (NK cells, ILCs, dendritic cells, granulocytes, mast cells, and monocytes/macrophages), and non-immune cells (platelets and erythrocytes)."}
+![](../images/ch03-hematopoietic-lineages.svg){fig-alt="Branching maturation tree showing multipotent hematopoietic stem cells dividing into common lymphoid and common myeloid progenitors, which differentiate into adaptive immune cells (B and T cells), innate immune cells (NK cells, ILCs, dendritic cells, granulocytes, mast cells, and monocytes/macrophages), and non-immune cells (platelets and erythrocytes)."}
 
 **Myeloid and lymphoid hematopoietic maturation lineages.** Self-renewing multipotent hematopoietic stem cells (HSCs) commit to either the **common lymphoid progenitor (CLP)** or **common myeloid progenitor (CMP)** branch, which together generate three functional classes of mature blood and tissue cells:
 
