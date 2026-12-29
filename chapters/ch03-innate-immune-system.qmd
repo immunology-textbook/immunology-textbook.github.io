@@ -50,12 +50,14 @@ As introduced in Chapter 1, most innate immune cells originate in the **bone mar
 * **The Lymphoid Lineage (from CLP):** Gives rise to adaptive lymphocytes (**B cells** and **T cells**) as well as innate effector populations, specifically **natural killer (NK) cells**, **lymphoid tissue-inducer (LTi) cells**, and **innate lymphoid cells (ILCs)**.
 * **The Myeloid Lineage (from CMP):** Gives rise to non-immune blood elements—**erythrocytes (red blood cells)** and **platelets**—as well as the majority of innate immune leukocytes, including **dendritic cells**, **neutrophils**, **eosinophils**, **basophils**, **mast cells**, **monocytes**, and **macrophages**.
 
-::: {.callout-warning icon="false"}
-## Figure Placeholder: Myeloid and Lymphoid Hematopoietic Lineages (`#fig-ch03-lineages`)
+::: {#fig-ch03-lineages}
+![](images/ch03-hematopoietic-lineages.svg){fig-alt="Branching maturation tree showing multipotent hematopoietic stem cells dividing into common lymphoid and common myeloid progenitors, which differentiate into adaptive immune cells (B and T cells), innate immune cells (NK cells, ILCs, dendritic cells, granulocytes, mast cells, and monocytes/macrophages), and non-immune cells (platelets and erythrocytes)."}
 
-Upload your lineage diagram to `images/ch03-lineages.png` and replace this box with:
+**Myeloid and lymphoid hematopoietic maturation lineages.** Self-renewing multipotent hematopoietic stem cells (HSCs) commit to either the **common lymphoid progenitor (CLP)** or **common myeloid progenitor (CMP)** branch, which together generate three functional classes of mature blood and tissue cells:
 
-`![Differentiation of bone marrow hematopoietic stem cells (HSCs) into common lymphoid and common myeloid progenitors.](../images/ch03-lineages.png){#fig-ch03-lineages width="85%"}`
+* **Adaptive immune cells (blue zone):** CLPs give rise to naive B cells and naive T cells, which express somatically rearranged antigen receptors and differentiate upon activation into antibody-secreting plasma cells or effector T lymphocytes.
+* **Innate immune cells (teal zone):** Span both developmental branches. CLPs produce **natural killer (NK) cells** and **innate lymphoid cells (ILCs)**, whereas CMPs generate **dendritic cells** (which mature into potent antigen-presenting cells following antigen capture), **polymorphonuclear granulocytes** (neutrophils, eosinophils, and basophils), **mast cell precursors** (maturing into tissue mast cells), and **monocytes** (differentiating into macrophages).
+* **Non-immune cells (rose zone):** CMPs also produce polyploid megakaryocytes, which fragment into **platelets** for hemostasis, and erythroblasts, which undergo enucleation to become oxygen-carrying **erythrocytes**.
 :::
 
 ## Innate Immune Cells {#sec-ch03-cells}
