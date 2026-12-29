@@ -43,49 +43,45 @@
 </head>
 <body class="min-h-screen flex flex-col bg-slate-50 text-slate-900 antialiased">
 
-  <!-- Sticky Top Navigation Bar -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-center md:justify-between py-3 gap-3">
-        <!-- Brand / Title -->
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-slate-900 text-teal-400 flex items-center justify-center shadow-sm shrink-0">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <circle cx="12" cy="12" r="9" />
-              <circle cx="10" cy="10" r="2.2" fill="currentColor" />
-              <circle cx="15" cy="13.5" r="1.8" fill="currentColor" />
-              <circle cx="11.5" cy="15.5" r="1.4" fill="currentColor" />
-            </svg>
-          </div>
-          <div>
-            <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 leading-tight">
-              Innate Immunity: Cells
-            </h1>
-          </div>
-        </div>
-
-        <!-- 4-Module Navigation Tabs -->
-        <nav class="flex items-center gap-1.5 overflow-x-auto thin-scroll pb-1 md:pb-0" aria-label="Study Modules">
-          <button onclick="switchModule('foundations')" id="nav-foundations"
-            class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-slate-900 text-white shadow-sm">
-            1. Key Characteristics &amp; Lineage
-          </button>
-          <button onclick="switchModule('atlas')" id="nav-atlas"
-            class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all text-slate-600 hover:bg-slate-100 hover:text-slate-900">
-            2. Innate Immune Cells
-          </button>
-          <button onclick="switchModule('mechanisms')" id="nav-mechanisms"
-            class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all text-slate-600 hover:bg-slate-100 hover:text-slate-900">
-            3. Killing Mechanisms
-          </button>
-          <button onclick="switchModule('practice')" id="nav-practice"
-            class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all text-slate-600 hover:bg-slate-100 hover:text-slate-900">
-            4. Practice &amp; Quiz
-          </button>
-        </nav>
+  <!-- Full-Width Dark Hero Header (Matches prr.txt) -->
+  <header class="bg-gradient-to-br from-slate-900 to-slate-800 text-white px-5 pt-6 pb-5 border-b-[3px] border-teal-600">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight">
+          Innate Immunity: Cells
+        </h1>
+        <p class="text-sm text-slate-300 mt-1">
+          Interactive breakdown of innate immune cells, hematopoietic lineage, and killing mechanisms
+        </p>
       </div>
     </div>
   </header>
+
+  <!-- Separate Sticky Tab Navigation Bar -->
+  <nav class="sticky top-0 z-40 bg-white border-b border-slate-200 shadow-sm" aria-label="Study Modules">
+    <div class="max-w-7xl mx-auto px-3 py-2 flex items-center gap-1.5 overflow-x-auto thin-scroll">
+      <button onclick="switchModule('foundations')" id="nav-foundations"
+        class="nav-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-semibold whitespace-nowrap transition-all bg-slate-900 text-white shadow-sm">
+        <span class="nav-num inline-flex items-center justify-center w-5 h-5 rounded-full text-xs font-bold bg-teal-600 text-white">1</span>
+        Key Characteristics &amp; Lineage
+      </button>
+      <button onclick="switchModule('atlas')" id="nav-atlas"
+        class="nav-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-semibold whitespace-nowrap transition-all text-slate-600 hover:bg-slate-100 hover:text-slate-900">
+        <span class="nav-num inline-flex items-center justify-center w-5 h-5 rounded-full text-xs font-bold bg-slate-200 text-slate-800">2</span>
+        Innate Immune Cells
+      </button>
+      <button onclick="switchModule('mechanisms')" id="nav-mechanisms"
+        class="nav-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-semibold whitespace-nowrap transition-all text-slate-600 hover:bg-slate-100 hover:text-slate-900">
+        <span class="nav-num inline-flex items-center justify-center w-5 h-5 rounded-full text-xs font-bold bg-slate-200 text-slate-800">3</span>
+        Killing Mechanisms
+      </button>
+      <button onclick="switchModule('practice')" id="nav-practice"
+        class="nav-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-semibold whitespace-nowrap transition-all text-slate-600 hover:bg-slate-100 hover:text-slate-900">
+        <span class="nav-num inline-flex items-center justify-center w-5 h-5 rounded-full text-xs font-bold bg-slate-200 text-slate-800">4</span>
+        Practice &amp; Quiz
+      </button>
+    </div>
+  </nav>
 
   <!-- Main Content Container -->
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
@@ -95,15 +91,12 @@
     <!-- ===================================================================== -->
     <section id="module-foundations" class="module-section space-y-10">
       <!-- Intro Banner -->
-      <div class="bg-gradient-to-r from-slate-900 to-slate-800 rounded-2xl p-6 sm:p-8 text-white shadow-md">
-        <span class="inline-block px-3 py-1 rounded-full bg-teal-500/20 text-teal-300 text-xs font-semibold tracking-wide uppercase mb-3">
-          Module 1 • Key Characteristics &amp; Lineage
-        </span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Innate Immune Cells</h2>
-        <p class="mt-2 text-slate-300 text-sm sm:text-base max-w-3xl">
-          Explore the defining characteristics of the innate immune system and the lymphoid vs myeloid lineage
-        </p>
-      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+  <h2 class="text-lg font-bold text-slate-900">Innate Immune Cells: Foundations &amp; Lineage</h2>
+  <p class="mt-1 text-sm text-slate-600">
+    Explore the defining characteristics of the innate immune system and the lymphoid vs. myeloid lineage.
+  </p>
+</div>
 
       <!-- Section A: Main Characteristics vs Adaptive Immunity -->
       <div class="space-y-4">
@@ -397,15 +390,12 @@
     <!-- ===================================================================== -->
     <section id="module-atlas" class="module-section hidden space-y-10">
       <!-- Intro Banner -->
-      <div class="bg-gradient-to-r from-teal-700 to-slate-900 rounded-2xl p-6 sm:p-8 text-white shadow-md">
-        <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-teal-100 text-xs font-semibold tracking-wide uppercase mb-3">
-          Module 2 • Innate Immune Cells
-        </span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Innate Immune Cells, Abundance &amp; Staining</h2>
-        <p class="mt-2 text-teal-100 text-sm sm:text-base max-w-3xl">
-          Review innate immune cells, their location, origin, and functions
-        </p>
-      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+  <h2 class="text-lg font-bold text-slate-900">Innate Immune Cells, Abundance &amp; Staining</h2>
+  <p class="mt-1 text-sm text-slate-600">
+    Review innate immune cells, their location, origin, and functions.
+  </p>
+</div>
 
       <!-- Top Lab Row: Abundance Bar Chart + Active Neutrophil Granule Sorter -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -535,15 +525,12 @@
     <!-- ===================================================================== -->
     <section id="module-mechanisms" class="module-section hidden space-y-10">
       <!-- Intro Banner -->
-      <div class="bg-gradient-to-r from-indigo-900 to-slate-900 rounded-2xl p-6 sm:p-8 text-white shadow-md">
-        <span class="inline-block px-3 py-1 rounded-full bg-indigo-400/20 text-indigo-200 text-xs font-semibold tracking-wide uppercase mb-3">
-          Module 3 • Killing Mechanisms
-        </span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Phagocytosis, Respiratory Burst &amp; NETs</h2>
-        <p class="mt-2 text-indigo-100 text-sm sm:text-base max-w-3xl">
-          Step through how phagocytes internalize and destroy microbes using phagolysosomes and reactive oxygen species (ROS), and explore how neutrophils deploy Neutrophil Extracellular Traps (NETs).
-        </p>
-      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+  <h2 class="text-lg font-bold text-slate-900">Phagocytosis, Respiratory Burst &amp; NETs</h2>
+  <p class="mt-1 text-sm text-slate-600">
+    Step through how phagocytes internalize and destroy microbes using phagolysosomes and reactive oxygen species (ROS), and explore how neutrophils deploy Neutrophil Extracellular Traps (NETs).
+  </p>
+</div>
 
       <!-- Simulator 1: Phagocytosis & Neutrophil Respiratory Burst -->
       <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-6">
@@ -638,7 +625,7 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-          <div class="lg:col-span-6 bg-slate-900 rounded-2xl p-4 flex items-center justify-center">
+          <div class="lg:col-span-6 bg-slate-50 border border-slate-200 rounded-2xl p-4 flex items-center justify-center">
             <div id="net-svg-container" class="w-full max-w-md">
               <!-- Dynamic NETs SVG rendered by JS -->
             </div>
@@ -671,14 +658,6 @@
     <!-- MODULE 4: PRACTICE & QUIZ                                             -->
     <!-- ===================================================================== -->
     <section id="module-practice" class="module-section hidden space-y-8">
-      <!-- Intro Banner -->
-      <div class="bg-gradient-to-r from-slate-900 to-teal-800 rounded-2xl p-6 sm:p-8 text-white shadow-md">
-        <span class="inline-block px-3 py-1 rounded-full bg-teal-400/20 text-teal-200 text-xs font-semibold tracking-wide uppercase mb-3">
-          Module 4 • Practice &amp; Quiz
-        </span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Test Your Knowledge</h2>
-      </div>
-
       <!-- Sub-mode Switcher -->
       <div class="flex items-center gap-2 border-b border-slate-200 pb-3">
         <button onclick="switchPracticeMode('match')" id="pmode-match" class="px-4 py-2 rounded-xl text-sm font-bold bg-slate-900 text-white shadow-sm transition">
@@ -790,13 +769,24 @@
       document.querySelectorAll('.nav-btn').forEach(btn => {
         btn.classList.remove('bg-slate-900', 'text-white', 'shadow-sm');
         btn.classList.add('text-slate-600', 'hover:bg-slate-100', 'hover:text-slate-900');
+        const badge = btn.querySelector('.nav-num');
+        if (badge) {
+          badge.classList.remove('bg-teal-600', 'text-white');
+          badge.classList.add('bg-slate-200', 'text-slate-800');
+        }
       });
+
       const activeBtn = document.getElementById(`nav-${moduleId}`);
       activeBtn.classList.add('bg-slate-900', 'text-white', 'shadow-sm');
       activeBtn.classList.remove('text-slate-600', 'hover:bg-slate-100', 'hover:text-slate-900');
+      const activeBadge = activeBtn.querySelector('.nav-num');
+      if (activeBadge) {
+        activeBadge.classList.add('bg-teal-600', 'text-white');
+        activeBadge.classList.remove('bg-slate-200', 'text-slate-800');
+      }
+
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
-
     // -------------------------------------------------------------------------
     // MODULE 1: CHARACTERISTICS
     // -------------------------------------------------------------------------
@@ -1529,28 +1519,239 @@
       {
         title: 'Resting Neutrophil',
         badge: 'Intact PMN',
-        text: 'A circulating neutrophil with its characteristic polylobate nucleus and cytoplasmic granules containing ROS-generating machinery and antimicrobial peptides.',
+        text: 'A circulating neutrophil with its characteristic 3-lobed (polylobate) nucleus and cytoplasmic granules containing antimicrobial peptides, enzymes, and ROS-generating machinery.',
         svg: `
-          <img src="net-resting.jpg" alt="Intact Neutrophil (Polylobate Nucleus)" class="w-full h-auto rounded-xl shadow-md" />
-          <p class="text-center text-xs font-bold text-slate-300 mt-3">Intact Neutrophil (Polylobate Nucleus)</p>
+          <svg viewBox="0 0 440 300" class="w-full h-auto">
+            <!-- Outer Plasma Membrane -->
+            <circle cx="215" cy="142" r="88" fill="#fef9c3" stroke="#d97706" stroke-width="3.5" />
+            <circle cx="215" cy="142" r="83" fill="none" stroke="#f59e0b" stroke-width="1" stroke-opacity="0.45" />
+
+            <!-- Thin Chromatin Bridges Connecting the 3 Lobes -->
+            <path d="M203,110 Q222,104 233,116" fill="none" stroke="#4f46e5" stroke-width="4" stroke-linecap="round" />
+            <path d="M180,132 Q174,148 184,158" fill="none" stroke="#4f46e5" stroke-width="4" stroke-linecap="round" />
+
+            <!-- Lobe 1 (Top-Left) -->
+            <g transform="rotate(-22 182 110)">
+              <ellipse cx="182" cy="110" rx="25" ry="20" fill="#4f46e5" stroke="#312e81" stroke-width="2" />
+              <ellipse cx="180" cy="108" rx="14" ry="10" fill="#6366f1" />
+            </g>
+
+            <!-- Lobe 2 (Right) -->
+            <g transform="rotate(24 254 124)">
+              <ellipse cx="254" cy="124" rx="24" ry="20" fill="#4f46e5" stroke="#312e81" stroke-width="2" />
+              <ellipse cx="256" cy="122" rx="13" ry="10" fill="#6366f1" />
+            </g>
+
+            <!-- Lobe 3 (Bottom-Left) -->
+            <g transform="rotate(16 196 174)">
+              <ellipse cx="196" cy="174" rx="25" ry="19" fill="#4f46e5" stroke="#312e81" stroke-width="2" />
+              <ellipse cx="195" cy="175" rx="14" ry="10" fill="#6366f1" />
+            </g>
+
+            <!-- Cytoplasmic Granules -->
+            <circle cx="150" cy="144" r="4.5" fill="#d97706" />
+            <circle cx="160" cy="182" r="4" fill="#0d9488" />
+            <circle cx="222" cy="144" r="4.5" fill="#e11d48" />
+            <circle cx="242" cy="166" r="5" fill="#d97706" />
+            <circle cx="232" cy="192" r="4" fill="#0d9488" />
+            <circle cx="268" cy="158" r="4" fill="#e11d48" />
+            <circle cx="218" cy="82" r="4.5" fill="#0d9488" />
+            <circle cx="244" cy="92" r="4" fill="#d97706" />
+            <circle cx="152" cy="116" r="4" fill="#e11d48" />
+            <circle cx="266" cy="182" r="4.5" fill="#0d9488" />
+
+            <!-- Callout Lines & Labels -->
+            <line x1="162" y1="95" x2="115" y2="62" stroke="#64748b" stroke-width="1.2" />
+            <text x="110" y="58" text-anchor="end" fill="#0f172a" font-size="11" font-weight="700">3-Lobed Nucleus</text>
+
+            <line x1="220" y1="107" x2="298" y2="62" stroke="#64748b" stroke-width="1.2" />
+            <text x="303" y="58" text-anchor="start" fill="#4338ca" font-size="11" font-weight="700">Chromatin Bridge</text>
+
+            <line x1="296" y1="112" x2="332" y2="102" stroke="#64748b" stroke-width="1.2" />
+            <text x="336" y="105" text-anchor="start" fill="#b45309" font-size="11" font-weight="700">Plasma Membrane</text>
+
+            <line x1="268" y1="182" x2="322" y2="205" stroke="#64748b" stroke-width="1.2" />
+            <text x="326" y="209" text-anchor="start" fill="#0f766e" font-size="11" font-weight="700">Granules</text>
+
+            <!-- Bottom Legend -->
+            <rect x="20" y="254" width="400" height="32" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+            <circle cx="42" cy="270" r="5" fill="#4f46e5" stroke="#312e81" stroke-width="1.5" />
+            <text x="53" y="274" fill="#334155" font-size="10.5" font-weight="600">Polylobate Nucleus (3 Lobes)</text>
+            <circle cx="222" cy="270" r="4.5" fill="#d97706" />
+            <circle cx="235" cy="270" r="4.5" fill="#0d9488" />
+            <circle cx="248" cy="270" r="4.5" fill="#e11d48" />
+            <text x="260" y="274" fill="#334155" font-size="10.5" font-weight="600">Cytoplasmic Granules</text>
+          </svg>
+          <p class="text-center text-xs font-bold text-slate-700 mt-3">Intact Neutrophil (3-Lobed Nucleus)</p>
         `
       },
       {
-        title: 'Activated Neutrophil & Lysis',
-        badge: 'Unique Form of Cell Death',
-        text: 'Upon activation, neutrophils undergo a unique form of cell death: they lyse and prepare to release their chromatin into the extracellular space.',
+        title: 'Chromatin Decondensation & Protein Mixing',
+        badge: 'Intracellular Preparation',
+        text: 'Upon activation, the nuclear envelope breaks down and chromatin decondenses, mixing directly with cytoplasmic proteins and enzymes released from dissolving granules.',
         svg: `
-          <img src="net-lysis.jpg" alt="Activation, Membrane Lysis, and Chromatin Decondensation" class="w-full h-auto rounded-xl shadow-md" />
-          <p class="text-center text-xs font-bold text-amber-300 mt-3">Activation → Membrane Lysis &amp; Chromatin Decondensation</p>
+          <svg viewBox="0 0 440 300" class="w-full h-auto">
+            <!-- Swollen / Activated Plasma Membrane -->
+            <path d="M215,46 C268,44 314,82 316,136 C318,192 274,234 215,234 C156,234 114,192 116,136 C118,82 162,48 215,46 Z"
+                  fill="#fef9c3" stroke="#d97706" stroke-width="3.5" stroke-dasharray="14 3" />
+
+            <!-- Dissolving Nuclear Envelope Outlines (Former 3 Lobes) -->
+            <ellipse cx="182" cy="110" rx="28" ry="22" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.6" />
+            <ellipse cx="254" cy="124" rx="27" ry="22" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.6" />
+            <ellipse cx="196" cy="174" rx="28" ry="21" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.6" />
+
+            <!-- Decondensing Tangled Chromatin Strands -->
+            <path d="M165,105 C195,75 245,85 262,118 C278,148 232,162 205,140 C178,118 152,158 182,182 C212,205 266,188 268,154"
+                  fill="none" stroke="#4f46e5" stroke-width="3" stroke-linecap="round" />
+            <path d="M188,88 C162,122 215,152 246,112 C272,78 215,66 192,115 C168,164 228,208 256,172"
+                  fill="none" stroke="#6366f1" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M148,142 C175,130 218,175 245,148 C272,122 288,162 248,195 C212,222 158,194 154,162"
+                  fill="none" stroke="#3730a3" stroke-width="2.5" stroke-linecap="round" />
+
+            <!-- Rupturing Granules Releasing Cargo -->
+            <circle cx="152" cy="112" r="7" fill="none" stroke="#d97706" stroke-width="1.5" stroke-dasharray="3 2" />
+            <circle cx="276" cy="142" r="7" fill="none" stroke="#0d9488" stroke-width="1.5" stroke-dasharray="3 2" />
+            <circle cx="174" cy="194" r="7" fill="none" stroke="#e11d48" stroke-width="1.5" stroke-dasharray="3 2" />
+
+            <!-- Mixed Granule Enzymes, Antimicrobial Peptides & Histones -->
+            <circle cx="195" cy="102" r="3.5" fill="#9333ea" />
+            <circle cx="236" cy="112" r="3.5" fill="#9333ea" />
+            <circle cx="204" cy="166" r="3.5" fill="#9333ea" />
+            <rect x="172" y="132" width="8" height="4" rx="2" fill="#0d9488" transform="rotate(25 172 132)" />
+            <rect x="242" y="144" width="8" height="4" rx="2" fill="#0d9488" transform="rotate(-15 242 144)" />
+            <rect x="214" y="184" width="8" height="4" rx="2" fill="#0d9488" transform="rotate(40 214 184)" />
+            <circle cx="218" cy="126" r="4" fill="#d97706" />
+            <circle cx="182" cy="156" r="4" fill="#d97706" />
+            <circle cx="252" cy="168" r="4" fill="#e11d48" />
+            <circle cx="226" cy="92" r="3.5" fill="#e11d48" />
+
+            <!-- Callout Labels -->
+            <line x1="156" y1="98" x2="105" y2="62" stroke="#64748b" stroke-width="1.2" />
+            <text x="100" y="55" text-anchor="end" fill="#4338ca" font-size="10.5" font-weight="700">Nuclear Envelope</text>
+            <text x="100" y="67" text-anchor="end" fill="#4338ca" font-size="10.5" font-weight="700">Breakdown</text>
+
+            <line x1="262" y1="108" x2="326" y2="68" stroke="#64748b" stroke-width="1.2" />
+            <text x="330" y="65" text-anchor="start" fill="#3730a3" font-size="10.5" font-weight="700">Decondensing</text>
+            <text x="330" y="77" text-anchor="start" fill="#3730a3" font-size="10.5" font-weight="700">Chromatin</text>
+
+            <line x1="276" y1="166" x2="326" y2="195" stroke="#64748b" stroke-width="1.2" />
+            <text x="330" y="192" text-anchor="start" fill="#0f766e" font-size="10.5" font-weight="700">Granule &amp; Cytoplasmic</text>
+            <text x="330" y="204" text-anchor="start" fill="#0f766e" font-size="10.5" font-weight="700">Proteins Mixing</text>
+
+            <!-- Bottom Legend -->
+            <rect x="20" y="254" width="400" height="32" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+            <path d="M34,270 Q44,262 54,270" fill="none" stroke="#4f46e5" stroke-width="2.5" />
+            <text x="61" y="274" fill="#334155" font-size="10.5" font-weight="600">Unwinding DNA</text>
+            <circle cx="168" cy="270" r="4" fill="#9333ea" />
+            <text x="177" y="274" fill="#334155" font-size="10.5" font-weight="600">Histones</text>
+            <circle cx="244" cy="270" r="4" fill="#d97706" />
+            <rect x="253" y="268" width="8" height="4" rx="2" fill="#0d9488" />
+            <text x="267" y="274" fill="#334155" font-size="10.5" font-weight="600">Granule Proteins</text>
+          </svg>
+          <p class="text-center text-xs font-bold text-amber-700 mt-3">Chromatin Decondenses &amp; Mixes with Granule Proteins</p>
         `
       },
       {
-        title: 'NETs Released into Extracellular Space',
-        badge: 'Trapping & Eliminating Pathogens',
-        text: 'Together with chromatin, neutrophils release ROS and antimicrobial peptides. NETs allow neutrophils to trap and eliminate pathogens when they are too abundant or too big to be phagocytosed.',
+        title: 'Plasma Membrane Rupture & NETs Release',
+        badge: 'Extracellular Trap Deployment',
+        text: 'The plasma membrane ruptures, releasing web-like NETs composed of DNA, histones, antimicrobial peptides, ROS, and granule enzymes that physically trap and kill microbes.',
         svg: `
-          <img src="net-released.jpg" alt="Chromatin, ROS, and Antimicrobial Peptides Trapping Pathogens" class="w-full h-auto rounded-xl shadow-md" />
-          <p class="text-center text-xs font-bold text-sky-300 mt-3">Chromatin + ROS + Antimicrobial Peptides Trap Pathogens</p>
+          <svg viewBox="0 0 440 300" class="w-full h-auto">
+            <!-- Ruptured Neutrophil Cell Remnant (Bottom-Left) -->
+            <path d="M126,144 C94,126 52,140 40,174 C28,208 48,236 86,238 C118,240 144,222 152,196"
+                  fill="#fef9c3" stroke="#d97706" stroke-width="3.5" stroke-linecap="round" />
+            <!-- Torn Membrane Edges -->
+            <path d="M126,144 L138,134 M152,196 L166,202" stroke="#b45309" stroke-width="3" stroke-linecap="round" />
+            <text x="86" y="218" text-anchor="middle" fill="#92400e" font-size="9.5" font-weight="700">Ruptured</text>
+            <text x="86" y="229" text-anchor="middle" fill="#92400e" font-size="9.5" font-weight="700">Membrane</text>
+
+            <!-- Web-Like Extracellular DNA Mesh (Background Strands) -->
+            <g fill="none" stroke-linecap="round">
+              <path d="M128,162 Q210,115 395,52" stroke="#4f46e5" stroke-width="2.6" />
+              <path d="M135,174 Q245,148 412,135" stroke="#6366f1" stroke-width="2.8" />
+              <path d="M140,185 Q240,192 385,215" stroke="#4f46e5" stroke-width="2.4" />
+              <path d="M122,152 Q185,78 295,28" stroke="#6366f1" stroke-width="2.4" />
+              <!-- Cross-linking Web Filaments -->
+              <path d="M195,72 Q225,135 205,198" stroke="#818cf8" stroke-width="1.8" />
+              <path d="M268,42 Q285,125 275,208" stroke="#818cf8" stroke-width="2" />
+              <path d="M342,36 Q335,125 352,216" stroke="#818cf8" stroke-width="1.8" />
+              <path d="M168,112 Q265,92 382,96" stroke="#6366f1" stroke-width="1.8" />
+              <path d="M178,158 Q282,168 398,176" stroke="#6366f1" stroke-width="1.8" />
+            </g>
+
+            <!-- Trapped Microbes Caught in the Mesh -->
+            <!-- Microbe 1: Rod Bacterium (Top-Center) -->
+            <g transform="rotate(-20 258 84)">
+              <rect x="234" y="74" width="48" height="20" rx="10" fill="#e11d48" stroke="#9f1239" stroke-width="2" />
+              <path d="M234,80 L222,75 M234,88 L221,92" stroke="#be123c" stroke-width="1.5" stroke-linecap="round" />
+            </g>
+
+            <!-- Microbe 2: Rod Bacterium (Middle-Right) -->
+            <g transform="rotate(28 345 148)">
+              <rect x="322" y="139" width="46" height="19" rx="9.5" fill="#e11d48" stroke="#9f1239" stroke-width="2" />
+              <path d="M368,145 L380,141 M368,152 L379,157" stroke="#be123c" stroke-width="1.5" stroke-linecap="round" />
+            </g>
+
+            <!-- Microbe 3: Diplococcus (Bottom-Center) -->
+            <g>
+              <circle cx="226" cy="182" r="9.5" fill="#e11d48" stroke="#9f1239" stroke-width="1.8" />
+              <circle cx="241" cy="186" r="9.5" fill="#e11d48" stroke="#9f1239" stroke-width="1.8" />
+            </g>
+
+            <!-- Foreground DNA Strands Crossing Over Microbes (Physical Trapping) -->
+            <path d="M215,96 Q258,76 302,68" fill="none" stroke="#312e81" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M316,134 Q346,148 374,164" fill="none" stroke="#312e81" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M212,176 Q234,186 258,192" fill="none" stroke="#312e81" stroke-width="2.2" stroke-linecap="round" />
+
+            <!-- Histones (Purple Beads on DNA) -->
+            <circle cx="182" cy="126" r="4" fill="#9333ea" />
+            <circle cx="218" cy="108" r="4" fill="#9333ea" />
+            <circle cx="274" cy="128" r="4" fill="#9333ea" />
+            <circle cx="312" cy="82" r="4" fill="#9333ea" />
+            <circle cx="298" cy="176" r="4" fill="#9333ea" />
+            <circle cx="362" cy="106" r="4" fill="#9333ea" />
+
+            <!-- Antimicrobial Peptides (Teal Pills) -->
+            <rect x="196" y="64" width="9" height="4.5" rx="2.2" fill="#0d9488" transform="rotate(-15 196 64)" />
+            <rect x="292" y="106" width="9" height="4.5" rx="2.2" fill="#0d9488" transform="rotate(20 292 106)" />
+            <rect x="256" y="156" width="9" height="4.5" rx="2.2" fill="#0d9488" transform="rotate(-30 256 156)" />
+            <rect x="366" y="186" width="9" height="4.5" rx="2.2" fill="#0d9488" transform="rotate(15 366 186)" />
+
+            <!-- Granule Enzymes (Amber Circles: MPO, Elastase) -->
+            <circle cx="242" cy="54" r="4.5" fill="#d97706" />
+            <circle cx="192" cy="154" r="4.5" fill="#d97706" />
+            <circle cx="322" cy="186" r="4.5" fill="#d97706" />
+            <circle cx="386" cy="124" r="4.5" fill="#d97706" />
+
+            <!-- ROS Bursts (Yellow Starbursts with Amber Outline) -->
+            <polygon points="224,132 226,137 231,137 227,140 229,145 224,142 219,145 221,140 217,137 222,137" fill="#facc15" stroke="#b45309" stroke-width="0.8" />
+            <polygon points="304,54 306,59 311,59 307,62 309,67 304,64 299,67 301,62 297,59 302,59" fill="#facc15" stroke="#b45309" stroke-width="0.8" />
+            <polygon points="282,196 284,201 289,201 285,204 287,209 282,206 277,209 279,204 275,201 280,201" fill="#facc15" stroke="#b45309" stroke-width="0.8" />
+            <polygon points="384,68 386,73 391,73 387,76 389,81 384,78 379,81 381,76 377,73 382,73" fill="#facc15" stroke="#b45309" stroke-width="0.8" />
+
+            <!-- Compact 2-Row Legend at Bottom -->
+            <rect x="14" y="246" width="412" height="46" rx="8" fill="#ffffff" stroke="#e2e8f0" />
+            <!-- Row 1 -->
+            <line x1="26" y1="260" x2="42" y2="260" stroke="#4f46e5" stroke-width="2.5" />
+            <text x="47" y="263" fill="#334155" font-size="9.5" font-weight="600">DNA Web</text>
+
+            <circle cx="114" cy="260" r="4" fill="#9333ea" />
+            <text x="122" y="263" fill="#334155" font-size="9.5" font-weight="600">Histones</text>
+
+            <rect x="180" y="258" width="9" height="4.5" rx="2.2" fill="#0d9488" />
+            <text x="194" y="263" fill="#334155" font-size="9.5" font-weight="600">Antimicrobial Peptides</text>
+
+            <polygon points="326,254 328,258 332,258 329,261 330,265 326,262 322,265 323,261 320,258 324,258" fill="#facc15" stroke="#b45309" stroke-width="0.8" />
+            <text x="337" y="263" fill="#334155" font-size="9.5" font-weight="600">ROS</text>
+
+            <!-- Row 2 -->
+            <circle cx="34" cy="279" r="4" fill="#d97706" />
+            <text x="44" y="282" fill="#334155" font-size="9.5" font-weight="600">Granule Enzymes</text>
+
+            <rect x="148" y="274" width="16" height="8" rx="4" fill="#e11d48" stroke="#9f1239" stroke-width="1.2" />
+            <text x="170" y="282" fill="#334155" font-size="9.5" font-weight="600">Trapped Microbes</text>
+          </svg>
+          <p class="text-center text-xs font-bold text-indigo-700 mt-3">Plasma Membrane Rupture &amp; Web-Like NETs Trapping Microbes</p>
         `
       }
     ];
