@@ -1,28 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 815" width="1240" height="815">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 845" width="1260" height="845">
   <style>
     .bg-canvas        { fill: #ffffff; }
     .banner-navy      { fill: #1e3a5f; }
     .banner-text      { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 24px; font-weight: 700; fill: #ffffff; letter-spacing: 0.5px; }
-    .tree-frame       { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
-    .zone-adaptive    { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.6; }
-    .zone-innate      { fill: #f0fdfa; stroke: #5eead4; stroke-width: 1.6; }
-    .zone-nonimmune   { fill: #fff1f2; stroke: #fda4af; stroke-width: 1.6; }
-    .bar-adaptive     { fill: #1e3a5f; }
-    .bar-innate       { fill: #0f766e; }
-    .bar-nonimmune    { fill: #be123c; }
-    .bar-text         { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; letter-spacing: 0.3px; }
+    .outer-frame      { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; }
+    .box-lymphoid     { fill: #eff6ff; stroke: #1e3a5f; stroke-width: 2.2; }
+    .box-myeloid      { fill: #f0fdfa; stroke: #0f766e; stroke-width: 2.2; }
+    .hdr-lymphoid     { fill: #1e3a5f; }
+    .hdr-myeloid      { fill: #0f766e; }
+    .hdr-box-txt      { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #ffffff; letter-spacing: 0.5px; }
+    .venn-adaptive    { fill: none; stroke: #4338ca; stroke-width: 2.8; stroke-dasharray: 6 5; stroke-linecap: round; }
+    .venn-innate      { fill: none; stroke: #b45309; stroke-width: 2.8; stroke-dasharray: 6 5; stroke-linecap: round; }
+    .venn-nonimmune   { fill: none; stroke: #475569; stroke-width: 2.8; stroke-dasharray: 6 5; stroke-linecap: round; }
+    .pill-adaptive    { fill: #e0e7ff; stroke: #4338ca; stroke-width: 1.8; }
+    .pill-innate      { fill: #fef3c7; stroke: #b45309; stroke-width: 1.8; }
+    .pill-nonimmune   { fill: #f1f5f9; stroke: #475569; stroke-width: 1.8; }
+    .func-hdr-adap    { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1e1b4b; }
+    .func-sub-adap    { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 500; fill: #3730a3; }
+    .func-hdr-inn     { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #78350f; }
+    .func-sub-inn     { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 500; fill: #92400e; }
+    .func-hdr-non     { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .func-sub-non     { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 500; fill: #334155; }
     .cell-lbl         { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
     .cell-sub         { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
     .step-pill-navy   { fill: #ffffff; stroke: #93c5fd; stroke-width: 1.2; }
     .step-pill-teal   { fill: #ffffff; stroke: #5eead4; stroke-width: 1.2; }
-    .step-pill-rose   { fill: #ffffff; stroke: #fda4af; stroke-width: 1.2; }
     .step-txt-navy    { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 600; fill: #1e3a5f; }
     .step-txt-teal    { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 600; fill: #0f766e; }
-    .step-txt-rose    { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 600; fill: #be123c; }
     .arrow-slate      { stroke: #334155; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
     .arrow-navy       { stroke: #1e3a5f; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
     .arrow-teal       { stroke: #0f766e; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-    .arrow-rose       { stroke: #be123c; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
   </style>
 
   <defs>
@@ -35,127 +42,98 @@
     <marker id="m-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e" />
     </marker>
-    <marker id="m-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c" />
-    </marker>
   </defs>
 
   
-  <rect class="bg-canvas" x="0" y="0" width="1240" height="815" />
+  <rect class="bg-canvas" x="0" y="0" width="1260" height="845" />
 
   
-  <rect class="banner-navy" x="24" y="16" width="1192" height="46" rx="10" />
-  <text class="banner-text" x="620" y="46" text-anchor="middle">MYELOID AND LYMPHOID HEMATOPOIETIC LINEAGES</text>
+  <rect class="banner-navy" x="20" y="16" width="1220" height="46" rx="10" />
+  <text class="banner-text" x="630" y="46" text-anchor="middle">MYELOID AND LYMPHOID HEMATOPOIETIC LINEAGES</text>
 
   
-  <g transform="translate(0, 74)">
-    <rect x="275" y="0" width="16" height="16" rx="4" fill="#dbeafe" stroke="#1e3a5f" stroke-width="1.8" />
-    <text class="cell-lbl" x="298" y="13" text-anchor="start">Lymphoid Lineage</text>
-
-    <rect x="520" y="0" width="16" height="16" rx="4" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.8" />
-    <text class="cell-lbl" x="543" y="13" text-anchor="start">Myeloid Lineage</text>
-
-    <rect x="755" y="0" width="16" height="16" rx="4" fill="#ffe4e6" stroke="#be123c" stroke-width="1.8" />
-    <text class="cell-lbl" x="778" y="13" text-anchor="start">Platelets / Erythrocytes</text>
-  </g>
-
-  
-  <rect class="tree-frame" x="24" y="104" width="1192" height="694" rx="14" />
-
-  
-  <g id="functional-zones">
-    
-    <rect class="zone-adaptive" x="38" y="398" width="192" height="386" rx="10" />
-    <rect class="bar-adaptive" x="38" y="754" width="192" height="30" rx="8" />
-    <rect class="bar-adaptive" x="38" y="754" width="192" height="12" />
-    <text class="bar-text" x="134" y="774" text-anchor="middle">Adaptive Immune Cells</text>
-
-    
-    <rect class="zone-innate" x="238" y="398" width="778" height="386" rx="10" />
-    <rect class="bar-innate" x="238" y="754" width="778" height="30" rx="8" />
-    <rect class="bar-innate" x="238" y="754" width="778" height="12" />
-    <text class="bar-text" x="627" y="774" text-anchor="middle">Innate Immune Cells (Lymphoid &amp; Myeloid)</text>
-
-    
-    <rect class="zone-nonimmune" x="1024" y="398" width="182" height="386" rx="10" />
-    <rect class="bar-nonimmune" x="1024" y="754" width="182" height="30" rx="8" />
-    <rect class="bar-nonimmune" x="1024" y="754" width="182" height="12" />
-    <text class="bar-text" x="1115" y="774" text-anchor="middle">Non-Immune Cells</text>
-  </g>
+  <rect class="outer-frame" x="20" y="76" width="1220" height="754" rx="14" />
 
   
   
   
   <g id="tier-1-hsc">
-    <g transform="translate(620, 148)">
+    <g transform="translate(630, 118)">
       <circle cx="0" cy="0" r="24" fill="#e0e7ff" stroke="#312e81" stroke-width="2.4" />
       <circle cx="0" cy="0" r="14" fill="#6366f1" stroke="#312e81" stroke-width="1.8" />
       <circle cx="-4" cy="-4" r="3.5" fill="#c7d2fe" />
     </g>
-    <text class="cell-lbl" x="620" y="188" text-anchor="middle">Multipotent hematopoietic stem cell (HSC)</text>
+    <text class="cell-lbl" x="630" y="158" text-anchor="middle">Multipotent hematopoietic stem cell (HSC)</text>
+  </g>
+
+  
+  <g id="arrows-hsc-to-lineages">
+    <line class="arrow-slate" x1="630" y1="166" x2="630" y2="184" />
+    <path class="arrow-navy" d="M 630 184 L 230 184 L 230 202" marker-end="url(#m-navy)" />
+    <path class="arrow-teal" d="M 630 184 L 834 184 L 834 202" marker-end="url(#m-teal)" />
   </g>
 
   
   
   
-  <g id="arrows-hsc-to-progenitors">
-    <line class="arrow-slate" x1="620" y1="196" x2="620" y2="216" />
-    <path class="arrow-navy" d="M 620 216 L 232 216 L 232 242" marker-end="url(#m-navy)" />
-    <path class="arrow-teal" d="M 620 216 L 830 216 L 830 242" marker-end="url(#m-teal)" />
-  </g>
-
-  
-  
-  
-  <g id="tier-2-progenitors">
+  <g id="lineage-background-containers">
     
-    <g transform="translate(232, 274)">
+    <rect class="box-lymphoid" x="32" y="206" width="396" height="538" rx="12" />
+    <rect class="hdr-lymphoid" x="32" y="206" width="396" height="30" rx="10" />
+    <rect class="hdr-lymphoid" x="32" y="222" width="396" height="14" />
+    <text class="hdr-box-txt" x="230" y="226" text-anchor="middle">LYMPHOID LINEAGE</text>
+
+    
+    <rect class="box-myeloid" x="440" y="206" width="788" height="538" rx="12" />
+    <rect class="hdr-myeloid" x="440" y="206" width="788" height="30" rx="10" />
+    <rect class="hdr-myeloid" x="440" y="222" width="788" height="14" />
+    <text class="hdr-box-txt" x="834" y="226" text-anchor="middle">MYELOID LINEAGE</text>
+  </g>
+
+  
+  
+  
+  <g id="venn-functional-enclosures">
+    
+    <rect class="venn-adaptive" x="40" y="392" width="186" height="424" rx="14" />
+    <rect class="pill-adaptive" x="48" y="758" width="170" height="48" rx="8" />
+    <text class="func-hdr-adap" x="133" y="778" text-anchor="middle">Adaptive Immune Cells</text>
+    <text class="func-sub-adap" x="133" y="795" text-anchor="middle">B &amp; T lymphocytes</text>
+
+    
+    <rect class="venn-innate" x="236" y="392" width="782" height="424" rx="14" />
+    <rect class="pill-innate" x="244" y="758" width="766" height="48" rx="8" />
+    <text class="func-hdr-inn" x="627" y="778" text-anchor="middle">Innate Immune Cells</text>
+    <text class="func-sub-inn" x="627" y="795" text-anchor="middle">Lymphoid innate (NK, ILC) &amp; Myeloid innate (dendritic cells, granulocytes, mast cells, macrophages)</text>
+
+    
+    <rect class="venn-nonimmune" x="1028" y="392" width="192" height="424" rx="14" />
+    <rect class="pill-nonimmune" x="1036" y="758" width="176" height="48" rx="8" />
+    <text class="func-hdr-non" x="1124" y="778" text-anchor="middle">Non-Immune Cells</text>
+    <text class="func-sub-non" x="1124" y="795" text-anchor="middle">Hemostasis &amp; O₂ transport</text>
+  </g>
+
+  
+  
+  
+  <g id="lymphoid-lineage-cells">
+    
+    <g transform="translate(230, 272)">
       <circle cx="0" cy="0" r="22" fill="#dbeafe" stroke="#1e3a5f" stroke-width="2.2" />
       <circle cx="0" cy="0" r="13" fill="#3b82f6" stroke="#1e3a5f" stroke-width="1.6" />
     </g>
-    <text class="cell-lbl" x="232" y="314" text-anchor="middle">Common lymphoid progenitor (CLP)</text>
+    <text class="cell-lbl" x="230" y="310" text-anchor="middle">Common lymphoid progenitor (CLP)</text>
 
     
-    <g transform="translate(830, 274)">
-      <circle cx="0" cy="0" r="22" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" />
-      <circle cx="0" cy="0" r="13" fill="#14b8a6" stroke="#0f766e" stroke-width="1.6" />
-    </g>
-    <text class="cell-lbl" x="830" y="314" text-anchor="middle">Common myeloid progenitor (CMP)</text>
-  </g>
-
-  
-  
-  
-  <g id="arrows-progenitors-to-tier3">
-    
-    <line class="arrow-navy" x1="232" y1="322" x2="232" y2="362" />
-    <line class="arrow-navy" x1="88" y1="362" x2="376" y2="362" />
-    <line class="arrow-navy" x1="88" y1="362" x2="88" y2="412" marker-end="url(#m-navy)" />
-    <line class="arrow-navy" x1="184" y1="362" x2="184" y2="412" marker-end="url(#m-navy)" />
-    <line class="arrow-navy" x1="280" y1="362" x2="280" y2="412" marker-end="url(#m-navy)" />
-    <line class="arrow-navy" x1="376" y1="362" x2="376" y2="412" marker-end="url(#m-navy)" />
+    <line class="arrow-navy" x1="230" y1="318" x2="230" y2="354" />
+    <line class="arrow-navy" x1="84" y1="354" x2="372" y2="354" />
+    <line class="arrow-navy" x1="84" y1="354" x2="84" y2="404" marker-end="url(#m-navy)" />
+    <line class="arrow-navy" x1="180" y1="354" x2="180" y2="404" marker-end="url(#m-navy)" />
+    <line class="arrow-navy" x1="276" y1="354" x2="276" y2="404" marker-end="url(#m-navy)" />
+    <line class="arrow-navy" x1="372" y1="354" x2="372" y2="404" marker-end="url(#m-navy)" />
 
     
-    <line class="arrow-teal" x1="830" y1="322" x2="830" y2="362" />
-    <line class="arrow-teal" x1="488" y1="362" x2="970" y2="362" />
-    <line class="arrow-rose" x1="970" y1="362" x2="1172" y2="362" />
-
-    <line class="arrow-teal" x1="488" y1="362" x2="488" y2="412" marker-end="url(#m-teal)" />
-    <line class="arrow-teal" x1="586" y1="362" x2="586" y2="412" marker-end="url(#m-teal)" />
-    <line class="arrow-teal" x1="682" y1="362" x2="682" y2="412" marker-end="url(#m-teal)" />
-    <line class="arrow-teal" x1="778" y1="362" x2="778" y2="412" marker-end="url(#m-teal)" />
-    <line class="arrow-teal" x1="874" y1="362" x2="874" y2="412" marker-end="url(#m-teal)" />
-    <line class="arrow-teal" x1="970" y1="362" x2="970" y2="412" marker-end="url(#m-teal)" />
-    <line class="arrow-rose" x1="1068" y1="362" x2="1068" y2="412" marker-end="url(#m-rose)" />
-    <line class="arrow-rose" x1="1172" y1="362" x2="1172" y2="412" marker-end="url(#m-rose)" />
-  </g>
-
-  
-  
-  
-  <g id="tier-3-cells">
-    
-    <g transform="translate(88, 446)">
+    <g transform="translate(84, 438)">
       <circle cx="0" cy="0" r="21" fill="#dbeafe" stroke="#1e3a5f" stroke-width="2.2" />
       <circle cx="0" cy="0" r="14" fill="#60a5fa" stroke="#1e3a5f" stroke-width="1.5" />
       <path d="M -14 -16 L -19 -22 M -22 -20 L -19 -22 L -17 -25" stroke="#1e3a5f" stroke-width="1.8" fill="none" />
@@ -163,74 +141,164 @@
       <path d="M -14 16 L -19 22 M -22 20 L -19 22 L -17 25" stroke="#1e3a5f" stroke-width="1.8" fill="none" />
       <path d="M 14 16 L 19 22 M 17 25 L 19 22 L 22 20" stroke="#1e3a5f" stroke-width="1.8" fill="none" />
     </g>
-    <text class="cell-lbl" x="88" y="492" text-anchor="middle">B cell</text>
+    <text class="cell-lbl" x="84" y="484" text-anchor="middle">B cell</text>
 
     
-    <g transform="translate(184, 446)">
+    <g transform="translate(180, 438)">
       <circle cx="0" cy="0" r="21" fill="#bfdbfe" stroke="#1e3a5f" stroke-width="2.2" />
       <circle cx="0" cy="0" r="14" fill="#2563eb" stroke="#1e3a5f" stroke-width="1.5" />
-      <line x1="-15" y1="-15" x2="-21" y2="-21" stroke="#0f766e" stroke-width="2.2" />
-      <line x1="15" y1="-15" x2="21" y2="-21" stroke="#0f766e" stroke-width="2.2" />
-      <line x1="-15" y1="15" x2="-21" y2="21" stroke="#0f766e" stroke-width="2.2" />
-      <line x1="15" y1="15" x2="21" y2="21" stroke="#0f766e" stroke-width="2.2" />
+      <line x1="-15" y1="-15" x2="-21" y2="-21" stroke="#1e3a5f" stroke-width="2.2" />
+      <line x1="15" y1="-15" x2="21" y2="-21" stroke="#1e3a5f" stroke-width="2.2" />
+      <line x1="-15" y1="15" x2="-21" y2="21" stroke="#1e3a5f" stroke-width="2.2" />
+      <line x1="15" y1="15" x2="21" y2="21" stroke="#1e3a5f" stroke-width="2.2" />
     </g>
-    <text class="cell-lbl" x="184" y="492" text-anchor="middle">T cell</text>
+    <text class="cell-lbl" x="180" y="484" text-anchor="middle">T cell</text>
 
     
-    <g transform="translate(280, 446)">
+    <g transform="translate(276, 438)">
       <circle cx="0" cy="0" r="22" fill="#e0e7ff" stroke="#1e3a5f" stroke-width="2.2" />
       <path d="M -9 -6 C -9 -14, 7 -14, 8 -5 C 9 4, 2 10, -6 7 C -10 5, -9 -1, -9 -6 Z" fill="#4f46e5" stroke="#1e3a5f" stroke-width="1.4" />
-      <circle cx="9" cy="8" r="2.2" fill="#0f766e" />
-      <circle cx="4" cy="12" r="2.2" fill="#0f766e" />
-      <circle cx="12" cy="2" r="2.2" fill="#0f766e" />
+      <circle cx="9" cy="8" r="2.2" fill="#1e3a5f" />
+      <circle cx="4" cy="12" r="2.2" fill="#1e3a5f" />
+      <circle cx="12" cy="2" r="2.2" fill="#1e3a5f" />
     </g>
-    <text class="cell-lbl" x="280" y="492" text-anchor="middle">NK cell</text>
+    <text class="cell-lbl" x="276" y="484" text-anchor="middle">NK cell</text>
 
     
-    <g transform="translate(376, 446)">
+    <g transform="translate(372, 438)">
       <circle cx="0" cy="0" r="21" fill="#dbeafe" stroke="#1e3a5f" stroke-width="2.2" />
       <circle cx="-1" cy="0" r="12" fill="#38bdf8" stroke="#1e3a5f" stroke-width="1.5" />
     </g>
-    <text class="cell-lbl" x="376" y="492" text-anchor="middle">ILC</text>
+    <text class="cell-lbl" x="372" y="484" text-anchor="middle">ILC</text>
 
     
-    <g transform="translate(488, 446)">
+    <line class="arrow-navy" x1="84" y1="506" x2="84" y2="622" marker-end="url(#m-navy)" />
+    <rect class="step-pill-navy" x="41" y="552" width="86" height="20" rx="5" />
+    <text class="step-txt-navy" x="84" y="566" text-anchor="middle">Differentiation</text>
+
+    <line class="arrow-navy" x1="180" y1="506" x2="180" y2="622" marker-end="url(#m-navy)" />
+    <rect class="step-pill-navy" x="144" y="552" width="72" height="20" rx="5" />
+    <text class="step-txt-navy" x="180" y="566" text-anchor="middle">Activation</text>
+
+    <line class="arrow-navy" x1="276" y1="506" x2="276" y2="622" marker-end="url(#m-navy)" />
+    <rect class="step-pill-navy" x="240" y="552" width="72" height="20" rx="5" />
+    <text class="step-txt-navy" x="276" y="566" text-anchor="middle">Activation</text>
+
+    <line class="arrow-navy" x1="372" y1="506" x2="372" y2="622" marker-end="url(#m-navy)" />
+    <rect class="step-pill-navy" x="336" y="552" width="72" height="20" rx="5" />
+    <text class="step-txt-navy" x="372" y="566" text-anchor="middle">Activation</text>
+
+    
+    <g transform="translate(84, 658)">
+      <ellipse cx="0" cy="0" rx="19" ry="24" fill="#dbeafe" stroke="#1e3a5f" stroke-width="2.2" />
+      <circle cx="0" cy="-9" r="9.5" fill="#3b82f6" stroke="#1e3a5f" stroke-width="1.5" />
+      <path d="M -11 6 Q 0 10, 11 6 M -10 12 Q 0 16, 10 12" stroke="#1e3a5f" stroke-width="1.5" fill="none" />
+      <path d="M -16 25 L -20 31 M -23 29 L -20 31 L -18 34" stroke="#1e3a5f" stroke-width="1.7" fill="none" />
+      <path d="M 0 27 L 0 34 M -3 32 L 0 34 L 3 32" stroke="#1e3a5f" stroke-width="1.7" fill="none" />
+      <path d="M 16 25 L 20 31 M 18 34 L 20 31 L 23 29" stroke="#1e3a5f" stroke-width="1.7" fill="none" />
+    </g>
+    <text class="cell-lbl" x="84" y="712" text-anchor="middle">Plasma cell</text>
+
+    
+    <g transform="translate(180, 658)">
+      <circle cx="0" cy="0" r="24" fill="#93c5fd" stroke="#1e3a5f" stroke-width="2.4" />
+      <circle cx="0" cy="0" r="14" fill="#1d4ed8" stroke="#1e3a5f" stroke-width="1.5" />
+      <line x1="-17" y1="-17" x2="-24" y2="-24" stroke="#1e3a5f" stroke-width="2.4" />
+      <line x1="17" y1="-17" x2="24" y2="-24" stroke="#1e3a5f" stroke-width="2.4" />
+      <line x1="-17" y1="17" x2="-24" y2="24" stroke="#1e3a5f" stroke-width="2.4" />
+      <line x1="17" y1="17" x2="24" y2="24" stroke="#1e3a5f" stroke-width="2.4" />
+    </g>
+    <text class="cell-lbl" x="180" y="712" text-anchor="middle">Activated</text>
+    <text class="cell-lbl" x="180" y="728" text-anchor="middle">T cell</text>
+
+    
+    <g transform="translate(276, 658)">
+      <circle cx="0" cy="0" r="24" fill="#e0e7ff" stroke="#1e3a5f" stroke-width="2.4" />
+      <path d="M -9 -8 C -9 -16, 7 -16, 8 -7 C 9 2, 2 8, -6 5 C -10 3, -9 -3, -9 -8 Z" fill="#4338ca" stroke="#1e3a5f" stroke-width="1.4" />
+      <circle cx="-6" cy="13" r="2.2" fill="#1e3a5f" />
+      <circle cx="0" cy="15" r="2.2" fill="#1e3a5f" />
+      <circle cx="6" cy="13" r="2.2" fill="#1e3a5f" />
+      <circle cx="-5" cy="29" r="2" fill="#1e3a5f" />
+      <circle cx="1" cy="32" r="2" fill="#1e3a5f" />
+      <circle cx="7" cy="29" r="2" fill="#1e3a5f" />
+    </g>
+    <text class="cell-lbl" x="276" y="712" text-anchor="middle">Activated</text>
+    <text class="cell-lbl" x="276" y="728" text-anchor="middle">NK cell</text>
+
+    
+    <g transform="translate(372, 658)">
+      <circle cx="0" cy="0" r="23" fill="#bae6fd" stroke="#1e3a5f" stroke-width="2.4" />
+      <circle cx="-1" cy="-3" r="12" fill="#0284c7" stroke="#1e3a5f" stroke-width="1.5" />
+      <circle cx="-4" cy="14" r="2" fill="#1e3a5f" />
+      <circle cx="4" cy="14" r="2" fill="#1e3a5f" />
+      <circle cx="-5" cy="29" r="2" fill="#1e3a5f" />
+      <circle cx="4" cy="31" r="2" fill="#1e3a5f" />
+    </g>
+    <text class="cell-lbl" x="372" y="712" text-anchor="middle">Activated</text>
+    <text class="cell-lbl" x="372" y="728" text-anchor="middle">ILC</text>
+  </g>
+
+  
+  
+  
+  <g id="myeloid-lineage-cells">
+    
+    <g transform="translate(834, 272)">
+      <circle cx="0" cy="0" r="22" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" />
+      <circle cx="0" cy="0" r="13" fill="#14b8a6" stroke="#0f766e" stroke-width="1.6" />
+    </g>
+    <text class="cell-lbl" x="834" y="310" text-anchor="middle">Common myeloid progenitor (CMP)</text>
+
+    
+    <line class="arrow-teal" x1="834" y1="318" x2="834" y2="354" />
+    <line class="arrow-teal" x1="492" y1="354" x2="1174" y2="354" />
+    <line class="arrow-teal" x1="492" y1="354" x2="492" y2="404" marker-end="url(#m-teal)" />
+    <line class="arrow-teal" x1="588" y1="354" x2="588" y2="404" marker-end="url(#m-teal)" />
+    <line class="arrow-teal" x1="684" y1="354" x2="684" y2="404" marker-end="url(#m-teal)" />
+    <line class="arrow-teal" x1="780" y1="354" x2="780" y2="404" marker-end="url(#m-teal)" />
+    <line class="arrow-teal" x1="876" y1="354" x2="876" y2="404" marker-end="url(#m-teal)" />
+    <line class="arrow-teal" x1="972" y1="354" x2="972" y2="404" marker-end="url(#m-teal)" />
+    <line class="arrow-teal" x1="1072" y1="354" x2="1072" y2="404" marker-end="url(#m-teal)" />
+    <line class="arrow-teal" x1="1174" y1="354" x2="1174" y2="404" marker-end="url(#m-teal)" />
+
+    
+    <g transform="translate(492, 438)">
       <path d="M 0 -24 L 5 -9 L 21 -14 L 10 -2 L 22 10 L 7 8 L 8 23 L -2 11 L -15 21 L -9 6 L -23 2 L -9 -5 L -16 -19 L -3 -10 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" />
       <circle cx="0" cy="0" r="6" fill="#14b8a6" stroke="#115e59" stroke-width="1.3" />
     </g>
-    <text class="cell-lbl" x="488" y="492" text-anchor="middle">Immature</text>
-    <text class="cell-lbl" x="488" y="508" text-anchor="middle">dendritic cell</text>
+    <text class="cell-lbl" x="492" y="484" text-anchor="middle">Immature</text>
+    <text class="cell-lbl" x="492" y="500" text-anchor="middle">dendritic cell</text>
 
     
-    <g transform="translate(586, 446)">
-      <circle cx="0" cy="0" r="22" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2" />
-      <path d="M -8 -7 Q 0 -10, 7 -6 M 9 -2 Q 8 5, 3 8" stroke="#1e3a5f" stroke-width="2" fill="none" />
-      <ellipse cx="-8" cy="-7" rx="5.5" ry="4.5" fill="#3b82f6" stroke="#1e3a5f" stroke-width="1.4" />
-      <ellipse cx="8" cy="-6" rx="5.5" ry="4.5" fill="#3b82f6" stroke="#1e3a5f" stroke-width="1.4" />
-      <ellipse cx="2" cy="8" rx="6" ry="4.5" fill="#3b82f6" stroke="#1e3a5f" stroke-width="1.4" />
-      <circle cx="-9" cy="6" r="1.4" fill="#64748b" />
-      <circle cx="11" cy="5" r="1.4" fill="#64748b" />
+    <g transform="translate(588, 438)">
+      <circle cx="0" cy="0" r="22" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" />
+      <path d="M -8 -7 Q 0 -10, 7 -6 M 9 -2 Q 8 5, 3 8" stroke="#115e59" stroke-width="2" fill="none" />
+      <ellipse cx="-8" cy="-7" rx="5.5" ry="4.5" fill="#0d9488" stroke="#115e59" stroke-width="1.4" />
+      <ellipse cx="8" cy="-6" rx="5.5" ry="4.5" fill="#0d9488" stroke="#115e59" stroke-width="1.4" />
+      <ellipse cx="2" cy="8" rx="6" ry="4.5" fill="#0d9488" stroke="#115e59" stroke-width="1.4" />
+      <circle cx="-9" cy="6" r="1.4" fill="#475569" />
+      <circle cx="11" cy="5" r="1.4" fill="#475569" />
     </g>
-    <text class="cell-lbl" x="586" y="492" text-anchor="middle">Neutrophil</text>
+    <text class="cell-lbl" x="588" y="484" text-anchor="middle">Neutrophil</text>
 
     
-    <g transform="translate(682, 446)">
-      <circle cx="0" cy="0" r="22" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2" />
-      <path d="M -5 -2 Q 0 -6, 5 -2" stroke="#1e3a5f" stroke-width="2" fill="none" />
-      <ellipse cx="-7" cy="-2" rx="5.5" ry="7" fill="#3b82f6" stroke="#1e3a5f" stroke-width="1.4" />
-      <ellipse cx="7" cy="-2" rx="5.5" ry="7" fill="#3b82f6" stroke="#1e3a5f" stroke-width="1.4" />
+    <g transform="translate(684, 438)">
+      <circle cx="0" cy="0" r="22" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" />
+      <path d="M -5 -2 Q 0 -6, 5 -2" stroke="#115e59" stroke-width="2" fill="none" />
+      <ellipse cx="-7" cy="-2" rx="5.5" ry="7" fill="#0d9488" stroke="#115e59" stroke-width="1.4" />
+      <ellipse cx="7" cy="-2" rx="5.5" ry="7" fill="#0d9488" stroke="#115e59" stroke-width="1.4" />
       <circle cx="-11" cy="9" r="2.2" fill="#ea580c" />
       <circle cx="-4" cy="12" r="2.2" fill="#ea580c" />
       <circle cx="4" cy="12" r="2.2" fill="#ea580c" />
       <circle cx="11" cy="9" r="2.2" fill="#ea580c" />
       <circle cx="0" cy="-13" r="2.2" fill="#ea580c" />
     </g>
-    <text class="cell-lbl" x="682" y="492" text-anchor="middle">Eosinophil</text>
+    <text class="cell-lbl" x="684" y="484" text-anchor="middle">Eosinophil</text>
 
     
-    <g transform="translate(778, 446)">
-      <circle cx="0" cy="0" r="22" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2" />
-      <ellipse cx="0" cy="0" rx="9" ry="7" fill="#60a5fa" stroke="#1e3a5f" stroke-width="1.4" />
+    <g transform="translate(780, 438)">
+      <circle cx="0" cy="0" r="22" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" />
+      <ellipse cx="0" cy="0" rx="9" ry="7" fill="#14b8a6" stroke="#115e59" stroke-width="1.4" />
       <circle cx="-10" cy="-8" r="2.8" fill="#1e3a5f" />
       <circle cx="0" cy="-12" r="2.8" fill="#1e3a5f" />
       <circle cx="10" cy="-8" r="2.8" fill="#1e3a5f" />
@@ -240,14 +308,14 @@
       <circle cx="2" cy="12" r="2.8" fill="#1e3a5f" />
       <circle cx="10" cy="10" r="2.8" fill="#1e3a5f" />
     </g>
-    <text class="cell-lbl" x="778" y="492" text-anchor="middle">Basophil</text>
+    <text class="cell-lbl" x="780" y="484" text-anchor="middle">Basophil</text>
 
     
-    <path d="M 556 502 L 556 512 L 808 512 L 808 502" fill="none" stroke="#14b8a6" stroke-width="1.6" />
-    <text class="cell-sub" x="682" y="527" text-anchor="middle" fill="#0f766e">Granulocytes (PMNs)</text>
+    <path d="M 556 494 L 556 504 L 812 504 L 812 494" fill="none" stroke="#0f766e" stroke-width="1.6" />
+    <text class="cell-sub" x="684" y="519" text-anchor="middle" fill="#0f766e">Granulocytes (PMNs)</text>
 
     
-    <g transform="translate(874, 446)">
+    <g transform="translate(876, 438)">
       <circle cx="0" cy="0" r="20" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" />
       <circle cx="0" cy="0" r="9" fill="#0d9488" stroke="#115e59" stroke-width="1.5" />
       <circle cx="-11" cy="-7" r="1.8" fill="#115e59" />
@@ -255,144 +323,61 @@
       <circle cx="-10" cy="9" r="1.8" fill="#115e59" />
       <circle cx="10" cy="9" r="1.8" fill="#115e59" />
     </g>
-    <text class="cell-lbl" x="874" y="492" text-anchor="middle">Mast cell</text>
-    <text class="cell-lbl" x="874" y="508" text-anchor="middle">precursor</text>
+    <text class="cell-lbl" x="876" y="484" text-anchor="middle">Mast cell</text>
+    <text class="cell-lbl" x="876" y="500" text-anchor="middle">precursor</text>
 
     
-    <g transform="translate(970, 446)">
-      <circle cx="0" cy="0" r="23" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2" />
+    <g transform="translate(972, 438)">
+      <circle cx="0" cy="0" r="23" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" />
       <path d="M -6 -12 C 6 -14, 14 -7, 13 2 C 12 11, 2 16, -7 12 C -12 10, -10 4, -4 3 C 0 2, 0 -4, -6 -6 C -11 -8, -11 -11, -6 -12 Z" fill="#14b8a6" stroke="#115e59" stroke-width="1.6" />
     </g>
-    <text class="cell-lbl" x="970" y="492" text-anchor="middle">Monocyte</text>
+    <text class="cell-lbl" x="972" y="484" text-anchor="middle">Monocyte</text>
 
     
-    <g transform="translate(1068, 446)">
+    <g transform="translate(1072, 438)">
       <path d="M -22 -10 C -26 -20, -10 -26, 0 -20 C 10 -26, 26 -20, 22 -8 C 28 2, 22 18, 10 20 C 2 26, -12 24, -18 16 C -26 10, -26 -2, -22 -10 Z" fill="#ffe4e6" stroke="#be123c" stroke-width="2.2" />
       <path d="M -10 -6 C -12 -13, -2 -14, 2 -9 C 8 -14, 15 -8, 11 -1 C 15 6, 8 13, 1 9 C -5 13, -13 8, -9 1 Z" fill="#fb7185" stroke="#9f1239" stroke-width="1.5" />
     </g>
-    <text class="cell-lbl" x="1068" y="492" text-anchor="middle">Megakaryocyte</text>
+    <text class="cell-lbl" x="1072" y="484" text-anchor="middle">Megakaryocyte</text>
 
     
-    <g transform="translate(1172, 446)">
+    <g transform="translate(1174, 438)">
       <circle cx="0" cy="0" r="21" fill="#fecdd3" stroke="#be123c" stroke-width="2.2" />
       <circle cx="0" cy="0" r="10" fill="#be123c" />
     </g>
-    <text class="cell-lbl" x="1172" y="492" text-anchor="middle">Erythroblast</text>
-  </g>
-
-  
-  
-  
-  <g id="arrows-maturation-steps">
-    
-    <line class="arrow-navy" x1="88" y1="518" x2="88" y2="634" marker-end="url(#m-navy)" />
-    <rect class="step-pill-navy" x="45" y="564" width="86" height="20" rx="5" />
-    <text class="step-txt-navy" x="88" y="578" text-anchor="middle">Differentiation</text>
+    <text class="cell-lbl" x="1174" y="484" text-anchor="middle">Erythroblast</text>
 
     
-    <line class="arrow-navy" x1="184" y1="518" x2="184" y2="634" marker-end="url(#m-navy)" />
-    <rect class="step-pill-navy" x="148" y="564" width="72" height="20" rx="5" />
-    <text class="step-txt-navy" x="184" y="578" text-anchor="middle">Activation</text>
+    <line class="arrow-teal" x1="492" y1="508" x2="492" y2="622" marker-end="url(#m-teal)" />
+    <rect class="step-pill-teal" x="454" y="552" width="76" height="20" rx="5" />
+    <text class="step-txt-teal" x="492" y="566" text-anchor="middle">Maturation</text>
+
+    <line class="arrow-teal" x1="876" y1="508" x2="876" y2="622" marker-end="url(#m-teal)" />
+    <rect class="step-pill-teal" x="838" y="552" width="76" height="20" rx="5" />
+    <text class="step-txt-teal" x="876" y="566" text-anchor="middle">Maturation</text>
+
+    <line class="arrow-teal" x1="972" y1="508" x2="972" y2="622" marker-end="url(#m-teal)" />
+    <rect class="step-pill-teal" x="929" y="552" width="86" height="20" rx="5" />
+    <text class="step-txt-teal" x="972" y="566" text-anchor="middle">Differentiation</text>
+
+    <line class="arrow-teal" x1="1072" y1="508" x2="1072" y2="622" marker-end="url(#m-teal)" />
+    <rect class="step-pill-teal" x="1028" y="552" width="88" height="20" rx="5" />
+    <text class="step-txt-teal" x="1072" y="566" text-anchor="middle">Fragmentation</text>
+
+    <line class="arrow-teal" x1="1174" y1="508" x2="1174" y2="622" marker-end="url(#m-teal)" />
+    <rect class="step-pill-teal" x="1135" y="552" width="78" height="20" rx="5" />
+    <text class="step-txt-teal" x="1174" y="566" text-anchor="middle">Enucleation</text>
 
     
-    <line class="arrow-navy" x1="280" y1="518" x2="280" y2="634" marker-end="url(#m-navy)" />
-    <rect class="step-pill-navy" x="244" y="564" width="72" height="20" rx="5" />
-    <text class="step-txt-navy" x="280" y="578" text-anchor="middle">Activation</text>
-
-    
-    <line class="arrow-navy" x1="376" y1="518" x2="376" y2="634" marker-end="url(#m-navy)" />
-    <rect class="step-pill-navy" x="340" y="564" width="72" height="20" rx="5" />
-    <text class="step-txt-navy" x="376" y="578" text-anchor="middle">Activation</text>
-
-    
-    <line class="arrow-teal" x1="488" y1="518" x2="488" y2="634" marker-end="url(#m-teal)" />
-    <rect class="step-pill-teal" x="450" y="564" width="76" height="20" rx="5" />
-    <text class="step-txt-teal" x="488" y="578" text-anchor="middle">Maturation</text>
-
-    
-    <line class="arrow-teal" x1="874" y1="518" x2="874" y2="634" marker-end="url(#m-teal)" />
-    <rect class="step-pill-teal" x="836" y="564" width="76" height="20" rx="5" />
-    <text class="step-txt-teal" x="874" y="578" text-anchor="middle">Maturation</text>
-
-    
-    <line class="arrow-teal" x1="970" y1="518" x2="970" y2="634" marker-end="url(#m-teal)" />
-    <rect class="step-pill-teal" x="927" y="564" width="86" height="20" rx="5" />
-    <text class="step-txt-teal" x="970" y="578" text-anchor="middle">Differentiation</text>
-
-    
-    <line class="arrow-rose" x1="1068" y1="518" x2="1068" y2="634" marker-end="url(#m-rose)" />
-    <rect class="step-pill-rose" x="1024" y="564" width="88" height="20" rx="5" />
-    <text class="step-txt-rose" x="1068" y="578" text-anchor="middle">Fragmentation</text>
-
-    
-    <line class="arrow-rose" x1="1172" y1="518" x2="1172" y2="634" marker-end="url(#m-rose)" />
-    <rect class="step-pill-rose" x="1133" y="564" width="78" height="20" rx="5" />
-    <text class="step-txt-rose" x="1172" y="578" text-anchor="middle">Enucleation</text>
-  </g>
-
-  
-  
-  
-  <g id="tier-4-mature-cells">
-    
-    <g transform="translate(88, 670)">
-      <ellipse cx="0" cy="0" rx="19" ry="24" fill="#dbeafe" stroke="#1e3a5f" stroke-width="2.2" />
-      <circle cx="0" cy="-9" r="9.5" fill="#3b82f6" stroke="#1e3a5f" stroke-width="1.5" />
-      <path d="M -11 6 Q 0 10, 11 6 M -10 12 Q 0 16, 10 12" stroke="#1e3a5f" stroke-width="1.5" fill="none" />
-      <path d="M -16 25 L -20 31 M -23 29 L -20 31 L -18 34" stroke="#1e3a5f" stroke-width="1.7" fill="none" />
-      <path d="M 0 27 L 0 34 M -3 32 L 0 34 L 3 32" stroke="#1e3a5f" stroke-width="1.7" fill="none" />
-      <path d="M 16 25 L 20 31 M 18 34 L 20 31 L 23 29" stroke="#1e3a5f" stroke-width="1.7" fill="none" />
-    </g>
-    <text class="cell-lbl" x="88" y="724" text-anchor="middle">Plasma cell</text>
-
-    
-    <g transform="translate(184, 670)">
-      <circle cx="0" cy="0" r="24" fill="#93c5fd" stroke="#1e3a5f" stroke-width="2.4" />
-      <circle cx="0" cy="0" r="14" fill="#1d4ed8" stroke="#1e3a5f" stroke-width="1.5" />
-      <line x1="-17" y1="-17" x2="-24" y2="-24" stroke="#0f766e" stroke-width="2.4" />
-      <line x1="17" y1="-17" x2="24" y2="-24" stroke="#0f766e" stroke-width="2.4" />
-      <line x1="-17" y1="17" x2="-24" y2="24" stroke="#0f766e" stroke-width="2.4" />
-      <line x1="17" y1="17" x2="24" y2="24" stroke="#0f766e" stroke-width="2.4" />
-    </g>
-    <text class="cell-lbl" x="184" y="724" text-anchor="middle">Activated</text>
-    <text class="cell-lbl" x="184" y="740" text-anchor="middle">T cell</text>
-
-    
-    <g transform="translate(280, 670)">
-      <circle cx="0" cy="0" r="24" fill="#e0e7ff" stroke="#1e3a5f" stroke-width="2.4" />
-      <path d="M -9 -8 C -9 -16, 7 -16, 8 -7 C 9 2, 2 8, -6 5 C -10 3, -9 -3, -9 -8 Z" fill="#4338ca" stroke="#1e3a5f" stroke-width="1.4" />
-      <circle cx="-6" cy="13" r="2.2" fill="#0f766e" />
-      <circle cx="0" cy="15" r="2.2" fill="#0f766e" />
-      <circle cx="6" cy="13" r="2.2" fill="#0f766e" />
-      <circle cx="-5" cy="29" r="2" fill="#0f766e" />
-      <circle cx="1" cy="32" r="2" fill="#0f766e" />
-      <circle cx="7" cy="29" r="2" fill="#0f766e" />
-    </g>
-    <text class="cell-lbl" x="280" y="724" text-anchor="middle">Activated</text>
-    <text class="cell-lbl" x="280" y="740" text-anchor="middle">NK cell</text>
-
-    
-    <g transform="translate(376, 670)">
-      <circle cx="0" cy="0" r="23" fill="#bae6fd" stroke="#1e3a5f" stroke-width="2.4" />
-      <circle cx="-1" cy="-3" r="12" fill="#0284c7" stroke="#1e3a5f" stroke-width="1.5" />
-      <circle cx="-4" cy="14" r="2" fill="#0f766e" />
-      <circle cx="4" cy="14" r="2" fill="#0f766e" />
-      <circle cx="-5" cy="29" r="2" fill="#0f766e" />
-      <circle cx="4" cy="31" r="2" fill="#0f766e" />
-    </g>
-    <text class="cell-lbl" x="376" y="724" text-anchor="middle">Activated</text>
-    <text class="cell-lbl" x="376" y="740" text-anchor="middle">ILC</text>
-
-    
-    <g transform="translate(488, 670)">
+    <g transform="translate(492, 658)">
       <path d="M 0 -28 L 5 -11 L 24 -22 L 11 -5 L 28 2 L 11 6 L 22 23 L 4 11 L -3 28 L -6 11 L -24 21 L -11 4 L -27 -4 L -10 -7 L -20 -24 L -4 -11 Z" fill="#99f6e4" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" />
       <circle cx="0" cy="0" r="6.5" fill="#0d9488" stroke="#115e59" stroke-width="1.3" />
     </g>
-    <text class="cell-lbl" x="488" y="724" text-anchor="middle">Mature</text>
-    <text class="cell-lbl" x="488" y="740" text-anchor="middle">dendritic cell</text>
+    <text class="cell-lbl" x="492" y="712" text-anchor="middle">Mature</text>
+    <text class="cell-lbl" x="492" y="728" text-anchor="middle">dendritic cell</text>
 
     
-    <g transform="translate(874, 670)">
+    <g transform="translate(876, 658)">
       <circle cx="0" cy="0" r="24" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" />
       <circle cx="0" cy="0" r="9" fill="#0d9488" stroke="#115e59" stroke-width="1.4" />
       <circle cx="-13" cy="-9" r="3" fill="#115e59" />
@@ -404,33 +389,33 @@
       <circle cx="2" cy="15" r="3" fill="#115e59" />
       <circle cx="12" cy="13" r="3" fill="#115e59" />
     </g>
-    <text class="cell-lbl" x="874" y="724" text-anchor="middle">Mast cell</text>
+    <text class="cell-lbl" x="876" y="712" text-anchor="middle">Mast cell</text>
 
     
-    <g transform="translate(970, 670)">
+    <g transform="translate(972, 658)">
       <path d="M -22 -14 C -28 -24, -12 -30, -2 -22 C 8 -30, 26 -24, 24 -10 C 32 -2, 28 16, 16 20 C 10 30, -8 28, -14 20 C -26 22, -32 6, -24 -4 C -28 -8, -26 -12, -22 -14 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" />
       <path d="M -5 -10 C 5 -12, 12 -6, 11 2 C 10 10, 2 14, -6 10 C -10 8, -8 3, -3 2 C 0 1, 0 -4, -5 -5 C -9 -7, -9 -9, -5 -10 Z" fill="#0d9488" stroke="#115e59" stroke-width="1.5" />
       <circle cx="-15" cy="-12" r="2.6" fill="#ffffff" stroke="#0f766e" stroke-width="1.2" />
       <circle cx="15" cy="9" r="3" fill="#ffffff" stroke="#0f766e" stroke-width="1.2" />
       <circle cx="-14" cy="10" r="2.2" fill="#ffffff" stroke="#0f766e" stroke-width="1.2" />
     </g>
-    <text class="cell-lbl" x="970" y="724" text-anchor="middle">Macrophage</text>
+    <text class="cell-lbl" x="972" y="712" text-anchor="middle">Macrophage</text>
 
     
-    <g transform="translate(1068, 670)">
+    <g transform="translate(1072, 658)">
       <ellipse cx="-10" cy="-10" rx="6" ry="3.5" transform="rotate(-25 -10 -10)" fill="#fda4af" stroke="#be123c" stroke-width="1.6" />
       <ellipse cx="9" cy="-8" rx="6.5" ry="3.5" transform="rotate(20 9 -8)" fill="#fda4af" stroke="#be123c" stroke-width="1.6" />
       <ellipse cx="-2" cy="1" rx="6" ry="3.5" transform="rotate(10 -2 1)" fill="#fda4af" stroke="#be123c" stroke-width="1.6" />
       <ellipse cx="-11" cy="11" rx="5.5" ry="3.2" transform="rotate(35 -11 11)" fill="#fda4af" stroke="#be123c" stroke-width="1.6" />
       <ellipse cx="10" cy="10" rx="6" ry="3.5" transform="rotate(-15 10 10)" fill="#fda4af" stroke="#be123c" stroke-width="1.6" />
     </g>
-    <text class="cell-lbl" x="1068" y="724" text-anchor="middle">Platelets</text>
+    <text class="cell-lbl" x="1072" y="712" text-anchor="middle">Platelets</text>
 
     
-    <g transform="translate(1172, 670)">
+    <g transform="translate(1174, 658)">
       <circle cx="0" cy="0" r="20" fill="#f43f5e" stroke="#9f1239" stroke-width="2.2" />
       <circle cx="0" cy="0" r="10" fill="#fda4af" opacity="0.75" />
     </g>
-    <text class="cell-lbl" x="1172" y="724" text-anchor="middle">Erythrocyte</text>
+    <text class="cell-lbl" x="1174" y="712" text-anchor="middle">Erythrocyte</text>
   </g>
 </svg>
